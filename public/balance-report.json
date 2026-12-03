@@ -1,0 +1,9 @@
+{
+  "version": "resources-v2",
+  "costMultiplier": 10,
+  "simulationStatus": "not-run-for-current-costs",
+  "profiles": 0,
+  "completed": 0,
+  "medianDays": null,
+  "note": "Pedra e minério custam 10 vezes os valores da versão resources-v1. As durações simuladas da versão anterior não se aplicam a estes custos."
+}

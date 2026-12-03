@@ -1,0 +1,39 @@
+BUILT-IN IMAGE GENERATION PROMPT
+Mode: built-in image_gen; transparent_background: true.
+Use case: stylized-concept
+Asset type: production fantasy mining game sprite sheet, transparent PNG.
+Primary request: Create ONE sprite atlas in an EXACT 4 COLUMNS by 2 ROWS grid. Eight equal SQUARE cells, total image aspect 2:1 (ideal 2048x1024). One isolated item per cell. The first three cells in each row are THREE animation poses of the same chest; the fourth cell is its matching key.
+Reference style: use the two previously shown images of the bronze fantasy mine chest and turquoise headed key as visual style references only. Match their thick dark outlines, detailed warm hand-painted pixel-art-inspired game illustration, chibi stout chest proportions, richly highlighted hammered metal and faceted crystals. This is a new variant sheet; preserve original graphic quality.
+EXACT GRID CONTENT (reading left to right):
+ROW 1 CELL 1: ORE CHEST fully CLOSED. Squat reinforced chest made of steel-gray panels, copper bands and rivets, small cyan crystal lock inset, crossed pickaxe engraved into lock plate.
+ROW 1 CELL 2: the identical ORE CHEST with lid opening 45 degrees. Same body, scale, orientation, details; cyan ore visible inside.
+ROW 1 CELL 3: the identical ORE CHEST fully OPEN. Same body, scale, orientation, details; full of cyan faceted ores, gentle cyan light contained within chest.
+ROW 1 CELL 4: ONE corresponding ORE KEY: steel gray shaft with copper fittings and round head holding a cyan crystal, diagonal bottom-left to upper-right.
+ROW 2 CELL 1: LURITA CHEST fully CLOSED. Ornate squat chest with dark purple panels, lavish golden reinforcements and decorative filigree, large violet crystal lock inset.
+ROW 2 CELL 2: the identical LURITA CHEST with lid opening 45 degrees. Same body, scale, orientation, details; violet crystals visible inside.
+ROW 2 CELL 3: the identical LURITA CHEST fully OPEN. Same body, scale, orientation, details; full of bright violet crystals, gentle violet light contained within chest.
+ROW 2 CELL 4: ONE corresponding LURITA KEY: golden shaft with ornate round purple-and-gold head holding a violet crystal, diagonal bottom-left to upper-right.
+Composition: consistent 3/4 isometric view from above, showing front and left side. Each chest body same width and same baseline within its cell across all poses, lid opening upward at the rear. ALL EIGHT SPRITES entirely inside their own equal cells, centered, generous 12% transparent margins on every cell; no objects crossing cell boundaries. Use the maximum open-lid height to establish scale for all chest poses. Each key fills about 65% of its cell and is fully isolated.
+Background: ACTUAL TRANSPARENT ALPHA background, zero alpha outside the eight item silhouettes. No scenery, no floor, no ground, no shadows, no opaque backdrops, no cell colors, no gradient, no checkerboard graphic, no glowing haze between sprites.
+Constraints: exactly eight items total, no duplicate keys, no text or labels or letters or numbers or watermark, no grid lines or borders. Crisp silhouettes and readable game inventory art.
+
+OUTPUT PROVENANCE
+Tool: built-in image_gen__imagegen, transparent_background=true.
+Style references viewed: public/art/miner-chest-atlas.png and public/art/miner-chest-key.png. References were visual guidance for new generation; originals unchanged.
+Original generator output: C:/Users/Will/.codex/generated_images/01a232dc-c95b-7641-a34a-d8041a7ef2ef/exec-acecbb69-6633-435c-8b9f-dddea767b560.png
+Workspace output (byte-for-byte copy): public/art/mining-loot-variants.png
+Natural dimensions: 1774x887 PNG, real alpha.
+Grid: 4 columns x 2 rows; exact relative cell size 25% width x 50% height. Natural ideal cell dimension 443.5x443.5; use percentage positioning for equal cells.
+CSS background-size: 400% 200%; column background-position-x 0%, 33.333333%, 66.666667%, 100%; row background-position-y 0%, 100%.
+Raw alpha validation: 775845 fully transparent pixels, 796340 partial-alpha pixels, 1353 opaque pixels.
+Alpha>8 content rectangles [x,y,width,height], row-major:
+Ore closed: [27,73,385,334]
+Ore opening: [472,52,383,356]
+Ore open: [916,10,386,397]
+Ore key: [1382,50,341,357]
+Lurita closed: [25,511,387,347]
+Lurita opening: [471,492,383,366]
+Lurita open: [912,452,389,407]
+Lurita key: [1379,481,349,369]
+No resizing, trimming, compositing or alpha edits performed. Original assets and game code unchanged.
+Generator result metadata: image_url plus output_hint giving original generated_images path and instructing copy while preserving original. No other metadata returned.

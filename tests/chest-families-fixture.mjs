@@ -1,0 +1,10 @@
+import {createState} from '../lib/game/engine.mjs';
+import {CHEST_ITEMS} from '../lib/game/chests.mjs';
+import {writeFileSync} from 'node:fs';
+const output=process.argv[2];if(!output?.includes('.sites-runtime'))throw Error('Use local .sites-runtime SQL only.');
+const quote=s=>`'${String(s).replaceAll("'","''")}'`;let sql='';
+for(const name of ['seller','buyer','wrong','race','escrow']){const id=`family-api-${name}`,s=createState(id,name,Date.now());s.miners[0].active=false;s.teamSlots.fill(null);s.onlineUntil=0;s.gold=s.lumita=10000;
+ for(const item of CHEST_ITEMS)s.chestLoot[item.stock]=name==='buyer'?0:name==='seller'?20:1;
+ if(name==='wrong')s.chestLoot.oreKeys=s.chestLoot.luritaKeys=0;
+ sql+=`INSERT OR REPLACE INTO players(id,realm,name,state,version) VALUES(${quote(id)},'test',${quote(name)},${quote(JSON.stringify(s))},0);\n`;
+}writeFileSync(output,sql);

@@ -1,0 +1,6 @@
+.language-switcher{display:inline-flex;align-items:center;gap:8px;color:var(--muted,#a7b6b1);font-size:12px;white-space:nowrap}
+.language-switcher select{appearance:none;min-height:34px;max-width:150px;border:1px solid var(--border,#354541);border-radius:5px;background-color:#142126;color:var(--text,#e8ebdf);padding:5px 24px 5px 8px!important;font:inherit;cursor:pointer}
+.language-switcher.compact{gap:4px}.language-switcher.compact select{width:64px;max-width:64px;padding:4px 20px 4px 6px!important;background-position:right 4px center;font-size:11px}.language-switcher.compact svg{width:14px}
+.language-switcher select:focus-visible{outline:2px solid var(--gold,#e6ba6e);outline-offset:2px}
+.login-language{display:flex;justify-content:flex-end;margin-bottom:14px}.admin-header .language-switcher{margin-left:auto}
+@media(max-width:600px){.language-switcher.compact{gap:2px}.language-switcher.compact select{width:52px;min-height:30px;padding:2px 18px 2px 4px!important}.language-switcher.compact svg{display:none}}

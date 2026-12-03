@@ -1,0 +1,35 @@
+BUILT-IN IMAGE GENERATION PROMPTS
+Mode: built-in image_gen; requested actual transparent background.
+Chest:
+Use case: stylized-concept
+Asset type: production game sprite atlas for a fantasy idle mining game.
+Primary request: ONE horizontal sprite sheet, exactly 3 equal square cells in a single row. In every cell the SAME stout chibi treasure chest, same three-quarter isometric view, same scale and ground baseline. Left: fully closed. Middle: same lid opening at 45 degrees. Right: same lid fully open with luminous treasure interior.
+Style reference: match the fantasy dwarf miner atlas shown earlier: richly illustrated miniature game art, strong dark brown outlines, warm directional highlights, expressive chunky shapes, tactile wood and hammered metal, detailed pixel-art-inspired texture and crisp sprite readability.
+Subject: ornate compact oak mine chest, warm bronze and gold reinforcing bands and corner guards, turquoise crystal inset at the lock, tiny engraved crossed pickaxe emblem on lock plate. Broad rounded lid and sturdy small feet. Chest front faces slightly right, its left side visible. Open lid hinges at the back; preserve exact body design.
+Composition: very wide canvas 3:1 aspect ratio, target 1536x512 if possible, three sprites centered at x=256,768,1280. Each chest body occupies around 65% cell width. Body base at identical y=420, leave enough space above for the open lid. Generous fully transparent padding around all edges and between all sprites.
+Scene/backdrop: ACTUAL TRANSPARENT BACKGROUND, alpha zero everywhere outside the three isolated chest silhouettes. No scenery, no backdrop, no floor, no cast shadow, no pedestal. Restrained amber/turquoise light stays inside open chest silhouette.
+Constraints: exactly three chests total, no keys, no miner characters, no labels, no letters, no numbers, no text, no borders, no grid lines, no extra icons. Do not bake checkerboard into the image. Maintain consistent chest size across all three cells.
+
+Key:
+Use case: stylized-concept
+Asset type: isolated inventory icon for fantasy idle mining game.
+Primary request: one chunky ornate brass/bronze fantasy mine key with a turquoise faceted crystal in its circular head. Short stout shaft, two stepped teeth, tiny engraved pickaxe motif in metal around crystal. Key angled diagonally from lower left teeth to upper right head, entire key visible.
+Style/medium: richly illustrated chibi fantasy game sprite matching the dwarf miners atlas shown earlier: strong dark brown outlines, warm golden edge highlights, tactile hammered metal, richly detailed pixel-art-inspired shading, readable at small inventory size.
+Composition/framing: square canvas, one key centered, key fits within 72% of canvas with generous transparent margins.
+Scene/backdrop: ACTUAL TRANSPARENT BACKGROUND with alpha zero outside the single key silhouette. No scenery, floor, shadow, pedestal, frame, halo or environmental glow.
+Constraints: one key only, no chest, no characters, no text, no letters, no numbers, no watermark. Do not draw checkerboard pattern.
+
+OUTPUT PROVENANCE
+Tool: built-in image_gen__imagegen; transparent_background: true on both calls.
+Source reference inspected with view_image: public/art/miners-dwarves-atlas.png (style reference only; no source-image edit).
+Chest original: C:/Users/Will/.codex/generated_images/01a232dc-c95b-7641-a34a-d8041a7ef2ef/exec-e64a27d1-58f4-4fc6-91c8-f37b501e2068.png
+Chest workspace copy (unchanged): public/art/miner-chest-atlas.png
+Chest dimensions: 2172x724; PNG has alpha; zero-alpha pixels: 917939.
+Atlas fixed-cell rectangles: closed [0,0,724,724]; opening [724,0,724,724]; open [1448,0,724,724].
+Content alpha>8 bounds: closed [112,204,528,444]; opening [823,137,514,511]; open [1521,33,539,615]. All three bases end at y=648.
+Key original: C:/Users/Will/.codex/generated_images/01a232dc-c95b-7641-a34a-d8041a7ef2ef/exec-896ce1f5-fd7a-4aa9-b35a-6096c469a34d.png
+Key workspace copy (unchanged): public/art/miner-chest-key.png
+Key dimensions: 1254x1254; PNG has alpha; zero-alpha pixels: 1140011.
+Key content alpha>8 bounds: [145,109,996,1070].
+Validation: read-only sharp metadata and raw alpha scan. No resizing, trimming, compositing, background removal or alpha edits performed.
+Generator returned image_url and output_hint. output_hint names the original generated_images PNG and says copy it while preserving original. No other metadata was returned.

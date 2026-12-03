@@ -1,0 +1,10 @@
+/* Full-width excavation keeps twenty workers visible at the default zoom. */
+.mine-layout{grid-template-columns:minmax(0,1fr)}
+.mine-viewport{height:clamp(650px,78vh,900px);min-height:650px;flex:auto}
+.mine-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}
+.mini-roster{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));max-height:260px;gap:6px 18px}
+.viewport-team{position:absolute;left:20px;top:58px;padding:5px 8px;background:#101c1dd9;border:1px solid #a4b79516;border-radius:3px;color:#c5d3be;font:12px Consolas,monospace;pointer-events:none}
+.viewport-team small{display:block;font:11px Consolas,monospace;color:#e6ba6e;margin-top:6px}
+@media(min-width:1700px){.mine-viewport{height:900px;min-height:760px}}
+@media(max-width:1020px){.mine-viewport{height:680px;min-height:680px}}
+@media(max-width:760px){.mine-viewport{height:520px;min-height:520px}.mine-side{grid-template-columns:1fr}.viewport-team{left:12px;top:45px;font-size:10px;max-width:calc(100% - 24px)}.mini-roster{grid-template-columns:repeat(auto-fit,minmax(160px,1fr));max-height:220px}}

@@ -1,0 +1,232 @@
+{
+  "sourceVersion": "0.37.0",
+  "count": 45,
+  "totalBytes": 53614950,
+  "assets": [
+    {
+      "path": "public/art/asset-manifest.json",
+      "bytes": 200228,
+      "sha256": "052f997cc34b2d0ef9ad1aa03b242eedc9220c1b3f7c86e856b8030efe540373"
+    },
+    {
+      "path": "public/art/enchantment-atlas.png",
+      "bytes": 2963683,
+      "sha256": "33fb710c7f2c4d5c05a973e629f48b216aea4a5b1951791098526d622bda066c"
+    },
+    {
+      "path": "public/art/enchantment-prompts.txt",
+      "bytes": 2170,
+      "sha256": "19bf9b514aa81006d89cfdf3b8514b65aa9bac9eb22ee6d69c32062553af0286"
+    },
+    {
+      "path": "public/art/exclusive-pickaxes-atlas.png",
+      "bytes": 787290,
+      "sha256": "2f4ee2e9c60bf977449048f5cdb48499faa45046f4137792556ae49950efc17d"
+    },
+    {
+      "path": "public/art/exclusive-pickaxes-prompts.txt",
+      "bytes": 5342,
+      "sha256": "cead9f702078467e813e4958ab6dc0306e5ea4f51beb469ca528a9978656c1c4"
+    },
+    {
+      "path": "public/art/exploration-island-prompt.txt",
+      "bytes": 2056,
+      "sha256": "b3e84573e34bfe5a093fee796d0ffd4bd38bae9e0e32d321be8663469a6a6c77"
+    },
+    {
+      "path": "public/art/exploration-island.png",
+      "bytes": 3634178,
+      "sha256": "bc0724d24792aba27ad154bb7f441c29cdf37bcc99df47a65ea49f8281adbce9"
+    },
+    {
+      "path": "public/art/generation-prompts.txt",
+      "bytes": 4551,
+      "sha256": "18858323ff7170976a7db8f8cd29e14a4e6d9270e9871fb5cfea1edb7056125a"
+    },
+    {
+      "path": "public/art/mine-background.png",
+      "bytes": 2227351,
+      "sha256": "966219ecac72920fc9aac99c11a4837e637a746c1eb3f7e9d509cd07d32431e1"
+    },
+    {
+      "path": "public/art/miner-chest-atlas.png",
+      "bytes": 1444967,
+      "sha256": "3c886d4323a375e2c223438258de16db24cdf8f3b5c025f6a9e13cd989b46131"
+    },
+    {
+      "path": "public/art/miner-chest-key.png",
+      "bytes": 1002519,
+      "sha256": "e30ecdd009a2c09e0ead0cc4f73c409f1641c51a4a8659112a6f75135c316d01"
+    },
+    {
+      "path": "public/art/miner-chest-prompts.txt",
+      "bytes": 4428,
+      "sha256": "6f4bea4eca8dc015fd732f6e6eb42aab01c1e43c774aee0fafad40a14d4b9607"
+    },
+    {
+      "path": "public/art/miners-aliens-atlas.png",
+      "bytes": 2419715,
+      "sha256": "ec5416ac0e93198324a5f6bbf467e54e7651839e33f42e2abe01c1d03acaa6ce"
+    },
+    {
+      "path": "public/art/miners-animals-atlas.png",
+      "bytes": 2351152,
+      "sha256": "3f30ac8c210e14a335924d8afd3ca5129f061c21e1718f26f8665659c8a5ab4b"
+    },
+    {
+      "path": "public/art/miners-atlas.png",
+      "bytes": 1884812,
+      "sha256": "5f1e1623a8a9d0a517d1ddf514f7eaefad4b36ec2b0d97b29dccd9e0374773d6"
+    },
+    {
+      "path": "public/art/miners-depths-atlas.png",
+      "bytes": 2175611,
+      "sha256": "41cca6299d271589a6bb0bbc4dc120653f91d44dad5bff8c5348ee506599abf9"
+    },
+    {
+      "path": "public/art/miners-dwarves-atlas.png",
+      "bytes": 2316102,
+      "sha256": "199ebffa0ecc6b23482c042a629fccdf24ed0c26bdc25c6afaa6f0cb2ea96a57"
+    },
+    {
+      "path": "public/art/miners-elves-atlas.png",
+      "bytes": 1382586,
+      "sha256": "3f62e08c93153b27396459f184b332f23a37ea672e84c51a6db81f696f956eb1"
+    },
+    {
+      "path": "public/art/miners-elves-prompts.txt",
+      "bytes": 2777,
+      "sha256": "6e548ecd80b221cee19af9fd52b6b1cec3dda981243081d67f007d9e15577a6c"
+    },
+    {
+      "path": "public/art/miners-exclusive-atlas.png",
+      "bytes": 2349682,
+      "sha256": "3b80ae1b39451210b4f92e3347210d7ee62f7f74d912a04be389f5c2e5246bb7"
+    },
+    {
+      "path": "public/art/miners-exclusive-prompts.txt",
+      "bytes": 2994,
+      "sha256": "1972963b8ebb39b0f6af7eebf992fbfc108f647f8aba884838d9eb962a762fc7"
+    },
+    {
+      "path": "public/art/miners-expansion-prompts.txt",
+      "bytes": 4894,
+      "sha256": "9a86e2e670af366eed7be804d8e5346fd6f70495431211fbf6b7bfd5816a2a53"
+    },
+    {
+      "path": "public/art/miners-expedition-atlas.png",
+      "bytes": 2183002,
+      "sha256": "210c79325ee1e3bc222b6e3ce646c6493814e9561213d46f26f0b36df6f2eb82"
+    },
+    {
+      "path": "public/art/miners-frontier-atlas.png",
+      "bytes": 2258731,
+      "sha256": "839ecc22ffd80edc5f526c988e3e522499402eb58ad11b5cb6f0ec4d27f795d5"
+    },
+    {
+      "path": "public/art/miners-goblins-atlas-v2.png",
+      "bytes": 1888773,
+      "sha256": "fbddd87683ec370fc7187fd6c0597f5431c6377d91772c18613ff920bfbd8632"
+    },
+    {
+      "path": "public/art/miners-goblins-prompts.txt",
+      "bytes": 3810,
+      "sha256": "edf3678ea1f6dda88c02ac3ae398303c2ecb14ff41552b216ae449f584dc9ad8"
+    },
+    {
+      "path": "public/art/miners-guild-atlas.png",
+      "bytes": 2163991,
+      "sha256": "b8994b9cda40b277aef877ccff26684d71d46221ac7f9581bc2394960a060d73"
+    },
+    {
+      "path": "public/art/miners-guild-frontier-prompts.txt",
+      "bytes": 4678,
+      "sha256": "4f559feccd8a177406ab94822abcfa98133548fef5ce0396e760ff4e9e3f9c68"
+    },
+    {
+      "path": "public/art/miners-machinery-atlas-v2.png",
+      "bytes": 1856883,
+      "sha256": "676b2afec2234f1168cd9ceef5c1e8352a677681cd02e4b2749bb8a2177ce829"
+    },
+    {
+      "path": "public/art/miners-machinery-relic-prompts.txt",
+      "bytes": 6728,
+      "sha256": "ebfc5253599c2df5eb3c2c4c416bb7e09dbacc9035f1e4f992c8c9789a82602f"
+    },
+    {
+      "path": "public/art/miners-monsters-atlas.png",
+      "bytes": 2470728,
+      "sha256": "592822d31d84f0893437579c6bbbdd013c2ea6a21d21b349e15c2fd8fd97914a"
+    },
+    {
+      "path": "public/art/miners-orcs-atlas.png",
+      "bytes": 2344559,
+      "sha256": "298a6bf6f3d8d07302412e17603a90c137e0ef494543826f012c688c531f3f77"
+    },
+    {
+      "path": "public/art/miners-relic-atlas-v2.png",
+      "bytes": 1938293,
+      "sha256": "7daf1c0abb2734c6558c0fa64e6bf1884aeaecef9e265befb5bb8640131e0706"
+    },
+    {
+      "path": "public/art/miners-slimes-atlas.png",
+      "bytes": 2435903,
+      "sha256": "e4ec613289de28ff5f21610873e4444f13764babf84050c0143c50ab757d68fd"
+    },
+    {
+      "path": "public/art/mining-loot-variants-prompts.txt",
+      "bytes": 4596,
+      "sha256": "0a9d5a34bc2b1c6f43b4ddde239257fad86d36c95791fe7df01e5514e9626acd"
+    },
+    {
+      "path": "public/art/mining-loot-variants.png",
+      "bytes": 1930917,
+      "sha256": "8a8d83dfb56f1e85a546717196bc5b3eed8147a7ee22f70445866f042cbd1a67"
+    },
+    {
+      "path": "public/art/ore-atlas.png",
+      "bytes": 1410769,
+      "sha256": "3640308ad5662342673bd16ba9a5f3505c98321d3d52adc6a682a3e7852a5e04"
+    },
+    {
+      "path": "public/art/pickaxes-atlas-v2.png",
+      "bytes": 1891400,
+      "sha256": "7e5133e1eb9b144e940c145a54869e995495ff3f6241376a470ed44399e581f4"
+    },
+    {
+      "path": "public/art/pickaxes-v2-prompt.txt",
+      "bytes": 1918,
+      "sha256": "a3264b2f9a9cc0771eba8b3529452a2a74ddbb2fb1f79e97cdfcbfec008db443"
+    },
+    {
+      "path": "public/art/unique-chest-atlas.png",
+      "bytes": 1576916,
+      "sha256": "8f933aa43b42cf1bb203f3d504a43496374b6d5e10c348fb8b51880f47624ea2"
+    },
+    {
+      "path": "public/art/unique-chest-prompts.txt",
+      "bytes": 3778,
+      "sha256": "c0ae5cc622135a0195ccb78ef47921884dc6b21bcb497be47d72e4a5d0edece2"
+    },
+    {
+      "path": "public/balance-blocks.csv",
+      "bytes": 1591,
+      "sha256": "e295ba71867916a54862d790689fe300954ac5d686033b918ea4b08fa41f64ae"
+    },
+    {
+      "path": "public/balance-levels.csv",
+      "bytes": 67269,
+      "sha256": "25721f64f441e8908e9fd7624c39d8ac89281e4b48ea8a17b5304b7eb18b2b63"
+    },
+    {
+      "path": "public/balance-report.json",
+      "bytes": 322,
+      "sha256": "01bca9450105a073b45e36c64e96184e88d1bac38fe31a3e710b73ed0bc61e2a"
+    },
+    {
+      "path": "public/favicon.svg",
+      "bytes": 307,
+      "sha256": "34621d43b923efba6f8e12b8f28d525cccf57557b38f73e9997e70f984fb6000"
+    }
+  ]
+}

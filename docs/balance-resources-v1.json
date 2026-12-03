@@ -1,0 +1,393 @@
+{
+  "version": "resources-v1",
+  "profiles": 500,
+  "reference": "4h online + 20h offline at 25%; automatic material payment; common/uncommon recruitment; no rare drops, market, daily grants or Lumita",
+  "completed": 500,
+  "medianDays": 178.57454072430647,
+  "p10Days": 171.41796928998593,
+  "p90Days": 185.9684057190337,
+  "medianEffectiveHours": 1608.4472443458387,
+  "profileSeedStart": 1000,
+  "firstMines": [
+    {
+      "mine": 1,
+      "targetHours": 3,
+      "medianHours": 2.983172197129991,
+      "error": 0.005609267623336245
+    },
+    {
+      "mine": 2,
+      "targetHours": 4,
+      "medianHours": 3.9124627282206217,
+      "error": 0.021884317944844578
+    },
+    {
+      "mine": 3,
+      "targetHours": 5,
+      "medianHours": 4.99581551545885,
+      "error": 0.0008368969082299671
+    }
+  ],
+  "blocks": [
+    {
+      "block": 1,
+      "firstMine": 1,
+      "lastMine": 3,
+      "targetHours": 12,
+      "p10Hours": 11.325349000583223,
+      "medianHours": 11.877031588541666,
+      "p90Hours": 12.442889326985679,
+      "error": 0.010247367621527892
+    },
+    {
+      "block": 2,
+      "firstMine": 4,
+      "lastMine": 6,
+      "targetHours": 14.263450834879407,
+      "p10Hours": 13.813025446862117,
+      "medianHours": 14.404172484249539,
+      "p90Hours": 14.96815076022678,
+      "error": 0.00986589087025247
+    },
+    {
+      "block": 3,
+      "firstMine": 7,
+      "lastMine": 9,
+      "targetHours": 16.526901669758814,
+      "p10Hours": 15.410135131615533,
+      "medianHours": 16.073236341586643,
+      "p90Hours": 17.699455608656137,
+      "error": 0.02745011359281546
+    },
+    {
+      "block": 4,
+      "firstMine": 10,
+      "lastMine": 12,
+      "targetHours": 18.790352504638218,
+      "p10Hours": 18.54098289508395,
+      "medianHours": 18.82698760023328,
+      "p90Hours": 19.532030693223746,
+      "error": 0.0019496758023043181
+    },
+    {
+      "block": 5,
+      "firstMine": 13,
+      "lastMine": 15,
+      "targetHours": 21.053803339517625,
+      "p10Hours": 20.099232775149872,
+      "medianHours": 20.770711145731617,
+      "p90Hours": 22.50145894134519,
+      "error": 0.0134461308116548
+    },
+    {
+      "block": 6,
+      "firstMine": 16,
+      "lastMine": 18,
+      "targetHours": 23.317254174397032,
+      "p10Hours": 21.958279960157597,
+      "medianHours": 22.70270203852334,
+      "p90Hours": 24.470370736863885,
+      "error": 0.026356110855817905
+    },
+    {
+      "block": 7,
+      "firstMine": 19,
+      "lastMine": 21,
+      "targetHours": 25.580705009276436,
+      "p10Hours": 23.841636681467676,
+      "medianHours": 25.029358867289204,
+      "p90Hours": 25.951917291225868,
+      "error": 0.021553203548819067
+    },
+    {
+      "block": 8,
+      "firstMine": 22,
+      "lastMine": 24,
+      "targetHours": 27.844155844155843,
+      "p10Hours": 25.938278960520435,
+      "medianHours": 27.720091477711975,
+      "p90Hours": 29.391124776984327,
+      "error": 0.004455669876948565
+    },
+    {
+      "block": 9,
+      "firstMine": 25,
+      "lastMine": 27,
+      "targetHours": 30.10760667903525,
+      "p10Hours": 27.86313341457793,
+      "medianHours": 29.703590438113736,
+      "p90Hours": 32.2137201220703,
+      "error": 0.013419075293116589
+    },
+    {
+      "block": 10,
+      "firstMine": 28,
+      "lastMine": 30,
+      "targetHours": 32.37105751391466,
+      "p10Hours": 28.783136819169783,
+      "medianHours": 32.6962668410068,
+      "p90Hours": 34.14602845879449,
+      "error": 0.010046299134724102
+    },
+    {
+      "block": 11,
+      "firstMine": 31,
+      "lastMine": 33,
+      "targetHours": 34.634508348794064,
+      "p10Hours": 32.08078215693155,
+      "medianHours": 33.99902727767943,
+      "p90Hours": 36.38087591010196,
+      "error": 0.018348205342339163
+    },
+    {
+      "block": 12,
+      "firstMine": 34,
+      "lastMine": 36,
+      "targetHours": 36.897959183673464,
+      "p10Hours": 35.19969253216209,
+      "medianHours": 36.89326813293451,
+      "p90Hours": 38.90188310774056,
+      "error": 0.00012713577777034857
+    },
+    {
+      "block": 13,
+      "firstMine": 37,
+      "lastMine": 39,
+      "targetHours": 39.16141001855287,
+      "p10Hours": 37.14527735466851,
+      "medianHours": 39.01958429309417,
+      "p90Hours": 40.3164588272943,
+      "error": 0.0036215684111351454
+    },
+    {
+      "block": 14,
+      "firstMine": 40,
+      "lastMine": 42,
+      "targetHours": 41.42486085343228,
+      "p10Hours": 39.792628530290415,
+      "medianHours": 41.42608520475602,
+      "p90Hours": 43.025313828989624,
+      "error": 0.000029555955011417723
+    },
+    {
+      "block": 15,
+      "firstMine": 43,
+      "lastMine": 45,
+      "targetHours": 43.688311688311686,
+      "p10Hours": 42.90710581870184,
+      "medianHours": 44.46049385932088,
+      "p90Hours": 46.82145120422365,
+      "error": 0.017674799990400558
+    },
+    {
+      "block": 16,
+      "firstMine": 46,
+      "lastMine": 48,
+      "targetHours": 45.95176252319109,
+      "p10Hours": 44.004840612606415,
+      "medianHours": 45.888803821546844,
+      "p90Hours": 47.41699780410772,
+      "error": 0.0013701041741864817
+    },
+    {
+      "block": 17,
+      "firstMine": 49,
+      "lastMine": 51,
+      "targetHours": 48.2152133580705,
+      "p10Hours": 44.20710646742077,
+      "medianHours": 47.63518910481764,
+      "p90Hours": 49.93026509077282,
+      "error": 0.012029901204528626
+    },
+    {
+      "block": 18,
+      "firstMine": 52,
+      "lastMine": 54,
+      "targetHours": 50.47866419294991,
+      "p10Hours": 46.20534848144524,
+      "medianHours": 50.102159873029905,
+      "p90Hours": 53.893350569118866,
+      "error": 0.007458682315380827
+    },
+    {
+      "block": 19,
+      "firstMine": 55,
+      "lastMine": 57,
+      "targetHours": 52.742115027829314,
+      "p10Hours": 49.67377938213781,
+      "medianHours": 52.699058447384346,
+      "p90Hours": 56.143140943942626,
+      "error": 0.0008163605199043023
+    },
+    {
+      "block": 20,
+      "firstMine": 58,
+      "lastMine": 60,
+      "targetHours": 55.00556586270872,
+      "p10Hours": 50.976466596849264,
+      "medianHours": 55.085112289699964,
+      "p90Hours": 56.85122848837955,
+      "error": 0.0014461523255626663
+    },
+    {
+      "block": 21,
+      "firstMine": 61,
+      "lastMine": 63,
+      "targetHours": 57.26901669758813,
+      "p10Hours": 53.544882985755066,
+      "medianHours": 56.32211876846304,
+      "p90Hours": 58.113554714948805,
+      "error": 0.016534209660438726
+    },
+    {
+      "block": 22,
+      "firstMine": 64,
+      "lastMine": 66,
+      "targetHours": 59.532467532467535,
+      "p10Hours": 57.94385914326972,
+      "medianHours": 59.98904050879605,
+      "p90Hours": 61.96264422519266,
+      "error": 0.0076693104662513
+    },
+    {
+      "block": 23,
+      "firstMine": 67,
+      "lastMine": 69,
+      "targetHours": 61.795918367346935,
+      "p10Hours": 57.691070200975446,
+      "medianHours": 60.23589383804324,
+      "p90Hours": 62.42770711574974,
+      "error": 0.025244782673672805
+    },
+    {
+      "block": 24,
+      "firstMine": 70,
+      "lastMine": 72,
+      "targetHours": 64.05936920222635,
+      "p10Hours": 59.63112612150394,
+      "medianHours": 62.79992310282387,
+      "p90Hours": 65.7769771168687,
+      "error": 0.019660607263031094
+    },
+    {
+      "block": 25,
+      "firstMine": 73,
+      "lastMine": 75,
+      "targetHours": 66.32282003710574,
+      "p10Hours": 63.596613793962206,
+      "medianHours": 66.47320634078994,
+      "p90Hours": 69.64797011062615,
+      "error": 0.002267489585033644
+    },
+    {
+      "block": 26,
+      "firstMine": 76,
+      "lastMine": 78,
+      "targetHours": 68.58627087198516,
+      "p10Hours": 65.66394836812322,
+      "medianHours": 67.65229524320819,
+      "p90Hours": 71.96607334099645,
+      "error": 0.013617530402261213
+    },
+    {
+      "block": 27,
+      "firstMine": 79,
+      "lastMine": 81,
+      "targetHours": 70.84972170686456,
+      "p10Hours": 66.61807342283475,
+      "medianHours": 70.75173049365549,
+      "p90Hours": 73.88940926294958,
+      "error": 0.0013830853650279584
+    },
+    {
+      "block": 28,
+      "firstMine": 82,
+      "lastMine": 84,
+      "targetHours": 73.11317254174398,
+      "p10Hours": 69.0412067684938,
+      "medianHours": 71.09397746846525,
+      "p90Hours": 75.35273375701922,
+      "error": 0.027617390999219227
+    },
+    {
+      "block": 29,
+      "firstMine": 85,
+      "lastMine": 87,
+      "targetHours": 75.37662337662337,
+      "p10Hours": 71.30036166997252,
+      "medianHours": 73.60676158304841,
+      "p90Hours": 76.9804588014731,
+      "error": 0.023480247778303265
+    },
+    {
+      "block": 30,
+      "firstMine": 88,
+      "lastMine": 90,
+      "targetHours": 77.64007421150278,
+      "p10Hours": 74.4930327129448,
+      "medianHours": 76.97759905844805,
+      "p90Hours": 82.015058682573,
+      "error": 0.008532644511004106
+    },
+    {
+      "block": 31,
+      "firstMine": 91,
+      "lastMine": 93,
+      "targetHours": 79.90352504638219,
+      "p10Hours": 76.11860558751414,
+      "medianHours": 78.78205321601035,
+      "p90Hours": 83.27694742207859,
+      "error": 0.014035323594557836
+    },
+    {
+      "block": 32,
+      "firstMine": 94,
+      "lastMine": 96,
+      "targetHours": 82.16697588126159,
+      "p10Hours": 77.55748097763058,
+      "medianHours": 81.22435675596444,
+      "p90Hours": 85.42939041081718,
+      "error": 0.011471994863962443
+    },
+    {
+      "block": 33,
+      "firstMine": 97,
+      "lastMine": 99,
+      "targetHours": 84.430426716141,
+      "p10Hours": 80.57853064088613,
+      "medianHours": 84.74201791997257,
+      "p90Hours": 88.98832861243363,
+      "error": 0.003690508457089292
+    },
+    {
+      "block": 34,
+      "firstMine": 100,
+      "lastMine": 100,
+      "targetHours": 28.897959183673468,
+      "p10Hours": 27.611250173102462,
+      "medianHours": 28.55397255282878,
+      "p90Hours": 29.590686833699692,
+      "error": 0.011903492169060503
+    }
+  ],
+  "supplemental": [
+    {
+      "scenario": "2h online / 22h offline",
+      "profiles": 10,
+      "medianDays": 218.10206080980936,
+      "completed": 10
+    },
+    {
+      "scenario": "2h online / visitas a cada 48h, limite offline 24h",
+      "profiles": 10,
+      "medianDays": 408.14177924605474,
+      "completed": 10
+    },
+    {
+      "scenario": "20 mineradores raros / 4h online",
+      "profiles": 10,
+      "medianDays": 73.2925512697799,
+      "completed": 10
+    }
+  ]
+}

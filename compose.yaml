@@ -1,0 +1,12 @@
+services:
+  game:
+    build: .
+    ports: ["3000:3000"]
+    env_file: .env
+    environment:
+      DATABASE_PATH: /data/veio-eterno.sqlite
+      UPLOAD_DIR: /data/uploads
+    volumes: ["veio-data:/data"]
+    restart: unless-stopped
+volumes:
+  veio-data:

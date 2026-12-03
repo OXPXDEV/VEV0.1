@@ -1,0 +1,31 @@
+BUILT-IN IMAGE GENERATION PROMPT
+Mode: built-in image_gen; transparent_background=true.
+Use case: stylized-concept
+Asset type: transparent fantasy idle mining game inventory sprite atlas.
+Primary request: Generate ONE new sprite sheet with EXACTLY FOUR square equal cells in ONE horizontal row (4:1 canvas aspect ratio). Exactly one unique premium pickaxe in each cell. All four diagonal tools share identical orientation: handle runs from lower-left to upper-right, head across top, left blade projects upper-left and right spike curves down-right. Fully isolated silhouettes and generous transparent margins.
+Style reference: match the fantasy pickaxe atlas just shown: detailed hand-painted PIXEL ART game inventory sprites, chunky readable silhouettes, crisp stepped pixels, dark outlines, faceted saturated metal/crystal highlights, small-scale fantasy item design. Rich dimensional highlights and tactile textures. Use same general pickaxe proportions, but new exclusive designs.
+FOUR CELLS, LEFT TO RIGHT:
+1. OBSIDIAN SUN PICKAXE: powerful black obsidian metal with elaborate bright gold reinforcements; large white iridescent faceted crystal in central socket; small forged sun/star motif. Dark wrapped handle with golden pommel. Strength theme.
+2. AETHER CLOCK HAND PICKAXE: ornate bronze metal and turquoise crystal; circular arcane clock mechanism at head joint, turquoise clock face with simple pointer hands, no text or numerals. Elegant curved turquoise insets and bronze-wrapped shaft. Speed theme.
+3. RUNIC OATH PICKAXE: robust steel blades with copper fittings; small glowing amber abstract rune-shaped geometric engravings along steel surfaces and handle, not legible letters. Central amber crystal, reinforced brown leather grip. Yield theme.
+4. ORIGIN PRISM PICKAXE: bright silver metal blades and socket, large iridescent violet-blue prismatic crystal, silver shaft with deep violet-blue grip and pale silver pommel. Crisp rainbow facets limited to crystal. Experience/knowledge theme.
+Layout: equal square cells, 4 columns and 1 row, ideal 2048x512. Each tool centered in its cell, same overall scale, fits within 76% of cell width and height. NO cropping, NO overlap between cells. Head and pommel both visible in full. Consistent sprite scale and direction.
+Background: ACTUAL TRANSPARENT ALPHA everywhere outside the four item silhouettes. NO floor, NO backdrop, NO shadows, NO pedestals, NO checkerboard pattern. Restrain any luminous effect to the object surface itself, avoid halos or atmospheric glow.
+Constraints: exactly four pickaxes, no chests, no keys, no characters, no text, no letters, no numbers, no labels, no watermark, no panel borders or grid lines.
+
+CORRECTION PROMPT (second built-in imagegen call)
+Edit this sprite atlas, preserving all four unique fantasy pickaxe designs and transparent alpha, crisp dark-outlined pixel art style, colors and diagonal orientation. REQUIRED GEOMETRY CORRECTION: the current canvas is 3:1 and tools are tall. The final canvas MUST be exactly FOUR TIMES AS WIDE AS TALL (4:1), FOUR equal SQUARE cells in one horizontal row. Make the handles SHORTER and the whole tools squat so each fits fully within its own square cell with generous 12% transparent margins. Same four left-to-right designs: black/gold/white obsidian sun, bronze/turquoise arcane clock, steel/copper/amber runes, silver/iridescent violet-blue prism. Each sprite centered in its cell, same scale, entirely visible, no crop, no crossing cell boundaries. Actual transparent alpha everywhere outside the tools. No text, no frame, no floor, no shadows. Intended exact canvas 2048x512 pixels, each cell 512x512.
+
+OUTPUT PROVENANCE
+Tool: built-in image_gen__imagegen. Both calls used transparent_background=true; correction used num_last_images_to_include=1 to edit first generated image.
+Style reference inspected: public/art/pickaxes-atlas-v2.png. Searched for unique-pickaxes-atlas but no matching asset was present.
+Initial generator output (not selected): C:/Users/Will/.codex/generated_images/01a232dc-c95b-7641-a34a-d8041a7ef2ef/exec-72f2c854-04eb-4f4d-82b7-5a3f8d4ef8bc.png
+Selected corrected generator output: C:/Users/Will/.codex/generated_images/01a232dc-c95b-7641-a34a-d8041a7ef2ef/exec-09d954a1-6e10-423a-a875-0c354825d049.png
+Project copy (unchanged): public/art/exclusive-pickaxes-atlas.png
+Natural dimensions: 2172x724 PNG with real alpha; 1233866 fully transparent pixels.
+Known geometry limitation: despite both prompts requesting 4:1, generator returned a 3:1 canvas. The corrected four pickaxes fit into a central 2172x543 strip, supporting FOUR equal 543x543 logical cells. Margins were preserved; no deterministic image edit performed.
+Suggested logical source rectangles: [0,90.5,543,543], [543,90.5,543,543], [1086,90.5,543,543], [1629,90.5,543,543].
+For square CSS sprite element: background-size 400% 133.333333%; X positions 0%,33.333333%,66.666667%,100%; Y position 50%.
+Alpha>64 visible content bounds [x,y,width,height]: [73,168,405,379], [616,165,407,382], [1146,175,424,372], [1695,171,421,376]. Faint alpha specks below alpha=64 occur near canvas edges; generated alpha preserved.
+No other assets, code, or manifest changed. No publishing performed.
+Generator metadata returned image_url and output_hint naming original generated_images PNG paths; no further metadata.

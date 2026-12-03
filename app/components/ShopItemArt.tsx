@@ -1,0 +1,20 @@
+'use client';
+import {useLanguage,t as i18nText,getLocale} from '../../lib/i18n/react';
+import {Coins,Package} from 'lucide-react';
+import {shopItem} from '../../lib/game/shop.mjs';
+import {chestItem} from '../../lib/game/chests.mjs';
+import {Sprite,OreIcon} from './MinerSprites';
+import {PickaxeIcon} from './ToolItem';
+import RelicArt from './RelicArt';
+import ChestArt from './ChestArt';
+export default function ShopItemArt({item,size=90}:{item:any;size?:number}){useLanguage();
+ const cover=item.item?.cover||item.cover;if(cover)return <img className="shop-cover-art" src={cover} alt={i18nText(`Capa de ${item.title||item.name||'pacote'}`)} style={{width:size,height:size}}/>;
+ if(item.kind==='bundle'||item.item?.bundle)return <div className="shop-bundle-art" style={{width:size,height:size}} aria-label={i18nText("Pacote de itens")}>{i18nText(item.item?.bundle?.length?item.item.bundle.slice(0,4).map((x:any,i:number)=><ShopItemArt key={i} item={shopItem(x.catalogKey)} size={size*.4}/>):<Package size={size*.6}/>)}</div>;
+ const def=item.item?.catalogKey?shopItem(item.item.catalogKey):item;if(!def)return null;
+ if(def.kind==='miner')return <Sprite skin={def.miner?.skin??def.skin??def.exclusive?.skin??0} size={size}/>;
+ if(def.kind==='tool')return <PickaxeIcon tier={def.tool?.tier??def.tier??0} item={def.tool||{tier:def.tier??0,uniqueId:def.uniqueId,exclusiveId:def.exclusiveId||def.exclusive?.id}} size={size}/>;
+ if(def.kind==='ore')return <OreIcon ore={Number(def.ore??def.itemId)} size={size}/>;
+ if(def.kind==='gold')return <div className="shop-gold-art" style={{width:size,height:size}} aria-label={i18nText("Ouro")}><Coins size={size*.65}/></div>;
+ if(def.kind==='chest'||def.kind==='chestKey')return <ChestArt kind={def.kind==='chest'?'chest':'key'} family={def.family||chestItem(def.kind,def.itemId)?.family} size={size}/>;
+ return <RelicArt kind={def.kind} id={def.itemId} size={size}/>;
+}

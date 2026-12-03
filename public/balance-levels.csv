@@ -1,0 +1,1001 @@
+﻿etapa;mina;nivel;bloco;pedra;minerio;quantidade_minerio;mediana_horas_etapa;destino;multiplicador_custo;versao_balanceamento
+1;1;1;1;3600;Bauxita;750;;Mina 1 nível 2;10;resources-v2
+2;1;2;1;4050;Bauxita;1600;;Mina 1 nível 3;10;resources-v2
+3;1;3;1;4350;Bauxita;2800;;Mina 1 nível 4;10;resources-v2
+4;1;4;1;4550;Bauxita;4050;;Mina 1 nível 5;10;resources-v2
+5;1;5;1;4500;Bauxita;5700;;Mina 1 nível 6;10;resources-v2
+6;1;6;1;4850;Bauxita;8450;;Mina 1 nível 7;10;resources-v2
+7;1;7;1;4850;Bauxita;11650;;Mina 1 nível 8;10;resources-v2
+8;1;8;1;4650;Bauxita;14600;;Mina 1 nível 9;10;resources-v2
+9;1;9;1;4100;Bauxita;18150;;Mina 1 nível 10;10;resources-v2
+10;1;10;1;3250;Bauxita;21950;;Mina 2 nível 1;10;resources-v2
+11;2;1;1;7800;Carvão;1600;;Mina 2 nível 2;10;resources-v2
+12;2;2;1;8800;Carvão;3500;;Mina 2 nível 3;10;resources-v2
+13;2;3;1;9400;Carvão;6000;;Mina 2 nível 4;10;resources-v2
+14;2;4;1;9800;Carvão;8800;;Mina 2 nível 5;10;resources-v2
+15;2;5;1;9750;Carvão;12350;;Mina 2 nível 6;10;resources-v2
+16;2;6;1;10450;Carvão;18200;;Mina 2 nível 7;10;resources-v2
+17;2;7;1;10450;Carvão;25150;;Mina 2 nível 8;10;resources-v2
+18;2;8;1;10100;Carvão;31550;;Mina 2 nível 9;10;resources-v2
+19;2;9;1;8850;Carvão;39150;;Mina 2 nível 10;10;resources-v2
+20;2;10;1;7050;Carvão;47400;;Mina 3 nível 1;10;resources-v2
+21;3;1;1;11250;Cobre;2250;;Mina 3 nível 2;10;resources-v2
+22;3;2;1;12650;Cobre;5050;;Mina 3 nível 3;10;resources-v2
+23;3;3;1;13550;Cobre;8650;;Mina 3 nível 4;10;resources-v2
+24;3;4;1;14150;Cobre;12650;;Mina 3 nível 5;10;resources-v2
+25;3;5;1;14050;Cobre;17800;;Mina 3 nível 6;10;resources-v2
+26;3;6;1;15050;Cobre;26250;;Mina 3 nível 7;10;resources-v2
+27;3;7;1;15050;Cobre;36250;;Mina 3 nível 8;10;resources-v2
+28;3;8;1;14550;Cobre;45500;;Mina 3 nível 9;10;resources-v2
+29;3;9;1;12750;Cobre;56400;;Mina 3 nível 10;10;resources-v2
+30;3;10;1;10150;Cobre;68300;;Mina 4 nível 1;10;resources-v2
+31;4;1;2;7200;Estanho;1450;;Mina 4 nível 2;10;resources-v2
+32;4;2;2;8100;Estanho;3250;;Mina 4 nível 3;10;resources-v2
+33;4;3;2;8650;Estanho;5550;;Mina 4 nível 4;10;resources-v2
+34;4;4;2;9050;Estanho;8100;;Mina 4 nível 5;10;resources-v2
+35;4;5;2;9000;Estanho;11350;;Mina 4 nível 6;10;resources-v2
+36;4;6;2;9600;Estanho;16800;;Mina 4 nível 7;10;resources-v2
+37;4;7;2;9600;Estanho;23150;;Mina 4 nível 8;10;resources-v2
+38;4;8;2;9300;Estanho;29100;;Mina 4 nível 9;10;resources-v2
+39;4;9;2;8150;Estanho;36050;;Mina 4 nível 10;10;resources-v2
+40;4;10;2;6500;Estanho;43650;;Mina 5 nível 1;10;resources-v2
+41;5;1;2;8150;Zinco;1650;;Mina 5 nível 2;10;resources-v2
+42;5;2;2;9150;Zinco;3650;;Mina 5 nível 3;10;resources-v2
+43;5;3;2;9800;Zinco;6250;;Mina 5 nível 4;10;resources-v2
+44;5;4;2;10250;Zinco;9200;;Mina 5 nível 5;10;resources-v2
+45;5;5;2;10200;Zinco;12900;;Mina 5 nível 6;10;resources-v2
+46;5;6;2;10900;Zinco;19050;;Mina 5 nível 7;10;resources-v2
+47;5;7;2;10900;Zinco;26250;;Mina 5 nível 8;10;resources-v2
+48;5;8;2;10500;Zinco;32950;;Mina 5 nível 9;10;resources-v2
+49;5;9;2;9250;Zinco;40850;;Mina 5 nível 10;10;resources-v2
+50;5;10;2;7350;Zinco;49500;;Mina 6 nível 1;10;resources-v2
+51;6;1;2;15300;Argila;3100;;Mina 6 nível 2;10;resources-v2
+52;6;2;2;17200;Argila;6850;;Mina 6 nível 3;10;resources-v2
+53;6;3;2;18400;Argila;11750;;Mina 6 nível 4;10;resources-v2
+54;6;4;2;19200;Argila;17200;;Mina 6 nível 5;10;resources-v2
+55;6;5;2;19100;Argila;24150;;Mina 6 nível 6;10;resources-v2
+56;6;6;2;20400;Argila;35650;;Mina 6 nível 7;10;resources-v2
+57;6;7;2;20450;Argila;49250;;Mina 6 nível 8;10;resources-v2
+58;6;8;2;19750;Argila;61800;;Mina 6 nível 9;10;resources-v2
+59;6;9;2;17350;Argila;76600;;Mina 6 nível 10;10;resources-v2
+60;6;10;2;13800;Argila;92750;;Mina 7 nível 1;10;resources-v2
+61;7;1;3;8650;Calcário;1750;;Mina 7 nível 2;10;resources-v2
+62;7;2;3;9750;Calcário;3900;;Mina 7 nível 3;10;resources-v2
+63;7;3;3;10450;Calcário;6650;;Mina 7 nível 4;10;resources-v2
+64;7;4;3;10900;Calcário;9750;;Mina 7 nível 5;10;resources-v2
+65;7;5;3;10850;Calcário;13700;;Mina 7 nível 6;10;resources-v2
+66;7;6;3;11600;Calcário;20250;;Mina 7 nível 7;10;resources-v2
+67;7;7;3;11600;Calcário;27950;;Mina 7 nível 8;10;resources-v2
+68;7;8;3;11200;Calcário;35050;;Mina 7 nível 9;10;resources-v2
+69;7;9;3;9850;Calcário;43500;;Mina 7 nível 10;10;resources-v2
+70;7;10;3;7850;Calcário;52650;;Mina 8 nível 1;10;resources-v2
+71;8;1;3;10300;Ardósia;2100;;Mina 8 nível 2;10;resources-v2
+72;8;2;3;11600;Ardósia;4650;;Mina 8 nível 3;10;resources-v2
+73;8;3;3;12450;Ardósia;7950;;Mina 8 nível 4;10;resources-v2
+74;8;4;3;13000;Ardósia;11650;;Mina 8 nível 5;10;resources-v2
+75;8;5;3;12900;Ardósia;16300;;Mina 8 nível 6;10;resources-v2
+76;8;6;3;13800;Ardósia;24100;;Mina 8 nível 7;10;resources-v2
+77;8;7;3;13800;Ardósia;33250;;Mina 8 nível 8;10;resources-v2
+78;8;8;3;13350;Ardósia;41750;;Mina 8 nível 9;10;resources-v2
+79;8;9;3;11700;Ardósia;51750;;Mina 8 nível 10;10;resources-v2
+80;8;10;3;9300;Ardósia;62700;;Mina 9 nível 1;10;resources-v2
+81;9;1;3;11300;Granito;2300;;Mina 9 nível 2;10;resources-v2
+82;9;2;3;12700;Granito;5050;;Mina 9 nível 3;10;resources-v2
+83;9;3;3;13600;Granito;8700;;Mina 9 nível 4;10;resources-v2
+84;9;4;3;14200;Granito;12700;;Mina 9 nível 5;10;resources-v2
+85;9;5;3;14150;Granito;17850;;Mina 9 nível 6;10;resources-v2
+86;9;6;3;15100;Granito;26350;;Mina 9 nível 7;10;resources-v2
+87;9;7;3;15100;Granito;36400;;Mina 9 nível 8;10;resources-v2
+88;9;8;3;14600;Granito;45650;;Mina 9 nível 9;10;resources-v2
+89;9;9;3;12800;Granito;56600;;Mina 9 nível 10;10;resources-v2
+90;9;10;3;10200;Granito;68550;;Mina 10 nível 1;10;resources-v2
+91;10;1;4;7800;Malaquita;1550;;Mina 10 nível 2;10;resources-v2
+92;10;2;4;8750;Malaquita;3500;;Mina 10 nível 3;10;resources-v2
+93;10;3;4;9400;Malaquita;6000;;Mina 10 nível 4;10;resources-v2
+94;10;4;4;9800;Malaquita;8750;;Mina 10 nível 5;10;resources-v2
+95;10;5;4;9750;Malaquita;12300;;Mina 10 nível 6;10;resources-v2
+96;10;6;4;10400;Malaquita;18150;;Mina 10 nível 7;10;resources-v2
+97;10;7;4;10400;Malaquita;25100;;Mina 10 nível 8;10;resources-v2
+98;10;8;4;10050;Malaquita;31500;;Mina 10 nível 9;10;resources-v2
+99;10;9;4;8850;Malaquita;39050;;Mina 10 nível 10;10;resources-v2
+100;10;10;4;7050;Malaquita;47250;;Mina 11 nível 1;10;resources-v2
+101;11;1;4;15050;Calcopirita;3050;;Mina 11 nível 2;10;resources-v2
+102;11;2;4;16900;Calcopirita;6750;;Mina 11 nível 3;10;resources-v2
+103;11;3;4;18100;Calcopirita;11550;;Mina 11 nível 4;10;resources-v2
+104;11;4;4;18900;Calcopirita;16950;;Mina 11 nível 5;10;resources-v2
+105;11;5;4;18800;Calcopirita;23750;;Mina 11 nível 6;10;resources-v2
+106;11;6;4;20100;Calcopirita;35100;;Mina 11 nível 7;10;resources-v2
+107;11;7;4;20100;Calcopirita;48450;;Mina 11 nível 8;10;resources-v2
+108;11;8;4;19400;Calcopirita;60800;;Mina 11 nível 9;10;resources-v2
+109;11;9;4;17050;Calcopirita;75400;;Mina 11 nível 10;10;resources-v2
+110;11;10;4;13550;Calcopirita;91300;;Mina 12 nível 1;10;resources-v2
+111;12;1;4;16750;Bornita;3400;;Mina 12 nível 2;10;resources-v2
+112;12;2;4;18850;Bornita;7500;;Mina 12 nível 3;10;resources-v2
+113;12;3;4;20200;Bornita;12900;;Mina 12 nível 4;10;resources-v2
+114;12;4;4;21050;Bornita;18850;;Mina 12 nível 5;10;resources-v2
+115;12;5;4;20950;Bornita;26500;;Mina 12 nível 6;10;resources-v2
+116;12;6;4;22400;Bornita;39100;;Mina 12 nível 7;10;resources-v2
+117;12;7;4;22400;Bornita;54000;;Mina 12 nível 8;10;resources-v2
+118;12;8;4;21650;Bornita;67750;;Mina 12 nível 9;10;resources-v2
+119;12;9;4;19000;Bornita;84000;;Mina 12 nível 10;10;resources-v2
+120;12;10;4;15100;Bornita;101700;;Mina 13 nível 1;10;resources-v2
+121;13;1;5;12400;Azurita;2500;;Mina 13 nível 2;10;resources-v2
+122;13;2;5;13950;Azurita;5550;;Mina 13 nível 3;10;resources-v2
+123;13;3;5;14950;Azurita;9550;;Mina 13 nível 4;10;resources-v2
+124;13;4;5;15600;Azurita;13950;;Mina 13 nível 5;10;resources-v2
+125;13;5;5;15500;Azurita;19600;;Mina 13 nível 6;10;resources-v2
+126;13;6;5;16550;Azurita;28950;;Mina 13 nível 7;10;resources-v2
+127;13;7;5;16600;Azurita;39950;;Mina 13 nível 8;10;resources-v2
+128;13;8;5;16000;Azurita;50150;;Mina 13 nível 9;10;resources-v2
+129;13;9;5;14100;Azurita;62150;;Mina 13 nível 10;10;resources-v2
+130;13;10;5;11200;Azurita;75300;;Mina 14 nível 1;10;resources-v2
+131;14;1;5;14550;Crisocola;2950;;Mina 14 nível 2;10;resources-v2
+132;14;2;5;16400;Crisocola;6550;;Mina 14 nível 3;10;resources-v2
+133;14;3;5;17550;Crisocola;11200;;Mina 14 nível 4;10;resources-v2
+134;14;4;5;18300;Crisocola;16400;;Mina 14 nível 5;10;resources-v2
+135;14;5;5;18250;Crisocola;23050;;Mina 14 nível 6;10;resources-v2
+136;14;6;5;19450;Crisocola;34000;;Mina 14 nível 7;10;resources-v2
+137;14;7;5;19500;Crisocola;46950;;Mina 14 nível 8;10;resources-v2
+138;14;8;5;18800;Crisocola;58900;;Mina 14 nível 9;10;resources-v2
+139;14;9;5;16550;Crisocola;73050;;Mina 14 nível 10;10;resources-v2
+140;14;10;5;13150;Crisocola;88450;;Mina 15 nível 1;10;resources-v2
+141;15;1;5;16300;Cassiterita;3300;;Mina 15 nível 2;10;resources-v2
+142;15;2;5;18300;Cassiterita;7300;;Mina 15 nível 3;10;resources-v2
+143;15;3;5;19600;Cassiterita;12550;;Mina 15 nível 4;10;resources-v2
+144;15;4;5;20450;Cassiterita;18350;;Mina 15 nível 5;10;resources-v2
+145;15;5;5;20350;Cassiterita;25750;;Mina 15 nível 6;10;resources-v2
+146;15;6;5;21750;Cassiterita;38000;;Mina 15 nível 7;10;resources-v2
+147;15;7;5;21750;Cassiterita;52450;;Mina 15 nível 8;10;resources-v2
+148;15;8;5;21050;Cassiterita;65850;;Mina 15 nível 9;10;resources-v2
+149;15;9;5;18500;Cassiterita;81650;;Mina 15 nível 10;10;resources-v2
+150;15;10;5;14700;Cassiterita;98850;;Mina 16 nível 1;10;resources-v2
+151;16;1;6;14200;Cuprita;2850;;Mina 16 nível 2;10;resources-v2
+152;16;2;6;16000;Cuprita;6400;;Mina 16 nível 3;10;resources-v2
+153;16;3;6;17100;Cuprita;10950;;Mina 16 nível 4;10;resources-v2
+154;16;4;6;17850;Cuprita;16000;;Mina 16 nível 5;10;resources-v2
+155;16;5;6;17800;Cuprita;22450;;Mina 16 nível 6;10;resources-v2
+156;16;6;6;19000;Cuprita;33200;;Mina 16 nível 7;10;resources-v2
+157;16;7;6;19000;Cuprita;45800;;Mina 16 nível 8;10;resources-v2
+158;16;8;6;18350;Cuprita;57500;;Mina 16 nível 9;10;resources-v2
+159;16;9;6;16150;Cuprita;71250;;Mina 16 nível 10;10;resources-v2
+160;16;10;6;12850;Cuprita;86300;;Mina 17 nível 1;10;resources-v2
+161;17;1;6;16700;Covelita;3400;;Mina 17 nível 2;10;resources-v2
+162;17;2;6;18800;Covelita;7500;;Mina 17 nível 3;10;resources-v2
+163;17;3;6;20150;Covelita;12850;;Mina 17 nível 4;10;resources-v2
+164;17;4;6;21050;Covelita;18850;;Mina 17 nível 5;10;resources-v2
+165;17;5;6;20900;Covelita;26450;;Mina 17 nível 6;10;resources-v2
+166;17;6;6;22350;Covelita;39050;;Mina 17 nível 7;10;resources-v2
+167;17;7;6;22350;Covelita;53900;;Mina 17 nível 8;10;resources-v2
+168;17;8;6;21600;Covelita;67600;;Mina 17 nível 9;10;resources-v2
+169;17;9;6;19000;Covelita;83850;;Mina 17 nível 10;10;resources-v2
+170;17;10;6;15100;Covelita;101500;;Mina 18 nível 1;10;resources-v2
+171;18;1;6;18500;Tenorita;3750;;Mina 18 nível 2;10;resources-v2
+172;18;2;6;20850;Tenorita;8300;;Mina 18 nível 3;10;resources-v2
+173;18;3;6;22300;Tenorita;14250;;Mina 18 nível 4;10;resources-v2
+174;18;4;6;23250;Tenorita;20850;;Mina 18 nível 5;10;resources-v2
+175;18;5;6;23150;Tenorita;29250;;Mina 18 nível 6;10;resources-v2
+176;18;6;6;24750;Tenorita;43200;;Mina 18 nível 7;10;resources-v2
+177;18;7;6;24750;Tenorita;59650;;Mina 18 nível 8;10;resources-v2
+178;18;8;6;23900;Tenorita;74850;;Mina 18 nível 9;10;resources-v2
+179;18;9;6;21000;Tenorita;92800;;Mina 18 nível 10;10;resources-v2
+180;18;10;6;16700;Tenorita;112350;;Mina 19 nível 1;10;resources-v2
+181;19;1;7;12200;Calcocita;2450;;Mina 19 nível 2;10;resources-v2
+182;19;2;7;13700;Calcocita;5450;;Mina 19 nível 3;10;resources-v2
+183;19;3;7;14650;Calcocita;9350;;Mina 19 nível 4;10;resources-v2
+184;19;4;7;15300;Calcocita;13700;;Mina 19 nível 5;10;resources-v2
+185;19;5;7;15250;Calcocita;19250;;Mina 19 nível 6;10;resources-v2
+186;19;6;7;16300;Calcocita;28450;;Mina 19 nível 7;10;resources-v2
+187;19;7;7;16300;Calcocita;39250;;Mina 19 nível 8;10;resources-v2
+188;19;8;7;15750;Calcocita;49250;;Mina 19 nível 9;10;resources-v2
+189;19;9;7;13850;Calcocita;61050;;Mina 19 nível 10;10;resources-v2
+190;19;10;7;11000;Calcocita;73950;;Mina 20 nível 1;10;resources-v2
+191;20;1;7;14400;Cobre Solar;2900;;Mina 20 nível 2;10;resources-v2
+192;20;2;7;16200;Cobre Solar;6450;;Mina 20 nível 3;10;resources-v2
+193;20;3;7;17300;Cobre Solar;11050;;Mina 20 nível 4;10;resources-v2
+194;20;4;7;18100;Cobre Solar;16200;;Mina 20 nível 5;10;resources-v2
+195;20;5;7;18000;Cobre Solar;22750;;Mina 20 nível 6;10;resources-v2
+196;20;6;7;19200;Cobre Solar;33550;;Mina 20 nível 7;10;resources-v2
+197;20;7;7;19200;Cobre Solar;46350;;Mina 20 nível 8;10;resources-v2
+198;20;8;7;18550;Cobre Solar;58150;;Mina 20 nível 9;10;resources-v2
+199;20;9;7;16350;Cobre Solar;72100;;Mina 20 nível 10;10;resources-v2
+200;20;10;7;13000;Cobre Solar;87300;;Mina 21 nível 1;10;resources-v2
+201;21;1;7;26200;Ferro;5300;;Mina 21 nível 2;10;resources-v2
+202;21;2;7;29500;Ferro;11800;;Mina 21 nível 3;10;resources-v2
+203;21;3;7;31600;Ferro;20150;;Mina 21 nível 4;10;resources-v2
+204;21;4;7;32950;Ferro;29500;;Mina 21 nível 5;10;resources-v2
+205;21;5;7;32800;Ferro;41450;;Mina 21 nível 6;10;resources-v2
+206;21;6;7;35050;Ferro;61200;;Mina 21 nível 7;10;resources-v2
+207;21;7;7;35050;Ferro;84500;;Mina 21 nível 8;10;resources-v2
+208;21;8;7;33850;Ferro;106000;;Mina 21 nível 9;10;resources-v2
+209;21;9;7;29750;Ferro;131450;;Mina 21 nível 10;10;resources-v2
+210;21;10;7;23650;Ferro;159150;;Mina 22 nível 1;10;resources-v2
+211;22;1;8;14150;Hematita;2850;;Mina 22 nível 2;10;resources-v2
+212;22;2;8;15950;Hematita;6350;;Mina 22 nível 3;10;resources-v2
+213;22;3;8;17050;Hematita;10900;;Mina 22 nível 4;10;resources-v2
+214;22;4;8;17800;Hematita;15950;;Mina 22 nível 5;10;resources-v2
+215;22;5;8;17750;Hematita;22400;;Mina 22 nível 6;10;resources-v2
+216;22;6;8;18950;Hematita;33100;;Mina 22 nível 7;10;resources-v2
+217;22;7;8;18950;Hematita;45650;;Mina 22 nível 8;10;resources-v2
+218;22;8;8;18300;Hematita;57300;;Mina 22 nível 9;10;resources-v2
+219;22;9;8;16100;Hematita;71050;;Mina 22 nível 10;10;resources-v2
+220;22;10;8;12800;Hematita;86050;;Mina 23 nível 1;10;resources-v2
+221;23;1;8;16650;Magnetita;3350;;Mina 23 nível 2;10;resources-v2
+222;23;2;8;18750;Magnetita;7500;;Mina 23 nível 3;10;resources-v2
+223;23;3;8;20050;Magnetita;12800;;Mina 23 nível 4;10;resources-v2
+224;23;4;8;20950;Magnetita;18750;;Mina 23 nível 5;10;resources-v2
+225;23;5;8;20850;Magnetita;26300;;Mina 23 nível 6;10;resources-v2
+226;23;6;8;22250;Magnetita;38900;;Mina 23 nível 7;10;resources-v2
+227;23;7;8;22250;Magnetita;53650;;Mina 23 nível 8;10;resources-v2
+228;23;8;8;21500;Magnetita;67350;;Mina 23 nível 9;10;resources-v2
+229;23;9;8;18900;Magnetita;83500;;Mina 23 nível 10;10;resources-v2
+230;23;10;8;15050;Magnetita;101100;;Mina 24 nível 1;10;resources-v2
+231;24;1;8;18400;Pirita;3700;;Mina 24 nível 2;10;resources-v2
+232;24;2;8;20750;Pirita;8250;;Mina 24 nível 3;10;resources-v2
+233;24;3;8;22200;Pirita;14200;;Mina 24 nível 4;10;resources-v2
+234;24;4;8;23150;Pirita;20750;;Mina 24 nível 5;10;resources-v2
+235;24;5;8;23050;Pirita;29100;;Mina 24 nível 6;10;resources-v2
+236;24;6;8;24600;Pirita;43000;;Mina 24 nível 7;10;resources-v2
+237;24;7;8;24650;Pirita;59350;;Mina 24 nível 8;10;resources-v2
+238;24;8;8;23800;Pirita;74500;;Mina 24 nível 9;10;resources-v2
+239;24;9;8;20900;Pirita;92350;;Mina 24 nível 10;10;resources-v2
+240;24;10;8;16650;Pirita;111850;;Mina 25 nível 1;10;resources-v2
+241;25;1;9;11300;Goethita;2300;;Mina 25 nível 2;10;resources-v2
+242;25;2;9;12700;Goethita;5050;;Mina 25 nível 3;10;resources-v2
+243;25;3;9;13600;Goethita;8700;;Mina 25 nível 4;10;resources-v2
+244;25;4;9;14200;Goethita;12700;;Mina 25 nível 5;10;resources-v2
+245;25;5;9;14100;Goethita;17850;;Mina 25 nível 6;10;resources-v2
+246;25;6;9;15100;Goethita;26350;;Mina 25 nível 7;10;resources-v2
+247;25;7;9;15100;Goethita;36400;;Mina 25 nível 8;10;resources-v2
+248;25;8;9;14600;Goethita;45650;;Mina 25 nível 9;10;resources-v2
+249;25;9;9;12800;Goethita;56600;;Mina 25 nível 10;10;resources-v2
+250;25;10;9;10200;Goethita;68550;;Mina 26 nível 1;10;resources-v2
+251;26;1;9;21900;Ilmenita;4450;;Mina 26 nível 2;10;resources-v2
+252;26;2;9;24650;Ilmenita;9850;;Mina 26 nível 3;10;resources-v2
+253;26;3;9;26400;Ilmenita;16850;;Mina 26 nível 4;10;resources-v2
+254;26;4;9;27550;Ilmenita;24700;;Mina 26 nível 5;10;resources-v2
+255;26;5;9;27400;Ilmenita;34650;;Mina 26 nível 6;10;resources-v2
+256;26;6;9;29300;Ilmenita;51150;;Mina 26 nível 7;10;resources-v2
+257;26;7;9;29300;Ilmenita;70600;;Mina 26 nível 8;10;resources-v2
+258;26;8;9;28300;Ilmenita;88600;;Mina 26 nível 9;10;resources-v2
+259;26;9;9;24900;Ilmenita;109850;;Mina 26 nível 10;10;resources-v2
+260;26;10;9;19800;Ilmenita;133050;;Mina 27 nível 1;10;resources-v2
+261;27;1;9;24250;Cromita;4900;;Mina 27 nível 2;10;resources-v2
+262;27;2;9;27300;Cromita;10900;;Mina 27 nível 3;10;resources-v2
+263;27;3;9;29200;Cromita;18650;;Mina 27 nível 4;10;resources-v2
+264;27;4;9;30500;Cromita;27300;;Mina 27 nível 5;10;resources-v2
+265;27;5;9;30350;Cromita;38350;;Mina 27 nível 6;10;resources-v2
+266;27;6;9;32400;Cromita;56600;;Mina 27 nível 7;10;resources-v2
+267;27;7;9;32450;Cromita;78150;;Mina 27 nível 8;10;resources-v2
+268;27;8;9;31300;Cromita;98100;;Mina 27 nível 9;10;resources-v2
+269;27;9;9;27550;Cromita;121600;;Mina 27 nível 10;10;resources-v2
+270;27;10;9;21900;Cromita;147250;;Mina 28 nível 1;10;resources-v2
+271;28;1;10;15500;Manganês;3150;;Mina 28 nível 2;10;resources-v2
+272;28;2;10;17450;Manganês;6950;;Mina 28 nível 3;10;resources-v2
+273;28;3;10;18650;Manganês;11900;;Mina 28 nível 4;10;resources-v2
+274;28;4;10;19500;Manganês;17450;;Mina 28 nível 5;10;resources-v2
+275;28;5;10;19400;Manganês;24500;;Mina 28 nível 6;10;resources-v2
+276;28;6;10;20700;Manganês;36200;;Mina 28 nível 7;10;resources-v2
+277;28;7;10;20700;Manganês;49950;;Mina 28 nível 8;10;resources-v2
+278;28;8;10;20000;Manganês;62650;;Mina 28 nível 9;10;resources-v2
+279;28;9;10;17600;Manganês;77700;;Mina 28 nível 10;10;resources-v2
+280;28;10;10;14000;Manganês;94100;;Mina 29 nível 1;10;resources-v2
+281;29;1;10;18250;Vanádio;3700;;Mina 29 nível 2;10;resources-v2
+282;29;2;10;20550;Vanádio;8200;;Mina 29 nível 3;10;resources-v2
+283;29;3;10;22000;Vanádio;14050;;Mina 29 nível 4;10;resources-v2
+284;29;4;10;22950;Vanádio;20550;;Mina 29 nível 5;10;resources-v2
+285;29;5;10;22850;Vanádio;28850;;Mina 29 nível 6;10;resources-v2
+286;29;6;10;24400;Vanádio;42600;;Mina 29 nível 7;10;resources-v2
+287;29;7;10;24400;Vanádio;58800;;Mina 29 nível 8;10;resources-v2
+288;29;8;10;23550;Vanádio;73800;;Mina 29 nível 9;10;resources-v2
+289;29;9;10;20700;Vanádio;91500;;Mina 29 nível 10;10;resources-v2
+290;29;10;10;16450;Vanádio;110800;;Mina 30 nível 1;10;resources-v2
+291;30;1;10;20250;Titânio;4100;;Mina 30 nível 2;10;resources-v2
+292;30;2;10;22750;Titânio;9100;;Mina 30 nível 3;10;resources-v2
+293;30;3;10;24350;Titânio;15550;;Mina 30 nível 4;10;resources-v2
+294;30;4;10;25450;Titânio;22800;;Mina 30 nível 5;10;resources-v2
+295;30;5;10;25300;Titânio;31950;;Mina 30 nível 6;10;resources-v2
+296;30;6;10;27050;Titânio;47200;;Mina 30 nível 7;10;resources-v2
+297;30;7;10;27050;Titânio;65200;;Mina 30 nível 8;10;resources-v2
+298;30;8;10;26100;Titânio;81800;;Mina 30 nível 9;10;resources-v2
+299;30;9;10;22950;Titânio;101400;;Mina 30 nível 10;10;resources-v2
+300;30;10;10;18250;Titânio;122800;;Mina 31 nível 1;10;resources-v2
+301;31;1;11;17950;Quartzo;3650;;Mina 31 nível 2;10;resources-v2
+302;31;2;11;20200;Quartzo;8050;;Mina 31 nível 3;10;resources-v2
+303;31;3;11;21650;Quartzo;13800;;Mina 31 nível 4;10;resources-v2
+304;31;4;11;22600;Quartzo;20200;;Mina 31 nível 5;10;resources-v2
+305;31;5;11;22450;Quartzo;28400;;Mina 31 nível 6;10;resources-v2
+306;31;6;11;24000;Quartzo;41950;;Mina 31 nível 7;10;resources-v2
+307;31;7;11;24000;Quartzo;57850;;Mina 31 nível 8;10;resources-v2
+308;31;8;11;23200;Quartzo;72650;;Mina 31 nível 9;10;resources-v2
+309;31;9;11;20400;Quartzo;90050;;Mina 31 nível 10;10;resources-v2
+310;31;10;11;16200;Quartzo;109050;;Mina 32 nível 1;10;resources-v2
+311;32;1;11;21200;Ametista;4300;;Mina 32 nível 2;10;resources-v2
+312;32;2;11;23850;Ametista;9500;;Mina 32 nível 3;10;resources-v2
+313;32;3;11;25500;Ametista;16300;;Mina 32 nível 4;10;resources-v2
+314;32;4;11;26650;Ametista;23850;;Mina 32 nível 5;10;resources-v2
+315;32;5;11;26500;Ametista;33500;;Mina 32 nível 6;10;resources-v2
+316;32;6;11;28300;Ametista;49450;;Mina 32 nível 7;10;resources-v2
+317;32;7;11;28350;Ametista;68300;;Mina 32 nível 8;10;resources-v2
+318;32;8;11;27350;Ametista;85700;;Mina 32 nível 9;10;resources-v2
+319;32;9;11;24050;Ametista;106250;;Mina 32 nível 10;10;resources-v2
+320;32;10;11;19100;Ametista;128650;;Mina 33 nível 1;10;resources-v2
+321;33;1;11;23450;Citrino;4750;;Mina 33 nível 2;10;resources-v2
+322;33;2;11;26350;Citrino;10550;;Mina 33 nível 3;10;resources-v2
+323;33;3;11;28250;Citrino;18050;;Mina 33 nível 4;10;resources-v2
+324;33;4;11;29450;Citrino;26400;;Mina 33 nível 5;10;resources-v2
+325;33;5;11;29300;Citrino;37050;;Mina 33 nível 6;10;resources-v2
+326;33;6;11;31300;Citrino;54700;;Mina 33 nível 7;10;resources-v2
+327;33;7;11;31350;Citrino;75500;;Mina 33 nível 8;10;resources-v2
+328;33;8;11;30250;Citrino;94750;;Mina 33 nível 9;10;resources-v2
+329;33;9;11;26600;Citrino;117500;;Mina 33 nível 10;10;resources-v2
+330;33;10;11;21150;Citrino;142300;;Mina 34 nível 1;10;resources-v2
+331;34;1;12;14750;Fluorita;3000;;Mina 34 nível 2;10;resources-v2
+332;34;2;12;16550;Fluorita;6600;;Mina 34 nível 3;10;resources-v2
+333;34;3;12;17750;Fluorita;11350;;Mina 34 nível 4;10;resources-v2
+334;34;4;12;18500;Fluorita;16600;;Mina 34 nível 5;10;resources-v2
+335;34;5;12;18400;Fluorita;23300;;Mina 34 nível 6;10;resources-v2
+336;34;6;12;19700;Fluorita;34400;;Mina 34 nível 7;10;resources-v2
+337;34;7;12;19700;Fluorita;47450;;Mina 34 nível 8;10;resources-v2
+338;34;8;12;19000;Fluorita;59550;;Mina 34 nível 9;10;resources-v2
+339;34;9;12;16700;Fluorita;73850;;Mina 34 nível 10;10;resources-v2
+340;34;10;12;13300;Fluorita;89400;;Mina 35 nível 1;10;resources-v2
+341;35;1;12;17400;Topázio;3500;;Mina 35 nível 2;10;resources-v2
+342;35;2;12;19550;Topázio;7800;;Mina 35 nível 3;10;resources-v2
+343;35;3;12;20950;Topázio;13350;;Mina 35 nível 4;10;resources-v2
+344;35;4;12;21850;Topázio;19550;;Mina 35 nível 5;10;resources-v2
+345;35;5;12;21750;Topázio;27450;;Mina 35 nível 6;10;resources-v2
+346;35;6;12;23200;Topázio;40550;;Mina 35 nível 7;10;resources-v2
+347;35;7;12;23250;Topázio;56000;;Mina 35 nível 8;10;resources-v2
+348;35;8;12;22450;Topázio;70250;;Mina 35 nível 9;10;resources-v2
+349;35;9;12;19750;Topázio;87100;;Mina 35 nível 10;10;resources-v2
+350;35;10;12;15700;Topázio;105500;;Mina 36 nível 1;10;resources-v2
+351;36;1;12;31700;Turmalina;6400;;Mina 36 nível 2;10;resources-v2
+352;36;2;12;35650;Turmalina;14250;;Mina 36 nível 3;10;resources-v2
+353;36;3;12;38200;Turmalina;24400;;Mina 36 nível 4;10;resources-v2
+354;36;4;12;39850;Turmalina;35700;;Mina 36 nível 5;10;resources-v2
+355;36;5;12;39650;Turmalina;50100;;Mina 36 nível 6;10;resources-v2
+356;36;6;12;42350;Turmalina;74000;;Mina 36 nível 7;10;resources-v2
+357;36;7;12;42400;Turmalina;102150;;Mina 36 nível 8;10;resources-v2
+358;36;8;12;40950;Turmalina;128200;;Mina 36 nível 9;10;resources-v2
+359;36;9;12;36000;Turmalina;158900;;Mina 36 nível 10;10;resources-v2
+360;36;10;12;28600;Turmalina;192450;;Mina 37 nível 1;10;resources-v2
+361;37;1;13;16100;Ágata;3250;;Mina 37 nível 2;10;resources-v2
+362;37;2;13;18100;Ágata;7200;;Mina 37 nível 3;10;resources-v2
+363;37;3;13;19350;Ágata;12350;;Mina 37 nível 4;10;resources-v2
+364;37;4;13;20250;Ágata;18100;;Mina 37 nível 5;10;resources-v2
+365;37;5;13;20100;Ágata;25400;;Mina 37 nível 6;10;resources-v2
+366;37;6;13;21500;Ágata;37550;;Mina 37 nível 7;10;resources-v2
+367;37;7;13;21500;Ágata;51850;;Mina 37 nível 8;10;resources-v2
+368;37;8;13;20750;Ágata;65050;;Mina 37 nível 9;10;resources-v2
+369;37;9;13;18250;Ágata;80650;;Mina 37 nível 10;10;resources-v2
+370;37;10;13;14500;Ágata;97650;;Mina 38 nível 1;10;resources-v2
+371;38;1;13;19000;Jaspe;3850;;Mina 38 nível 2;10;resources-v2
+372;38;2;13;21350;Jaspe;8500;;Mina 38 nível 3;10;resources-v2
+373;38;3;13;22850;Jaspe;14600;;Mina 38 nível 4;10;resources-v2
+374;38;4;13;23850;Jaspe;21350;;Mina 38 nível 5;10;resources-v2
+375;38;5;13;23750;Jaspe;30000;;Mina 38 nível 6;10;resources-v2
+376;38;6;13;25350;Jaspe;44300;;Mina 38 nível 7;10;resources-v2
+377;38;7;13;25350;Jaspe;61150;;Mina 38 nível 8;10;resources-v2
+378;38;8;13;24500;Jaspe;76750;;Mina 38 nível 9;10;resources-v2
+379;38;9;13;21550;Jaspe;95150;;Mina 38 nível 10;10;resources-v2
+380;38;10;13;17150;Jaspe;115250;;Mina 39 nível 1;10;resources-v2
+381;39;1;13;21000;Ônix;4250;;Mina 39 nível 2;10;resources-v2
+382;39;2;13;23600;Ônix;9450;;Mina 39 nível 3;10;resources-v2
+383;39;3;13;25300;Ônix;16150;;Mina 39 nível 4;10;resources-v2
+384;39;4;13;26400;Ônix;23650;;Mina 39 nível 5;10;resources-v2
+385;39;5;13;26250;Ônix;33150;;Mina 39 nível 6;10;resources-v2
+386;39;6;13;28050;Ônix;49000;;Mina 39 nível 7;10;resources-v2
+387;39;7;13;28050;Ônix;67650;;Mina 39 nível 8;10;resources-v2
+388;39;8;13;27100;Ônix;84850;;Mina 39 nível 9;10;resources-v2
+389;39;9;13;23850;Ônix;105200;;Mina 39 nível 10;10;resources-v2
+390;39;10;13;18950;Ônix;127400;;Mina 40 nível 1;10;resources-v2
+391;40;1;14;12450;Cristal Harmônico;2500;;Mina 40 nível 2;10;resources-v2
+392;40;2;14;14000;Cristal Harmônico;5600;;Mina 40 nível 3;10;resources-v2
+393;40;3;14;15000;Cristal Harmônico;9550;;Mina 40 nível 4;10;resources-v2
+394;40;4;14;15650;Cristal Harmônico;14000;;Mina 40 nível 5;10;resources-v2
+395;40;5;14;15550;Cristal Harmônico;19650;;Mina 40 nível 6;10;resources-v2
+396;40;6;14;16650;Cristal Harmônico;29050;;Mina 40 nível 7;10;resources-v2
+397;40;7;14;16650;Cristal Harmônico;40100;;Mina 40 nível 8;10;resources-v2
+398;40;8;14;16050;Cristal Harmônico;50300;;Mina 40 nível 9;10;resources-v2
+399;40;9;14;14150;Cristal Harmônico;62400;;Mina 40 nível 10;10;resources-v2
+400;40;10;14;11250;Cristal Harmônico;75550;;Mina 41 nível 1;10;resources-v2
+401;41;1;14;24250;Prata;4900;;Mina 41 nível 2;10;resources-v2
+402;41;2;14;27250;Prata;10900;;Mina 41 nível 3;10;resources-v2
+403;41;3;14;29200;Prata;18650;;Mina 41 nível 4;10;resources-v2
+404;41;4;14;30450;Prata;27300;;Mina 41 nível 5;10;resources-v2
+405;41;5;14;30300;Prata;38300;;Mina 41 nível 6;10;resources-v2
+406;41;6;14;32400;Prata;56550;;Mina 41 nível 7;10;resources-v2
+407;41;7;14;32400;Prata;78100;;Mina 41 nível 8;10;resources-v2
+408;41;8;14;31300;Prata;98000;;Mina 41 nível 9;10;resources-v2
+409;41;9;14;27500;Prata;121500;;Mina 41 nível 10;10;resources-v2
+410;41;10;14;21850;Prata;147100;;Mina 42 nível 1;10;resources-v2
+411;42;1;14;26800;Ouro;5400;;Mina 42 nível 2;10;resources-v2
+412;42;2;14;30150;Ouro;12050;;Mina 42 nível 3;10;resources-v2
+413;42;3;14;32250;Ouro;20600;;Mina 42 nível 4;10;resources-v2
+414;42;4;14;33700;Ouro;30150;;Mina 42 nível 5;10;resources-v2
+415;42;5;14;33500;Ouro;42350;;Mina 42 nível 6;10;resources-v2
+416;42;6;14;35800;Ouro;62550;;Mina 42 nível 7;10;resources-v2
+417;42;7;14;35800;Ouro;86350;;Mina 42 nível 8;10;resources-v2
+418;42;8;14;34600;Ouro;108350;;Mina 42 nível 9;10;resources-v2
+419;42;9;14;30400;Ouro;134300;;Mina 42 nível 10;10;resources-v2
+420;42;10;14;24200;Ouro;162650;;Mina 43 nível 1;10;resources-v2
+421;43;1;15;16600;Electro;3350;;Mina 43 nível 2;10;resources-v2
+422;43;2;15;18650;Electro;7450;;Mina 43 nível 3;10;resources-v2
+423;43;3;15;19950;Electro;12750;;Mina 43 nível 4;10;resources-v2
+424;43;4;15;20850;Electro;18650;;Mina 43 nível 5;10;resources-v2
+425;43;5;15;20750;Electro;26200;;Mina 43 nível 6;10;resources-v2
+426;43;6;15;22150;Electro;38700;;Mina 43 nível 7;10;resources-v2
+427;43;7;15;22150;Electro;53450;;Mina 43 nível 8;10;resources-v2
+428;43;8;15;21400;Electro;67050;;Mina 43 nível 9;10;resources-v2
+429;43;9;15;18850;Electro;83150;;Mina 43 nível 10;10;resources-v2
+430;43;10;15;14950;Electro;100700;;Mina 44 nível 1;10;resources-v2
+431;44;1;15;19550;Platina;3950;;Mina 44 nível 2;10;resources-v2
+432;44;2;15;22050;Platina;8800;;Mina 44 nível 3;10;resources-v2
+433;44;3;15;23550;Platina;15050;;Mina 44 nível 4;10;resources-v2
+434;44;4;15;24600;Platina;22050;;Mina 44 nível 5;10;resources-v2
+435;44;5;15;24500;Platina;30950;;Mina 44 nível 6;10;resources-v2
+436;44;6;15;26150;Platina;45700;;Mina 44 nível 7;10;resources-v2
+437;44;7;15;26150;Platina;63050;;Mina 44 nível 8;10;resources-v2
+438;44;8;15;25300;Platina;79150;;Mina 44 nível 9;10;resources-v2
+439;44;9;15;22200;Platina;98100;;Mina 44 nível 10;10;resources-v2
+440;44;10;15;17650;Platina;118850;;Mina 45 nível 1;10;resources-v2
+441;45;1;15;21650;Paládio;4350;;Mina 45 nível 2;10;resources-v2
+442;45;2;15;24350;Paládio;9700;;Mina 45 nível 3;10;resources-v2
+443;45;3;15;26050;Paládio;16650;;Mina 45 nível 4;10;resources-v2
+444;45;4;15;27200;Paládio;24400;;Mina 45 nível 5;10;resources-v2
+445;45;5;15;27100;Paládio;34200;;Mina 45 nível 6;10;resources-v2
+446;45;6;15;28950;Paládio;50550;;Mina 45 nível 7;10;resources-v2
+447;45;7;15;28950;Paládio;69750;;Mina 45 nível 8;10;resources-v2
+448;45;8;15;27950;Paládio;87550;;Mina 45 nível 9;10;resources-v2
+449;45;9;15;24600;Paládio;108550;;Mina 45 nível 10;10;resources-v2
+450;45;10;15;19550;Paládio;131450;;Mina 46 nível 1;10;resources-v2
+451;46;1;16;16600;Ródio;3350;;Mina 46 nível 2;10;resources-v2
+452;46;2;16;18700;Ródio;7450;;Mina 46 nível 3;10;resources-v2
+453;46;3;16;20000;Ródio;12800;;Mina 46 nível 4;10;resources-v2
+454;46;4;16;20900;Ródio;18700;;Mina 46 nível 5;10;resources-v2
+455;46;5;16;20800;Ródio;26300;;Mina 46 nível 6;10;resources-v2
+456;46;6;16;22200;Ródio;38800;;Mina 46 nível 7;10;resources-v2
+457;46;7;16;22250;Ródio;53550;;Mina 46 nível 8;10;resources-v2
+458;46;8;16;21450;Ródio;67200;;Mina 46 nível 9;10;resources-v2
+459;46;9;16;18850;Ródio;83350;;Mina 46 nível 10;10;resources-v2
+460;46;10;16;15000;Ródio;100950;;Mina 47 nível 1;10;resources-v2
+461;47;1;16;19600;Irídio;3950;;Mina 47 nível 2;10;resources-v2
+462;47;2;16;22100;Irídio;8800;;Mina 47 nível 3;10;resources-v2
+463;47;3;16;23650;Irídio;15100;;Mina 47 nível 4;10;resources-v2
+464;47;4;16;24650;Irídio;22100;;Mina 47 nível 5;10;resources-v2
+465;47;5;16;24550;Irídio;31000;;Mina 47 nível 6;10;resources-v2
+466;47;6;16;26200;Irídio;45800;;Mina 47 nível 7;10;resources-v2
+467;47;7;16;26250;Irídio;63200;;Mina 47 nível 8;10;resources-v2
+468;47;8;16;25350;Irídio;79350;;Mina 47 nível 9;10;resources-v2
+469;47;9;16;22250;Irídio;98350;;Mina 47 nível 10;10;resources-v2
+470;47;10;16;17700;Irídio;119100;;Mina 48 nível 1;10;resources-v2
+471;48;1;16;21700;Ósmio;4400;;Mina 48 nível 2;10;resources-v2
+472;48;2;16;24400;Ósmio;9750;;Mina 48 nível 3;10;resources-v2
+473;48;3;16;26150;Ósmio;16700;;Mina 48 nível 4;10;resources-v2
+474;48;4;16;27300;Ósmio;24450;;Mina 48 nível 5;10;resources-v2
+475;48;5;16;27150;Ósmio;34300;;Mina 48 nível 6;10;resources-v2
+476;48;6;16;29000;Ósmio;50650;;Mina 48 nível 7;10;resources-v2
+477;48;7;16;29000;Ósmio;69900;;Mina 48 nível 8;10;resources-v2
+478;48;8;16;28000;Ósmio;87750;;Mina 48 nível 9;10;resources-v2
+479;48;9;16;24650;Ósmio;108800;;Mina 48 nível 10;10;resources-v2
+480;48;10;16;19600;Ósmio;131750;;Mina 49 nível 1;10;resources-v2
+481;49;1;17;13450;Oricalco;2700;;Mina 49 nível 2;10;resources-v2
+482;49;2;17;15150;Oricalco;6050;;Mina 49 nível 3;10;resources-v2
+483;49;3;17;16200;Oricalco;10350;;Mina 49 nível 4;10;resources-v2
+484;49;4;17;16950;Oricalco;15150;;Mina 49 nível 5;10;resources-v2
+485;49;5;17;16850;Oricalco;21300;;Mina 49 nível 6;10;resources-v2
+486;49;6;17;18000;Oricalco;31450;;Mina 49 nível 7;10;resources-v2
+487;49;7;17;18000;Oricalco;43400;;Mina 49 nível 8;10;resources-v2
+488;49;8;17;17400;Oricalco;54500;;Mina 49 nível 9;10;resources-v2
+489;49;9;17;15300;Oricalco;67550;;Mina 49 nível 10;10;resources-v2
+490;49;10;17;12150;Oricalco;81800;;Mina 50 nível 1;10;resources-v2
+491;50;1;17;15900;Aurorita;3200;;Mina 50 nível 2;10;resources-v2
+492;50;2;17;17900;Aurorita;7150;;Mina 50 nível 3;10;resources-v2
+493;50;3;17;19150;Aurorita;12250;;Mina 50 nível 4;10;resources-v2
+494;50;4;17;20000;Aurorita;17900;;Mina 50 nível 5;10;resources-v2
+495;50;5;17;19900;Aurorita;25100;;Mina 50 nível 6;10;resources-v2
+496;50;6;17;21250;Aurorita;37100;;Mina 50 nível 7;10;resources-v2
+497;50;7;17;21250;Aurorita;51200;;Mina 50 nível 8;10;resources-v2
+498;50;8;17;20550;Aurorita;64250;;Mina 50 nível 9;10;resources-v2
+499;50;9;17;18050;Aurorita;79700;;Mina 50 nível 10;10;resources-v2
+500;50;10;17;14350;Aurorita;96500;;Mina 51 nível 1;10;resources-v2
+501;51;1;17;29000;Sal Glacial;5850;;Mina 51 nível 2;10;resources-v2
+502;51;2;17;32650;Sal Glacial;13050;;Mina 51 nível 3;10;resources-v2
+503;51;3;17;34950;Sal Glacial;22300;;Mina 51 nível 4;10;resources-v2
+504;51;4;17;36500;Sal Glacial;32650;;Mina 51 nível 5;10;resources-v2
+505;51;5;17;36300;Sal Glacial;45850;;Mina 51 nível 6;10;resources-v2
+506;51;6;17;38750;Sal Glacial;67750;;Mina 51 nível 7;10;resources-v2
+507;51;7;17;38800;Sal Glacial;93500;;Mina 51 nível 8;10;resources-v2
+508;51;8;17;37450;Sal Glacial;117300;;Mina 51 nível 9;10;resources-v2
+509;51;9;17;32950;Sal Glacial;145450;;Mina 51 nível 10;10;resources-v2
+510;51;10;17;26200;Sal Glacial;176150;;Mina 52 nível 1;10;resources-v2
+511;52;1;18;14900;Criolita;3000;;Mina 52 nível 2;10;resources-v2
+512;52;2;18;16750;Criolita;6700;;Mina 52 nível 3;10;resources-v2
+513;52;3;18;17950;Criolita;11450;;Mina 52 nível 4;10;resources-v2
+514;52;4;18;18700;Criolita;16750;;Mina 52 nível 5;10;resources-v2
+515;52;5;18;18600;Criolita;23550;;Mina 52 nível 6;10;resources-v2
+516;52;6;18;19900;Criolita;34750;;Mina 52 nível 7;10;resources-v2
+517;52;7;18;19900;Criolita;47950;;Mina 52 nível 8;10;resources-v2
+518;52;8;18;19250;Criolita;60200;;Mina 52 nível 9;10;resources-v2
+519;52;9;18;16900;Criolita;74650;;Mina 52 nível 10;10;resources-v2
+520;52;10;18;13450;Criolita;90400;;Mina 53 nível 1;10;resources-v2
+521;53;1;18;17550;Aquamarina;3550;;Mina 53 nível 2;10;resources-v2
+522;53;2;18;19750;Aquamarina;7900;;Mina 53 nível 3;10;resources-v2
+523;53;3;18;21150;Aquamarina;13500;;Mina 53 nível 4;10;resources-v2
+524;53;4;18;22100;Aquamarina;19800;;Mina 53 nível 5;10;resources-v2
+525;53;5;18;21950;Aquamarina;27750;;Mina 53 nível 6;10;resources-v2
+526;53;6;18;23450;Aquamarina;41000;;Mina 53 nível 7;10;resources-v2
+527;53;7;18;23500;Aquamarina;56600;;Mina 53 nível 8;10;resources-v2
+528;53;8;18;22700;Aquamarina;71050;;Mina 53 nível 9;10;resources-v2
+529;53;9;18;19950;Aquamarina;88050;;Mina 53 nível 10;10;resources-v2
+530;53;10;18;15850;Aquamarina;106650;;Mina 54 nível 1;10;resources-v2
+531;54;1;18;19450;Celestita;3950;;Mina 54 nível 2;10;resources-v2
+532;54;2;18;21850;Celestita;8750;;Mina 54 nível 3;10;resources-v2
+533;54;3;18;23400;Celestita;14950;;Mina 54 nível 4;10;resources-v2
+534;54;4;18;24450;Celestita;21900;;Mina 54 nível 5;10;resources-v2
+535;54;5;18;24300;Celestita;30700;;Mina 54 nível 6;10;resources-v2
+536;54;6;18;25950;Celestita;45350;;Mina 54 nível 7;10;resources-v2
+537;54;7;18;26000;Celestita;62600;;Mina 54 nível 8;10;resources-v2
+538;54;8;18;25100;Celestita;78600;;Mina 54 nível 9;10;resources-v2
+539;54;9;18;22050;Celestita;97400;;Mina 54 nível 10;10;resources-v2
+540;54;10;18;17550;Celestita;118000;;Mina 55 nível 1;10;resources-v2
+541;55;1;19;12600;Opala Azul;2550;;Mina 55 nível 2;10;resources-v2
+542;55;2;19;14150;Opala Azul;5650;;Mina 55 nível 3;10;resources-v2
+543;55;3;19;15150;Opala Azul;9700;;Mina 55 nível 4;10;resources-v2
+544;55;4;19;15800;Opala Azul;14150;;Mina 55 nível 5;10;resources-v2
+545;55;5;19;15750;Opala Azul;19900;;Mina 55 nível 6;10;resources-v2
+546;55;6;19;16800;Opala Azul;29350;;Mina 55 nível 7;10;resources-v2
+547;55;7;19;16800;Opala Azul;40550;;Mina 55 nível 8;10;resources-v2
+548;55;8;19;16250;Opala Azul;50850;;Mina 55 nível 9;10;resources-v2
+549;55;9;19;14300;Opala Azul;63050;;Mina 55 nível 10;10;resources-v2
+550;55;10;19;11350;Opala Azul;76350;;Mina 56 nível 1;10;resources-v2
+551;56;1;19;24500;Gelo Eterno;4950;;Mina 56 nível 2;10;resources-v2
+552;56;2;19;27550;Gelo Eterno;11000;;Mina 56 nível 3;10;resources-v2
+553;56;3;19;29500;Gelo Eterno;18850;;Mina 56 nível 4;10;resources-v2
+554;56;4;19;30800;Gelo Eterno;27550;;Mina 56 nível 5;10;resources-v2
+555;56;5;19;30650;Gelo Eterno;38700;;Mina 56 nível 6;10;resources-v2
+556;56;6;19;32750;Gelo Eterno;57150;;Mina 56 nível 7;10;resources-v2
+557;56;7;19;32750;Gelo Eterno;78900;;Mina 56 nível 8;10;resources-v2
+558;56;8;19;31600;Gelo Eterno;99050;;Mina 56 nível 9;10;resources-v2
+559;56;9;19;27800;Gelo Eterno;122750;;Mina 56 nível 10;10;resources-v2
+560;56;10;19;22100;Gelo Eterno;148650;;Mina 57 nível 1;10;resources-v2
+561;57;1;19;27100;Safira;5450;;Mina 57 nível 2;10;resources-v2
+562;57;2;19;30500;Safira;12150;;Mina 57 nível 3;10;resources-v2
+563;57;3;19;32600;Safira;20850;;Mina 57 nível 4;10;resources-v2
+564;57;4;19;34050;Safira;30500;;Mina 57 nível 5;10;resources-v2
+565;57;5;19;33900;Safira;42800;;Mina 57 nível 6;10;resources-v2
+566;57;6;19;36200;Safira;63250;;Mina 57 nível 7;10;resources-v2
+567;57;7;19;36200;Safira;87300;;Mina 57 nível 8;10;resources-v2
+568;57;8;19;35000;Safira;109550;;Mina 57 nível 9;10;resources-v2
+569;57;9;19;30750;Safira;135800;;Mina 57 nível 10;10;resources-v2
+570;57;10;19;24450;Safira;164450;;Mina 58 nível 1;10;resources-v2
+571;58;1;20;16050;Cianita;3250;;Mina 58 nível 2;10;resources-v2
+572;58;2;20;18100;Cianita;7200;;Mina 58 nível 3;10;resources-v2
+573;58;3;20;19350;Cianita;12350;;Mina 58 nível 4;10;resources-v2
+574;58;4;20;20200;Cianita;18100;;Mina 58 nível 5;10;resources-v2
+575;58;5;20;20100;Cianita;25400;;Mina 58 nível 6;10;resources-v2
+576;58;6;20;21500;Cianita;37500;;Mina 58 nível 7;10;resources-v2
+577;58;7;20;21500;Cianita;51800;;Mina 58 nível 8;10;resources-v2
+578;58;8;20;20750;Cianita;65000;;Mina 58 nível 9;10;resources-v2
+579;58;9;20;18250;Cianita;80550;;Mina 58 nível 10;10;resources-v2
+580;58;10;20;14500;Cianita;97550;;Mina 59 nível 1;10;resources-v2
+581;59;1;20;18950;Diamante Boreal;3850;;Mina 59 nível 2;10;resources-v2
+582;59;2;20;21350;Diamante Boreal;8500;;Mina 59 nível 3;10;resources-v2
+583;59;3;20;22850;Diamante Boreal;14600;;Mina 59 nível 4;10;resources-v2
+584;59;4;20;23850;Diamante Boreal;21350;;Mina 59 nível 5;10;resources-v2
+585;59;5;20;23700;Diamante Boreal;29950;;Mina 59 nível 6;10;resources-v2
+586;59;6;20;25350;Diamante Boreal;44250;;Mina 59 nível 7;10;resources-v2
+587;59;7;20;25350;Diamante Boreal;61100;;Mina 59 nível 8;10;resources-v2
+588;59;8;20;24500;Diamante Boreal;76700;;Mina 59 nível 9;10;resources-v2
+589;59;9;20;21550;Diamante Boreal;95050;;Mina 59 nível 10;10;resources-v2
+590;59;10;20;17100;Diamante Boreal;115150;;Mina 60 nível 1;10;resources-v2
+591;60;1;20;21000;Coração Glacial;4250;;Mina 60 nível 2;10;resources-v2
+592;60;2;20;23600;Coração Glacial;9400;;Mina 60 nível 3;10;resources-v2
+593;60;3;20;25250;Coração Glacial;16150;;Mina 60 nível 4;10;resources-v2
+594;60;4;20;26400;Coração Glacial;23600;;Mina 60 nível 5;10;resources-v2
+595;60;5;20;26250;Coração Glacial;33150;;Mina 60 nível 6;10;resources-v2
+596;60;6;20;28050;Coração Glacial;48950;;Mina 60 nível 7;10;resources-v2
+597;60;7;20;28050;Coração Glacial;67600;;Mina 60 nível 8;10;resources-v2
+598;60;8;20;27100;Coração Glacial;84850;;Mina 60 nível 9;10;resources-v2
+599;60;9;20;23800;Coração Glacial;105150;;Mina 60 nível 10;10;resources-v2
+600;60;10;20;18950;Coração Glacial;127350;;Mina 61 nível 1;10;resources-v2
+601;61;1;21;16150;Obsidiana;3250;;Mina 61 nível 2;10;resources-v2
+602;61;2;21;18200;Obsidiana;7250;;Mina 61 nível 3;10;resources-v2
+603;61;3;21;19450;Obsidiana;12450;;Mina 61 nível 4;10;resources-v2
+604;61;4;21;20300;Obsidiana;18200;;Mina 61 nível 5;10;resources-v2
+605;61;5;21;20200;Obsidiana;25550;;Mina 61 nível 6;10;resources-v2
+606;61;6;21;21600;Obsidiana;37700;;Mina 61 nível 7;10;resources-v2
+607;61;7;21;21600;Obsidiana;52050;;Mina 61 nível 8;10;resources-v2
+608;61;8;21;20850;Obsidiana;65350;;Mina 61 nível 9;10;resources-v2
+609;61;9;21;18350;Obsidiana;81000;;Mina 61 nível 10;10;resources-v2
+610;61;10;21;14600;Obsidiana;98100;;Mina 62 nível 1;10;resources-v2
+611;62;1;21;19050;Basalto;3850;;Mina 62 nível 2;10;resources-v2
+612;62;2;21;21450;Basalto;8550;;Mina 62 nível 3;10;resources-v2
+613;62;3;21;22950;Basalto;14650;;Mina 62 nível 4;10;resources-v2
+614;62;4;21;23950;Basalto;21450;;Mina 62 nível 5;10;resources-v2
+615;62;5;21;23850;Basalto;30150;;Mina 62 nível 6;10;resources-v2
+616;62;6;21;25500;Basalto;44500;;Mina 62 nível 7;10;resources-v2
+617;62;7;21;25500;Basalto;61450;;Mina 62 nível 8;10;resources-v2
+618;62;8;21;24600;Basalto;77100;;Mina 62 nível 9;10;resources-v2
+619;62;9;21;21650;Basalto;95600;;Mina 62 nível 10;10;resources-v2
+620;62;10;21;17200;Basalto;115750;;Mina 63 nível 1;10;resources-v2
+621;63;1;21;21100;Enxofre;4250;;Mina 63 nível 2;10;resources-v2
+622;63;2;21;23750;Enxofre;9450;;Mina 63 nível 3;10;resources-v2
+623;63;3;21;25400;Enxofre;16250;;Mina 63 nível 4;10;resources-v2
+624;63;4;21;26500;Enxofre;23750;;Mina 63 nível 5;10;resources-v2
+625;63;5;21;26400;Enxofre;33350;;Mina 63 nível 6;10;resources-v2
+626;63;6;21;28200;Enxofre;49250;;Mina 63 nível 7;10;resources-v2
+627;63;7;21;28200;Enxofre;67950;;Mina 63 nível 8;10;resources-v2
+628;63;8;21;27250;Enxofre;85300;;Mina 63 nível 9;10;resources-v2
+629;63;9;21;23950;Enxofre;105750;;Mina 63 nível 10;10;resources-v2
+630;63;10;21;19050;Enxofre;128050;;Mina 64 nível 1;10;resources-v2
+631;64;1;22;13500;Granada;2700;;Mina 64 nível 2;10;resources-v2
+632;64;2;22;15150;Granada;6050;;Mina 64 nível 3;10;resources-v2
+633;64;3;22;16250;Granada;10350;;Mina 64 nível 4;10;resources-v2
+634;64;4;22;16950;Granada;15200;;Mina 64 nível 5;10;resources-v2
+635;64;5;22;16850;Granada;21300;;Mina 64 nível 6;10;resources-v2
+636;64;6;22;18000;Granada;31450;;Mina 64 nível 7;10;resources-v2
+637;64;7;22;18000;Granada;43450;;Mina 64 nível 8;10;resources-v2
+638;64;8;22;17400;Granada;54500;;Mina 64 nível 9;10;resources-v2
+639;64;9;22;15300;Granada;67550;;Mina 64 nível 10;10;resources-v2
+640;64;10;22;12150;Granada;81850;;Mina 65 nível 1;10;resources-v2
+641;65;1;22;15900;Rubi;3200;;Mina 65 nível 2;10;resources-v2
+642;65;2;22;17900;Rubi;7150;;Mina 65 nível 3;10;resources-v2
+643;65;3;22;19150;Rubi;12250;;Mina 65 nível 4;10;resources-v2
+644;65;4;22;20000;Rubi;17900;;Mina 65 nível 5;10;resources-v2
+645;65;5;22;19900;Rubi;25150;;Mina 65 nível 6;10;resources-v2
+646;65;6;22;21250;Rubi;37150;;Mina 65 nível 7;10;resources-v2
+647;65;7;22;21250;Rubi;51250;;Mina 65 nível 8;10;resources-v2
+648;65;8;22;20550;Rubi;64300;;Mina 65 nível 9;10;resources-v2
+649;65;9;22;18050;Rubi;79750;;Mina 65 nível 10;10;resources-v2
+650;65;10;22;14350;Rubi;96550;;Mina 66 nível 1;10;resources-v2
+651;66;1;22;29050;Espinélio;5850;;Mina 66 nível 2;10;resources-v2
+652;66;2;22;32650;Espinélio;13050;;Mina 66 nível 3;10;resources-v2
+653;66;3;22;34950;Espinélio;22350;;Mina 66 nível 4;10;resources-v2
+654;66;4;22;36500;Espinélio;32700;;Mina 66 nível 5;10;resources-v2
+655;66;5;22;36300;Espinélio;45900;;Mina 66 nível 6;10;resources-v2
+656;66;6;22;38800;Espinélio;67750;;Mina 66 nível 7;10;resources-v2
+657;66;7;22;38800;Espinélio;93550;;Mina 66 nível 8;10;resources-v2
+658;66;8;22;37500;Espinélio;117400;;Mina 66 nível 9;10;resources-v2
+659;66;9;22;32950;Espinélio;145550;;Mina 66 nível 10;10;resources-v2
+660;66;10;22;26200;Espinélio;176250;;Mina 67 nível 1;10;resources-v2
+661;67;1;23;13800;Cinábrio;2800;;Mina 67 nível 2;10;resources-v2
+662;67;2;23;15550;Cinábrio;6200;;Mina 67 nível 3;10;resources-v2
+663;67;3;23;16650;Cinábrio;10650;;Mina 67 nível 4;10;resources-v2
+664;67;4;23;17350;Cinábrio;15550;;Mina 67 nível 5;10;resources-v2
+665;67;5;23;17300;Cinábrio;21850;;Mina 67 nível 6;10;resources-v2
+666;67;6;23;18450;Cinábrio;32250;;Mina 67 nível 7;10;resources-v2
+667;67;7;23;18450;Cinábrio;44500;;Mina 67 nível 8;10;resources-v2
+668;67;8;23;17850;Cinábrio;55900;;Mina 67 nível 9;10;resources-v2
+669;67;9;23;15700;Cinábrio;69250;;Mina 67 nível 10;10;resources-v2
+670;67;10;23;12450;Cinábrio;83900;;Mina 68 nível 1;10;resources-v2
+671;68;1;23;16300;Pedra Ígnea;3300;;Mina 68 nível 2;10;resources-v2
+672;68;2;23;18350;Pedra Ígnea;7300;;Mina 68 nível 3;10;resources-v2
+673;68;3;23;19650;Pedra Ígnea;12550;;Mina 68 nível 4;10;resources-v2
+674;68;4;23;20500;Pedra Ígnea;18350;;Mina 68 nível 5;10;resources-v2
+675;68;5;23;20400;Pedra Ígnea;25750;;Mina 68 nível 6;10;resources-v2
+676;68;6;23;21800;Pedra Ígnea;38050;;Mina 68 nível 7;10;resources-v2
+677;68;7;23;21800;Pedra Ígnea;52550;;Mina 68 nível 8;10;resources-v2
+678;68;8;23;21050;Pedra Ígnea;65950;;Mina 68 nível 9;10;resources-v2
+679;68;9;23;18500;Pedra Ígnea;81750;;Mina 68 nível 10;10;resources-v2
+680;68;10;23;14700;Pedra Ígnea;99000;;Mina 69 nível 1;10;resources-v2
+681;69;1;23;18050;Magmita;3650;;Mina 69 nível 2;10;resources-v2
+682;69;2;23;20300;Magmita;8100;;Mina 69 nível 3;10;resources-v2
+683;69;3;23;21700;Magmita;13900;;Mina 69 nível 4;10;resources-v2
+684;69;4;23;22700;Magmita;20300;;Mina 69 nível 5;10;resources-v2
+685;69;5;23;22550;Magmita;28500;;Mina 69 nível 6;10;resources-v2
+686;69;6;23;24100;Magmita;42100;;Mina 69 nível 7;10;resources-v2
+687;69;7;23;24100;Magmita;58100;;Mina 69 nível 8;10;resources-v2
+688;69;8;23;23300;Magmita;72950;;Mina 69 nível 9;10;resources-v2
+689;69;9;23;20500;Magmita;90400;;Mina 69 nível 10;10;resources-v2
+690;69;10;23;16300;Magmita;109500;;Mina 70 nível 1;10;resources-v2
+691;70;1;24;10700;Núcleo Vulcânico;2150;;Mina 70 nível 2;10;resources-v2
+692;70;2;24;12050;Núcleo Vulcânico;4800;;Mina 70 nível 3;10;resources-v2
+693;70;3;24;12900;Núcleo Vulcânico;8250;;Mina 70 nível 4;10;resources-v2
+694;70;4;24;13450;Núcleo Vulcânico;12050;;Mina 70 nível 5;10;resources-v2
+695;70;5;24;13400;Núcleo Vulcânico;16950;;Mina 70 nível 6;10;resources-v2
+696;70;6;24;14300;Núcleo Vulcânico;25000;;Mina 70 nível 7;10;resources-v2
+697;70;7;24;14300;Núcleo Vulcânico;34500;;Mina 70 nível 8;10;resources-v2
+698;70;8;24;13850;Núcleo Vulcânico;43300;;Mina 70 nível 9;10;resources-v2
+699;70;9;24;12150;Núcleo Vulcânico;53700;;Mina 70 nível 10;10;resources-v2
+700;70;10;24;9650;Núcleo Vulcânico;65050;;Mina 71 nível 1;10;resources-v2
+701;71;1;24;20850;Cobalto;4200;;Mina 71 nível 2;10;resources-v2
+702;71;2;24;23450;Cobalto;9350;;Mina 71 nível 3;10;resources-v2
+703;71;3;24;25100;Cobalto;16050;;Mina 71 nível 4;10;resources-v2
+704;71;4;24;26200;Cobalto;23500;;Mina 71 nível 5;10;resources-v2
+705;71;5;24;26100;Cobalto;32950;;Mina 71 nível 6;10;resources-v2
+706;71;6;24;27850;Cobalto;48700;;Mina 71 nível 7;10;resources-v2
+707;71;7;24;27900;Cobalto;67200;;Mina 71 nível 8;10;resources-v2
+708;71;8;24;26950;Cobalto;84350;;Mina 71 nível 9;10;resources-v2
+709;71;9;24;23700;Cobalto;104550;;Mina 71 nível 10;10;resources-v2
+710;71;10;24;18800;Cobalto;126600;;Mina 72 nível 1;10;resources-v2
+711;72;1;24;23050;Níquel;4650;;Mina 72 nível 2;10;resources-v2
+712;72;2;24;25950;Níquel;10350;;Mina 72 nível 3;10;resources-v2
+713;72;3;24;27800;Níquel;17750;;Mina 72 nível 4;10;resources-v2
+714;72;4;24;29000;Níquel;26000;;Mina 72 nível 5;10;resources-v2
+715;72;5;24;28850;Níquel;36450;;Mina 72 nível 6;10;resources-v2
+716;72;6;24;30850;Níquel;53850;;Mina 72 nível 7;10;resources-v2
+717;72;7;24;30850;Níquel;74350;;Mina 72 nível 8;10;resources-v2
+718;72;8;24;29800;Níquel;93300;;Mina 72 nível 9;10;resources-v2
+719;72;9;24;26200;Níquel;115650;;Mina 72 nível 10;10;resources-v2
+720;72;10;24;20800;Níquel;140050;;Mina 73 nível 1;10;resources-v2
+721;73;1;25;14250;Uraninita;2850;;Mina 73 nível 2;10;resources-v2
+722;73;2;25;16000;Uraninita;6400;;Mina 73 nível 3;10;resources-v2
+723;73;3;25;17150;Uraninita;10950;;Mina 73 nível 4;10;resources-v2
+724;73;4;25;17900;Uraninita;16000;;Mina 73 nível 5;10;resources-v2
+725;73;5;25;17800;Uraninita;22500;;Mina 73 nível 6;10;resources-v2
+726;73;6;25;19000;Uraninita;33200;;Mina 73 nível 7;10;resources-v2
+727;73;7;25;19000;Uraninita;45850;;Mina 73 nível 8;10;resources-v2
+728;73;8;25;18350;Uraninita;57550;;Mina 73 nível 9;10;resources-v2
+729;73;9;25;16150;Uraninita;71350;;Mina 73 nível 10;10;resources-v2
+730;73;10;25;12850;Uraninita;86400;;Mina 74 nível 1;10;resources-v2
+731;74;1;25;16800;Tório;3400;;Mina 74 nível 2;10;resources-v2
+732;74;2;25;18900;Tório;7550;;Mina 74 nível 3;10;resources-v2
+733;74;3;25;20200;Tório;12900;;Mina 74 nível 4;10;resources-v2
+734;74;4;25;21100;Tório;18900;;Mina 74 nível 5;10;resources-v2
+735;74;5;25;21000;Tório;26550;;Mina 74 nível 6;10;resources-v2
+736;74;6;25;22450;Tório;39200;;Mina 74 nível 7;10;resources-v2
+737;74;7;25;22450;Tório;54100;;Mina 74 nível 8;10;resources-v2
+738;74;8;25;21700;Tório;67900;;Mina 74 nível 9;10;resources-v2
+739;74;9;25;19050;Tório;84150;;Mina 74 nível 10;10;resources-v2
+740;74;10;25;15150;Tório;101900;;Mina 75 nível 1;10;resources-v2
+741;75;1;25;18550;Autunita;3750;;Mina 75 nível 2;10;resources-v2
+742;75;2;25;20900;Autunita;8350;;Mina 75 nível 3;10;resources-v2
+743;75;3;25;22350;Autunita;14300;;Mina 75 nível 4;10;resources-v2
+744;75;4;25;23350;Autunita;20900;;Mina 75 nível 5;10;resources-v2
+745;75;5;25;23250;Autunita;29350;;Mina 75 nível 6;10;resources-v2
+746;75;6;25;24800;Autunita;43350;;Mina 75 nível 7;10;resources-v2
+747;75;7;25;24850;Autunita;59850;;Mina 75 nível 8;10;resources-v2
+748;75;8;25;24000;Autunita;75100;;Mina 75 nível 9;10;resources-v2
+749;75;9;25;21100;Autunita;93100;;Mina 75 nível 10;10;resources-v2
+750;75;10;25;16750;Autunita;112750;;Mina 76 nível 1;10;resources-v2
+751;76;1;26;14250;Torbernita;2900;;Mina 76 nível 2;10;resources-v2
+752;76;2;26;16050;Torbernita;6400;;Mina 76 nível 3;10;resources-v2
+753;76;3;26;17200;Torbernita;10950;;Mina 76 nível 4;10;resources-v2
+754;76;4;26;17950;Torbernita;16050;;Mina 76 nível 5;10;resources-v2
+755;76;5;26;17850;Torbernita;22550;;Mina 76 nível 6;10;resources-v2
+756;76;6;26;19050;Torbernita;33300;;Mina 76 nível 7;10;resources-v2
+757;76;7;26;19050;Torbernita;45950;;Mina 76 nível 8;10;resources-v2
+758;76;8;26;18400;Torbernita;57700;;Mina 76 nível 9;10;resources-v2
+759;76;9;26;16200;Torbernita;71500;;Mina 76 nível 10;10;resources-v2
+760;76;10;26;12850;Torbernita;86600;;Mina 77 nível 1;10;resources-v2
+761;77;1;26;16850;Peridoto;3400;;Mina 77 nível 2;10;resources-v2
+762;77;2;26;18950;Peridoto;7550;;Mina 77 nível 3;10;resources-v2
+763;77;3;26;20250;Peridoto;12950;;Mina 77 nível 4;10;resources-v2
+764;77;4;26;21150;Peridoto;18950;;Mina 77 nível 5;10;resources-v2
+765;77;5;26;21050;Peridoto;26600;;Mina 77 nível 6;10;resources-v2
+766;77;6;26;22500;Peridoto;39300;;Mina 77 nível 7;10;resources-v2
+767;77;7;26;22500;Peridoto;54250;;Mina 77 nível 8;10;resources-v2
+768;77;8;26;21750;Peridoto;68050;;Mina 77 nível 9;10;resources-v2
+769;77;9;26;19100;Peridoto;84400;;Mina 77 nível 10;10;resources-v2
+770;77;10;26;15200;Peridoto;102200;;Mina 78 nível 1;10;resources-v2
+771;78;1;26;18600;Esmeralda;3750;;Mina 78 nível 2;10;resources-v2
+772;78;2;26;20950;Esmeralda;8350;;Mina 78 nível 3;10;resources-v2
+773;78;3;26;22400;Esmeralda;14300;;Mina 78 nível 4;10;resources-v2
+774;78;4;26;23400;Esmeralda;20950;;Mina 78 nível 5;10;resources-v2
+775;78;5;26;23300;Esmeralda;29450;;Mina 78 nível 6;10;resources-v2
+776;78;6;26;24900;Esmeralda;43450;;Mina 78 nível 7;10;resources-v2
+777;78;7;26;24900;Esmeralda;60000;;Mina 78 nível 8;10;resources-v2
+778;78;8;26;24050;Esmeralda;75300;;Mina 78 nível 9;10;resources-v2
+779;78;9;26;21150;Esmeralda;93350;;Mina 78 nível 10;10;resources-v2
+780;78;10;26;16800;Esmeralda;113050;;Mina 79 nível 1;10;resources-v2
+781;79;1;27;11500;Neonita;2350;;Mina 79 nível 2;10;resources-v2
+782;79;2;27;12950;Neonita;5150;;Mina 79 nível 3;10;resources-v2
+783;79;3;27;13900;Neonita;8850;;Mina 79 nível 4;10;resources-v2
+784;79;4;27;14500;Neonita;12950;;Mina 79 nível 5;10;resources-v2
+785;79;5;27;14400;Neonita;18200;;Mina 79 nível 6;10;resources-v2
+786;79;6;27;15400;Neonita;26900;;Mina 79 nível 7;10;resources-v2
+787;79;7;27;15400;Neonita;37150;;Mina 79 nível 8;10;resources-v2
+788;79;8;27;14900;Neonita;46600;;Mina 79 nível 9;10;resources-v2
+789;79;9;27;13100;Neonita;57750;;Mina 79 nível 10;10;resources-v2
+790;79;10;27;10400;Neonita;69950;;Mina 80 nível 1;10;resources-v2
+791;80;1;27;13600;Cristal Radiante;2750;;Mina 80 nível 2;10;resources-v2
+792;80;2;27;15300;Cristal Radiante;6100;;Mina 80 nível 3;10;resources-v2
+793;80;3;27;16350;Cristal Radiante;10450;;Mina 80 nível 4;10;resources-v2
+794;80;4;27;17100;Cristal Radiante;15300;;Mina 80 nível 5;10;resources-v2
+795;80;5;27;17000;Cristal Radiante;21500;;Mina 80 nível 6;10;resources-v2
+796;80;6;27;18150;Cristal Radiante;31750;;Mina 80 nível 7;10;resources-v2
+797;80;7;27;18200;Cristal Radiante;43800;;Mina 80 nível 8;10;resources-v2
+798;80;8;27;17550;Cristal Radiante;55000;;Mina 80 nível 9;10;resources-v2
+799;80;9;27;15450;Cristal Radiante;68150;;Mina 80 nível 10;10;resources-v2
+800;80;10;27;12250;Cristal Radiante;82550;;Mina 81 nível 1;10;resources-v2
+801;81;1;27;24800;Meteorito;5000;;Mina 81 nível 2;10;resources-v2
+802;81;2;27;27900;Meteorito;11150;;Mina 81 nível 3;10;resources-v2
+803;81;3;27;29900;Meteorito;19100;;Mina 81 nível 4;10;resources-v2
+804;81;4;27;31200;Meteorito;27950;;Mina 81 nível 5;10;resources-v2
+805;81;5;27;31050;Meteorito;39200;;Mina 81 nível 6;10;resources-v2
+806;81;6;27;33150;Meteorito;57950;;Mina 81 nível 7;10;resources-v2
+807;81;7;27;33150;Meteorito;79950;;Mina 81 nível 8;10;resources-v2
+808;81;8;27;32050;Meteorito;100350;;Mina 81 nível 9;10;resources-v2
+809;81;9;27;28150;Meteorito;124400;;Mina 81 nível 10;10;resources-v2
+810;81;10;27;22400;Meteorito;150650;;Mina 82 nível 1;10;resources-v2
+811;82;1;28;12050;Tectita;2450;;Mina 82 nível 2;10;resources-v2
+812;82;2;28;13550;Tectita;5400;;Mina 82 nível 3;10;resources-v2
+813;82;3;28;14500;Tectita;9250;;Mina 82 nível 4;10;resources-v2
+814;82;4;28;15150;Tectita;13550;;Mina 82 nível 5;10;resources-v2
+815;82;5;28;15100;Tectita;19050;;Mina 82 nível 6;10;resources-v2
+816;82;6;28;16100;Tectita;28150;;Mina 82 nível 7;10;resources-v2
+817;82;7;28;16100;Tectita;38850;;Mina 82 nível 8;10;resources-v2
+818;82;8;28;15550;Tectita;48750;;Mina 82 nível 9;10;resources-v2
+819;82;9;28;13700;Tectita;60400;;Mina 82 nível 10;10;resources-v2
+820;82;10;28;10900;Tectita;73150;;Mina 83 nível 1;10;resources-v2
+821;83;1;28;14200;Moldavita;2850;;Mina 83 nível 2;10;resources-v2
+822;83;2;28;16000;Moldavita;6400;;Mina 83 nível 3;10;resources-v2
+823;83;3;28;17150;Moldavita;10950;;Mina 83 nível 4;10;resources-v2
+824;83;4;28;17900;Moldavita;16000;;Mina 83 nível 5;10;resources-v2
+825;83;5;28;17800;Moldavita;22500;;Mina 83 nível 6;10;resources-v2
+826;83;6;28;19000;Moldavita;33200;;Mina 83 nível 7;10;resources-v2
+827;83;7;28;19000;Moldavita;45800;;Mina 83 nível 8;10;resources-v2
+828;83;8;28;18350;Moldavita;57500;;Mina 83 nível 9;10;resources-v2
+829;83;9;28;16150;Moldavita;71300;;Mina 83 nível 10;10;resources-v2
+830;83;10;28;12850;Moldavita;86350;;Mina 84 nível 1;10;resources-v2
+831;84;1;28;15750;Prismarina;3200;;Mina 84 nível 2;10;resources-v2
+832;84;2;28;17700;Prismarina;7050;;Mina 84 nível 3;10;resources-v2
+833;84;3;28;18950;Prismarina;12100;;Mina 84 nível 4;10;resources-v2
+834;84;4;28;19800;Prismarina;17700;;Mina 84 nível 5;10;resources-v2
+835;84;5;28;19700;Prismarina;24850;;Mina 84 nível 6;10;resources-v2
+836;84;6;28;21000;Prismarina;36700;;Mina 84 nível 7;10;resources-v2
+837;84;7;28;21050;Prismarina;50700;;Mina 84 nível 8;10;resources-v2
+838;84;8;28;20300;Prismarina;63600;;Mina 84 nível 9;10;resources-v2
+839;84;9;28;17850;Prismarina;78850;;Mina 84 nível 10;10;resources-v2
+840;84;10;28;14200;Prismarina;95500;;Mina 85 nível 1;10;resources-v2
+841;85;1;29;9250;Pedra Lunar;1850;;Mina 85 nível 2;10;resources-v2
+842;85;2;29;10450;Pedra Lunar;4150;;Mina 85 nível 3;10;resources-v2
+843;85;3;29;11150;Pedra Lunar;7150;;Mina 85 nível 4;10;resources-v2
+844;85;4;29;11650;Pedra Lunar;10450;;Mina 85 nível 5;10;resources-v2
+845;85;5;29;11600;Pedra Lunar;14650;;Mina 85 nível 6;10;resources-v2
+846;85;6;29;12400;Pedra Lunar;21650;;Mina 85 nível 7;10;resources-v2
+847;85;7;29;12400;Pedra Lunar;29900;;Mina 85 nível 8;10;resources-v2
+848;85;8;29;12000;Pedra Lunar;37500;;Mina 85 nível 9;10;resources-v2
+849;85;9;29;10550;Pedra Lunar;46500;;Mina 85 nível 10;10;resources-v2
+850;85;10;29;8350;Pedra Lunar;56300;;Mina 86 nível 1;10;resources-v2
+851;86;1;29;18050;Estelita;3650;;Mina 86 nível 2;10;resources-v2
+852;86;2;29;20300;Estelita;8100;;Mina 86 nível 3;10;resources-v2
+853;86;3;29;21750;Estelita;13900;;Mina 86 nível 4;10;resources-v2
+854;86;4;29;22700;Estelita;20350;;Mina 86 nível 5;10;resources-v2
+855;86;5;29;22600;Estelita;28550;;Mina 86 nível 6;10;resources-v2
+856;86;6;29;24150;Estelita;42150;;Mina 86 nível 7;10;resources-v2
+857;86;7;29;24150;Estelita;58150;;Mina 86 nível 8;10;resources-v2
+858;86;8;29;23300;Estelita;73000;;Mina 86 nível 9;10;resources-v2
+859;86;9;29;20500;Estelita;90500;;Mina 86 nível 10;10;resources-v2
+860;86;10;29;16300;Estelita;109600;;Mina 87 nível 1;10;resources-v2
+861;87;1;29;19950;Adamantita;4050;;Mina 87 nível 2;10;resources-v2
+862;87;2;29;22450;Adamantita;8950;;Mina 87 nível 3;10;resources-v2
+863;87;3;29;24050;Adamantita;15350;;Mina 87 nível 4;10;resources-v2
+864;87;4;29;25100;Adamantita;22500;;Mina 87 nível 5;10;resources-v2
+865;87;5;29;25000;Adamantita;31550;;Mina 87 nível 6;10;resources-v2
+866;87;6;29;26700;Adamantita;46600;;Mina 87 nível 7;10;resources-v2
+867;87;7;29;26700;Adamantita;64350;;Mina 87 nível 8;10;resources-v2
+868;87;8;29;25800;Adamantita;80750;;Mina 87 nível 9;10;resources-v2
+869;87;9;29;22650;Adamantita;100100;;Mina 87 nível 10;10;resources-v2
+870;87;10;29;18000;Adamantita;121250;;Mina 88 nível 1;10;resources-v2
+871;88;1;30;12200;Astrálio;2450;;Mina 88 nível 2;10;resources-v2
+872;88;2;30;13750;Astrálio;5500;;Mina 88 nível 3;10;resources-v2
+873;88;3;30;14700;Astrálio;9400;;Mina 88 nível 4;10;resources-v2
+874;88;4;30;15350;Astrálio;13750;;Mina 88 nível 5;10;resources-v2
+875;88;5;30;15300;Astrálio;19300;;Mina 88 nível 6;10;resources-v2
+876;88;6;30;16350;Astrálio;28550;;Mina 88 nível 7;10;resources-v2
+877;88;7;30;16350;Astrálio;39400;;Mina 88 nível 8;10;resources-v2
+878;88;8;30;15800;Astrálio;49450;;Mina 88 nível 9;10;resources-v2
+879;88;9;30;13900;Astrálio;61300;;Mina 88 nível 10;10;resources-v2
+880;88;10;30;11050;Astrálio;74200;;Mina 89 nível 1;10;resources-v2
+881;89;1;30;14400;Aetherium;2900;;Mina 89 nível 2;10;resources-v2
+882;89;2;30;16250;Aetherium;6500;;Mina 89 nível 3;10;resources-v2
+883;89;3;30;17350;Aetherium;11100;;Mina 89 nível 4;10;resources-v2
+884;89;4;30;18150;Aetherium;16250;;Mina 89 nível 5;10;resources-v2
+885;89;5;30;18050;Aetherium;22800;;Mina 89 nível 6;10;resources-v2
+886;89;6;30;19250;Aetherium;33650;;Mina 89 nível 7;10;resources-v2
+887;89;7;30;19300;Aetherium;46450;;Mina 89 nível 8;10;resources-v2
+888;89;8;30;18600;Aetherium;58300;;Mina 89 nível 9;10;resources-v2
+889;89;9;30;16350;Aetherium;72300;;Mina 89 nível 10;10;resources-v2
+890;89;10;30;13000;Aetherium;87550;;Mina 90 nível 1;10;resources-v2
+891;90;1;30;15950;Coração Estelar;3200;;Mina 90 nível 2;10;resources-v2
+892;90;2;30;17950;Coração Estelar;7150;;Mina 90 nível 3;10;resources-v2
+893;90;3;30;19200;Coração Estelar;12250;;Mina 90 nível 4;10;resources-v2
+894;90;4;30;20050;Coração Estelar;17950;;Mina 90 nível 5;10;resources-v2
+895;90;5;30;19950;Coração Estelar;25200;;Mina 90 nível 6;10;resources-v2
+896;90;6;30;21300;Coração Estelar;37250;;Mina 90 nível 7;10;resources-v2
+897;90;7;30;21350;Coração Estelar;51400;;Mina 90 nível 8;10;resources-v2
+898;90;8;30;20600;Coração Estelar;64500;;Mina 90 nível 9;10;resources-v2
+899;90;9;30;18100;Coração Estelar;80000;;Mina 90 nível 10;10;resources-v2
+900;90;10;30;14400;Coração Estelar;96850;;Mina 91 nível 1;10;resources-v2
+901;91;1;31;11950;Pedra Sombria;2400;;Mina 91 nível 2;10;resources-v2
+902;91;2;31;13450;Pedra Sombria;5350;;Mina 91 nível 3;10;resources-v2
+903;91;3;31;14400;Pedra Sombria;9200;;Mina 91 nível 4;10;resources-v2
+904;91;4;31;15000;Pedra Sombria;13450;;Mina 91 nível 5;10;resources-v2
+905;91;5;31;14950;Pedra Sombria;18850;;Mina 91 nível 6;10;resources-v2
+906;91;6;31;15950;Pedra Sombria;27850;;Mina 91 nível 7;10;resources-v2
+907;91;7;31;15950;Pedra Sombria;38450;;Mina 91 nível 8;10;resources-v2
+908;91;8;31;15400;Pedra Sombria;48250;;Mina 91 nível 9;10;resources-v2
+909;91;9;31;13550;Pedra Sombria;59850;;Mina 91 nível 10;10;resources-v2
+910;91;10;31;10750;Pedra Sombria;72450;;Mina 92 nível 1;10;resources-v2
+911;92;1;31;14100;Noctilita;2850;;Mina 92 nível 2;10;resources-v2
+912;92;2;31;15850;Noctilita;6350;;Mina 92 nível 3;10;resources-v2
+913;92;3;31;16950;Noctilita;10850;;Mina 92 nível 4;10;resources-v2
+914;92;4;31;17700;Noctilita;15850;;Mina 92 nível 5;10;resources-v2
+915;92;5;31;17600;Noctilita;22250;;Mina 92 nível 6;10;resources-v2
+916;92;6;31;18800;Noctilita;32900;;Mina 92 nível 7;10;resources-v2
+917;92;7;31;18850;Noctilita;45400;;Mina 92 nível 8;10;resources-v2
+918;92;8;31;18200;Noctilita;56950;;Mina 92 nível 9;10;resources-v2
+919;92;9;31;16000;Noctilita;70600;;Mina 92 nível 10;10;resources-v2
+920;92;10;31;12700;Noctilita;85500;;Mina 93 nível 1;10;resources-v2
+921;93;1;31;15600;Abissita;3150;;Mina 93 nível 2;10;resources-v2
+922;93;2;31;17550;Abissita;7000;;Mina 93 nível 3;10;resources-v2
+923;93;3;31;18750;Abissita;12000;;Mina 93 nível 4;10;resources-v2
+924;93;4;31;19600;Abissita;17550;;Mina 93 nível 5;10;resources-v2
+925;93;5;31;19500;Abissita;24600;;Mina 93 nível 6;10;resources-v2
+926;93;6;31;20800;Abissita;36350;;Mina 93 nível 7;10;resources-v2
+927;93;7;31;20850;Abissita;50200;;Mina 93 nível 8;10;resources-v2
+928;93;8;31;20100;Abissita;63000;;Mina 93 nível 9;10;resources-v2
+929;93;9;31;17700;Abissita;78100;;Mina 93 nível 10;10;resources-v2
+930;93;10;31;14050;Abissita;94600;;Mina 94 nível 1;10;resources-v2
+931;94;1;32;9400;Oblivita;1900;;Mina 94 nível 2;10;resources-v2
+932;94;2;32;10550;Oblivita;4200;;Mina 94 nível 3;10;resources-v2
+933;94;3;32;11300;Oblivita;7200;;Mina 94 nível 4;10;resources-v2
+934;94;4;32;11800;Oblivita;10550;;Mina 94 nível 5;10;resources-v2
+935;94;5;32;11750;Oblivita;14800;;Mina 94 nível 6;10;resources-v2
+936;94;6;32;12550;Oblivita;21900;;Mina 94 nível 7;10;resources-v2
+937;94;7;32;12550;Oblivita;30200;;Mina 94 nível 8;10;resources-v2
+938;94;8;32;12100;Oblivita;37950;;Mina 94 nível 9;10;resources-v2
+939;94;9;32;10650;Oblivita;47000;;Mina 94 nível 10;10;resources-v2
+940;94;10;32;8450;Oblivita;56950;;Mina 95 nível 1;10;resources-v2
+941;95;1;32;11050;Voidita;2250;;Mina 95 nível 2;10;resources-v2
+942;95;2;32;12450;Voidita;4950;;Mina 95 nível 3;10;resources-v2
+943;95;3;32;13350;Voidita;8500;;Mina 95 nível 4;10;resources-v2
+944;95;4;32;13900;Voidita;12450;;Mina 95 nível 5;10;resources-v2
+945;95;5;32;13850;Voidita;17500;;Mina 95 nível 6;10;resources-v2
+946;95;6;32;14800;Voidita;25850;;Mina 95 nível 7;10;resources-v2
+947;95;7;32;14800;Voidita;35650;;Mina 95 nível 8;10;resources-v2
+948;95;8;32;14300;Voidita;44750;;Mina 95 nível 9;10;resources-v2
+949;95;9;32;12550;Voidita;55500;;Mina 95 nível 10;10;resources-v2
+950;95;10;32;10000;Voidita;67200;;Mina 96 nível 1;10;resources-v2
+951;96;1;32;20200;Eclipse;4100;;Mina 96 nível 2;10;resources-v2
+952;96;2;32;22750;Eclipse;9050;;Mina 96 nível 3;10;resources-v2
+953;96;3;32;24350;Eclipse;15550;;Mina 96 nível 4;10;resources-v2
+954;96;4;32;25400;Eclipse;22750;;Mina 96 nível 5;10;resources-v2
+955;96;5;32;25250;Eclipse;31950;;Mina 96 nível 6;10;resources-v2
+956;96;6;32;27000;Eclipse;47150;;Mina 96 nível 7;10;resources-v2
+957;96;7;32;27000;Eclipse;65100;;Mina 96 nível 8;10;resources-v2
+958;96;8;32;26100;Eclipse;81700;;Mina 96 nível 9;10;resources-v2
+959;96;9;32;22950;Eclipse;101250;;Mina 96 nível 10;10;resources-v2
+960;96;10;32;18250;Eclipse;122650;;Mina 97 nível 1;10;resources-v2
+961;97;1;33;10000;Riftstone;2000;;Mina 97 nível 2;10;resources-v2
+962;97;2;33;11250;Riftstone;4500;;Mina 97 nível 3;10;resources-v2
+963;97;3;33;12050;Riftstone;7700;;Mina 97 nível 4;10;resources-v2
+964;97;4;33;12550;Riftstone;11250;;Mina 97 nível 5;10;resources-v2
+965;97;5;33;12500;Riftstone;15800;;Mina 97 nível 6;10;resources-v2
+966;97;6;33;13350;Riftstone;23350;;Mina 97 nível 7;10;resources-v2
+967;97;7;33;13350;Riftstone;32200;;Mina 97 nível 8;10;resources-v2
+968;97;8;33;12900;Riftstone;40400;;Mina 97 nível 9;10;resources-v2
+969;97;9;33;11350;Riftstone;50100;;Mina 97 nível 10;10;resources-v2
+970;97;10;33;9000;Riftstone;60700;;Mina 98 nível 1;10;resources-v2
+971;98;1;33;11800;Éter Negro;2400;;Mina 98 nível 2;10;resources-v2
+972;98;2;33;13250;Éter Negro;5300;;Mina 98 nível 3;10;resources-v2
+973;98;3;33;14200;Éter Negro;9050;;Mina 98 nível 4;10;resources-v2
+974;98;4;33;14850;Éter Negro;13300;;Mina 98 nível 5;10;resources-v2
+975;98;5;33;14750;Éter Negro;18650;;Mina 98 nível 6;10;resources-v2
+976;98;6;33;15750;Éter Negro;27550;;Mina 98 nível 7;10;resources-v2
+977;98;7;33;15750;Éter Negro;38000;;Mina 98 nível 8;10;resources-v2
+978;98;8;33;15250;Éter Negro;47700;;Mina 98 nível 9;10;resources-v2
+979;98;9;33;13400;Éter Negro;59150;;Mina 98 nível 10;10;resources-v2
+980;98;10;33;10650;Éter Negro;71600;;Mina 99 nível 1;10;resources-v2
+981;99;1;33;13050;Cristal Primordial;2650;;Mina 99 nível 2;10;resources-v2
+982;99;2;33;14700;Cristal Primordial;5850;;Mina 99 nível 3;10;resources-v2
+983;99;3;33;15700;Cristal Primordial;10050;;Mina 99 nível 4;10;resources-v2
+984;99;4;33;16400;Cristal Primordial;14700;;Mina 99 nível 5;10;resources-v2
+985;99;5;33;16300;Cristal Primordial;20600;;Mina 99 nível 6;10;resources-v2
+986;99;6;33;17450;Cristal Primordial;30450;;Mina 99 nível 7;10;resources-v2
+987;99;7;33;17450;Cristal Primordial;42050;;Mina 99 nível 8;10;resources-v2
+988;99;8;33;16850;Cristal Primordial;52750;;Mina 99 nível 9;10;resources-v2
+989;99;9;33;14800;Cristal Primordial;65400;;Mina 99 nível 10;10;resources-v2
+990;99;10;33;11750;Cristal Primordial;79200;;Mina 100 nível 1;10;resources-v2
+991;100;1;34;9250;Núcleo do Vazio;1850;;Mina 100 nível 2;10;resources-v2
+992;100;2;34;10400;Núcleo do Vazio;4150;;Mina 100 nível 3;10;resources-v2
+993;100;3;34;11150;Núcleo do Vazio;7100;;Mina 100 nível 4;10;resources-v2
+994;100;4;34;11600;Núcleo do Vazio;10400;;Mina 100 nível 5;10;resources-v2
+995;100;5;34;11550;Núcleo do Vazio;14600;;Mina 100 nível 6;10;resources-v2
+996;100;6;34;12350;Núcleo do Vazio;21550;;Mina 100 nível 7;10;resources-v2
+997;100;7;34;12350;Núcleo do Vazio;29800;;Mina 100 nível 8;10;resources-v2
+998;100;8;34;11950;Núcleo do Vazio;38550;;Mina 100 nível 9;10;resources-v2
+999;100;9;34;10500;Núcleo do Vazio;49050;;Mina 100 nível 10;10;resources-v2
+1000;100;10;34;8350;Núcleo do Vazio;60650;;Concluir expedição;10;resources-v2

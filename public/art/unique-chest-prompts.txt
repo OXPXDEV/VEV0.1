@@ -1,0 +1,23 @@
+BUILT-IN IMAGE GENERATION PROMPT
+Mode: built-in image_gen; transparent_background: true.
+Use case: stylized-concept
+Asset type: fantasy mining game animation sprite atlas, new premium Unique Chest.
+Primary request: ONE horizontal transparent sprite sheet with EXACTLY THREE equal SQUARE cells in ONE row (3:1 total canvas aspect ratio, ideal 1536x512). The SAME premium chest shown three times, animation states left to right: fully CLOSED / lid OPENING at 45 degrees / lid fully OPEN.
+Visual references: match the previously viewed fantasy mine chest sprite sheets: strong dark brown/black outlines, richly illustrated detailed pixel-art-inspired fantasy game art, warm metallic highlights, tactile hammered surfaces, chibi stout proportions, sharp silhouette and readable at small game sizes. Those images are style references only, this is a new chest design.
+Subject: PREMIUM UNIQUE CHEST of polished very dark black-blue obsidian with elaborate bright golden bands, hinges and corner guards. One white iridescent prismatic faceted crystal inset centered on the front, subtle rainbow facets. Tasteful forged star emblem engraved in golden front plate and small star/forge ornamental details. Stout broad rounded lid, robust feet. Elegant mythical rarity.
+Composition: same 3/4 isometric perspective from above showing front and left side; same exact chest body design, scale, position and ground baseline in each of the three equal cells. Lid hinges at back and opens upward. Center every chest horizontally within its cell; full open lid must remain within its cell. Leave generous transparent margin around all sprites including tallest open lid. Body base at approximately 86% of cell height, body width approximately 68% of cell width. Three item silhouettes must never touch or overlap cell boundaries.
+Interior: empty dark chest interior with neutral white prismatic luminous shimmer only. No visible coins, gems, weapons, objects, loot or specific reward contents. Restrained interior light contained within the silhouette, no surrounding atmospheric glow.
+Scene/backdrop: ACTUAL TRANSPARENT ALPHA BACKGROUND, alpha zero everywhere outside the three isolated chest silhouettes. No floor, no shadows, no backdrop, no pedestal, no checkerboard pattern.
+Constraints: exactly three chests total, no keys, no keyholes, no people, no labels, no text, no letters, no numbers, no watermark, no dividers, no borders. The chest opens without a key. White iridescent crystal must remain consistent across all three poses.
+
+OUTPUT PROVENANCE
+Tool: built-in image_gen__imagegen, transparent_background=true.
+Style references inspected with view_image: public/art/miner-chest-atlas.png and public/art/mining-loot-variants.png; new generation only, originals unchanged.
+Original generator output: C:/Users/Will/.codex/generated_images/01a232dc-c95b-7641-a34a-d8041a7ef2ef/exec-beb0df8f-5b9d-43a8-a4ca-2878fda18b7f.png
+Project copy (unchanged): public/art/unique-chest-atlas.png
+Natural dimensions: 2172x724 PNG with alpha, exactly 3 equal square 724x724 cells in one row.
+Fixed cell rectangles: closed [0,0,724,724]; opening [724,0,724,724]; open [1448,0,724,724].
+Alpha>8 content bounds: closed [97,192,536,485]; opening [811,112,538,565]; open [1522,18,552,659]. All three bases end at y=677.
+Validation: read-only sharp dimensions and alpha scan; 848907 fully transparent pixels. No resizing, cropping, compositing, or alpha modification.
+Visual inspection: three matching obsidian/gold/prismatic-white chests, correct closed/opening/open progression, no key, no specific loot contents, no text, transparent surroundings.
+Generator result metadata: image_url plus output_hint naming generated_images original and directing preservation of original. No other metadata returned.
