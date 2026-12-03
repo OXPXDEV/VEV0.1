@@ -1,0 +1,62 @@
+{
+  "format": "veio-eterno-import-guide/v1",
+  "purpose": "Project documentation for code import; not an official Lovable configuration or repository binding",
+  "name": "Veio Eterno",
+  "source": {
+    "repository": "https://github.com/OXPXDEV/VEV0.1",
+    "framework": "Next.js",
+    "ui": "React",
+    "language": "TypeScript and JavaScript ESM",
+    "runtime": "Node.js 24",
+    "database": "SQLite server-side",
+    "authentication": "Supabase Auth"
+  },
+  "import": {
+    "method": "Lovable dashboard: Import project to Lovable / Upload code",
+    "migrationRequired": true,
+    "includesPlayerRecords": false,
+    "publishAfterOwnerConfirmationOnly": true,
+    "instructions": ["LOVABLE.md", "lovable/IMPORT_PROMPT.md", "lovable/DATABASE.md"]
+  },
+  "entrypoints": {
+    "game": "app/components/Game.tsx",
+    "admin": "app/components/AdminPanel.tsx",
+    "login": "app/components/LoginScreen.tsx",
+    "rules": "lib/game/engine.mjs",
+    "catalog": "lib/game/catalog.mjs",
+    "server": "lib/game/server.ts",
+    "schema": "db/schema.ts",
+    "styles": "app/globals.css",
+    "assets": "ASSET_MANIFEST.json",
+    "environmentTemplate": ".env.example"
+  },
+  "assetDirectory": "public",
+  "migrations": [
+    "drizzle/0000_bizarre_warstar.sql",
+    "drizzle/0001_admin_audit.sql",
+    "drizzle/0002_official_shop.sql",
+    "drizzle/0003_battle_pass.sql",
+    "drizzle/0004_mining_boosts.sql",
+    "drizzle/0005_online_sessions.sql",
+    "drizzle/0006_announcements.sql"
+  ],
+  "requiredFiles": [
+    "package.json", "package-lock.json", "next.config.ts", "tsconfig.json", "proxy.ts",
+    "app/page.tsx", "app/layout.tsx", "app/admin/page.tsx", "app/login/page.tsx",
+    "app/api/game/route.ts", "app/api/admin/route.ts", "app/api/announcements/route.ts",
+    "app/api/admin/shop-cover/route.ts", "app/api/shop-covers/[id]/route.ts",
+    "app/api/payments/route.ts", "app/api/health/route.ts",
+    "app/auth/login/route.ts", "app/auth/callback/route.ts", "app/auth/logout/route.ts",
+    "lib/production/auth.ts", "lib/production/sqlite.mjs", "lib/production/storage.ts",
+    "lib/game/admin-server.ts", "lib/game/market.mjs", "lib/game/shop-server.ts",
+    "lib/game/pass-server.ts", "lib/game/onboarding.mjs", "lib/game/announcements.mjs",
+    "lib/i18n/react.tsx", "lib/game/miner-art.mjs", "lib/game/mine-scene.mjs",
+    "LOVABLE.md", "lovable/IMPORT_PROMPT.md", "lovable/DATABASE.md", "lovable/import-guide.json"
+  ],
+  "validationScripts": ["test:lovable", "test:sync", "test", "typecheck", "build", "test:api"],
+  "officialDocumentation": [
+    "https://docs.lovable.dev/features/projects/import-project",
+    "https://docs.lovable.dev/integrations/github",
+    "https://docs.lovable.dev/introduction/faq"
+  ]
+}

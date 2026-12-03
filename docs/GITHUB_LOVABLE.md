@@ -21,6 +21,8 @@ A sessão autenticada do GitHub Desktop não autentica automaticamente o Git do 
 
 ## Lovable: vínculo ainda pendente
 
+O pacote de importação está documentado em `LOVABLE.md`, com prompt, mapa do banco e guia estruturado em `lovable/`. Use `npm run export:lovable` para gerar o ZIP completo do commit salvo. A existência desses arquivos não muda a conexão remota descrita abaixo.
+
 Em 03/12/2026 o proprietário confirmou o editor `https://lovable.dev/projects/420e4ac5-3153-430c-b541-1fbdb467f4af` (Vaio Project Hub) como destino pretendido. A tela Desenvolvedor → Git → GitHub foi consultada e mostrou **Connected**, repositório **`OXPXDEV/vaio-project-hub`**, branch **`main`**. Logo, pushes para VEV0.1 não chegam a esse projeto. A mensagem anterior apontava para `OXPXDEV/simple-project`, mas esse não é mais o vínculo observado. Esta configuração local não altera o vínculo remoto.
 
 O Git sync do Lovable sincroniza a branch ativa de um repositório criado/vinculado pelo próprio Lovable. A documentação oficial não oferece conexão direta a qualquer repositório já existente. A importação por ZIP cria/reconstrói um projeto Lovable e pode migrar framework, autenticação e banco. Este jogo usa Next/Supabase Auth/SQLite; uma adaptação precisa de validação funcional própria antes de substituir a distribuição atual.

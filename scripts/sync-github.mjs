@@ -67,7 +67,7 @@ try {
   git('fetch', 'origin', 'main');
   git('merge-base', '--is-ancestor', 'origin/main', 'HEAD');
   const before = snapshot(candidateFiles());
-  for (const script of ['test:sync', 'test', 'typecheck', 'build', 'test:api']) runNpmScript(script);
+  for (const script of ['test:sync', 'test:lovable', 'test', 'typecheck', 'build', 'test:api']) runNpmScript(script);
   const files = candidateFiles();
   validatePaths(files);
   if (before !== snapshot(files)) throw new Error('Arquivos mudaram durante as verificações. Revise e execute novamente.');

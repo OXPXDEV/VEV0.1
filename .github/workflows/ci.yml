@@ -12,6 +12,7 @@ jobs:
       - run: npm ci
       - run: npm audit --omit=dev
       - run: npm run test:sync
+      - run: npm run test:lovable
       - run: npm test
       - run: npm run typecheck
       - run: npm run build
