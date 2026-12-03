@@ -8,7 +8,7 @@ O assistente deve enviar cada alteração concluída e validada conforme `AGENTS
 
 Fluxo pelo Desktop: Fetch origin, revisar alterações, executar os checks de `package.json`, Commit to main, Push origin. Se houver commits novos no remoto, reconciliar primeiro, preservando as mudanças dos dois lados. O CI existente roda em cada push e não faz deploy.
 
-Alternativa por comando, com Node 24 e dependências instaladas:
+Alternativa por comando, com Node 24, dependências instaladas e autenticação de escrita do Git configurada:
 
 ```sh
 npm run sync:github -- --check
@@ -17,9 +17,11 @@ npm run sync:github -- --message "Descrever a alteração concluída"
 
 `--check` só confere o destino, branch e nomes de arquivos. O envio completo busca o remoto, interrompe se houver commits remotos ausentes localmente, executa testes/tipos/build/integração, verifica se os arquivos permaneceram iguais durante os checks, cria commit e faz push sem força. Um erro interrompe o processo; alterações remotas exigem reconciliação. A verificação de nomes não substitui a revisão de segredos no diff. `.env`, banco, backups e estado local permanecem fora do Git.
 
+A sessão autenticada do GitHub Desktop não autentica automaticamente o Git do terminal. Nesta máquina a leitura do remoto funcionou, mas o primeiro push pelo Git do terminal pediu autenticação; nesse caso, concluir pelo botão Push origin do Desktop. Não extrair tokens do aplicativo nem gravar credenciais neste projeto.
+
 ## Lovable: vínculo ainda pendente
 
-Em 03/12/2026 o proprietário confirmou o editor `https://lovable.dev/projects/420e4ac5-3153-430c-b541-1fbdb467f4af` (Vaio Project Hub) como destino pretendido, mas ainda não foi confirmado o vínculo efetivo com VEV0.1. A mensagem anterior apontava para `OXPXDEV/simple-project`. Esta configuração local não corrige o vínculo remoto.
+Em 03/12/2026 o proprietário confirmou o editor `https://lovable.dev/projects/420e4ac5-3153-430c-b541-1fbdb467f4af` (Vaio Project Hub) como destino pretendido. A tela Desenvolvedor → Git → GitHub foi consultada e mostrou **Connected**, repositório **`OXPXDEV/vaio-project-hub`**, branch **`main`**. Logo, pushes para VEV0.1 não chegam a esse projeto. A mensagem anterior apontava para `OXPXDEV/simple-project`, mas esse não é mais o vínculo observado. Esta configuração local não altera o vínculo remoto.
 
 O Git sync do Lovable sincroniza a branch ativa de um repositório criado/vinculado pelo próprio Lovable. A documentação oficial não oferece conexão direta a qualquer repositório já existente. A importação por ZIP cria/reconstrói um projeto Lovable e pode migrar framework, autenticação e banco. Este jogo usa Next/Supabase Auth/SQLite; uma adaptação precisa de validação funcional própria antes de substituir a distribuição atual.
 
