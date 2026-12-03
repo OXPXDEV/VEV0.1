@@ -6,6 +6,8 @@
     "node": ">=24.0.0 <25"
   },
   "scripts": {
+    "sync:github": "node scripts/sync-github.mjs",
+    "test:sync": "node --test tests/github-sync.test.mjs",
     "dev": "next dev --webpack",
     "build": "next build --webpack",
     "start": "node --env-file-if-exists=.env scripts/start.mjs",

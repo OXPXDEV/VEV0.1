@@ -2,6 +2,8 @@
 
 Código completo do jogo para executar fora do ChatGPT Sites. Inclui frontend, backend, sprites, mapas, regras, inventário, mercados, administração, loja, baús, passe, missões e migrations. Não contém credenciais, dados dos jogadores nem publicação automática.
 
+O fluxo de atualização pelo GitHub Desktop e pelo comando `npm run sync:github` está em `docs/GITHUB_LOVABLE.md`. Envios de código e publicação são etapas separadas: o site só deve ser publicado após confirmação do proprietário. O vínculo do Lovable ainda precisa ser conferido no serviço.
+
 ## Avisos e atualizações
 
 O sino no cabeçalho abre a central de avisos. Mensagens ativas e ainda não lidas aparecem em uma janela central ao entrar ou durante o jogo, com verificação a cada 30 segundos enquanto a página estiver visível. A mineração continua. O tutorial, o resumo offline, confirmações e a abertura de baús têm prioridade; avisos aguardam essas interações terminarem.
