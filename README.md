@@ -1,10 +1,14 @@
-# Veio Eterno — distribuição independente 0.40.0
+# Veio Eterno — distribuição independente 0.41.0
 
 Código completo do jogo para executar fora do ChatGPT Sites. Inclui frontend, backend, sprites, mapas, regras, inventário, mercados, administração, loja, baús, passe, missões e migrations. Não contém credenciais, dados dos jogadores nem publicação automática.
 
 O fluxo de atualização pelo GitHub Desktop e pelo comando `npm run sync:github` está em `docs/GITHUB_LOVABLE.md`. Envios de código e publicação são etapas separadas: o site só deve ser publicado após confirmação do proprietário. O vínculo do Lovable ainda precisa ser conferido no serviço.
 
 Para levar o jogo ao Lovable, leia **[LOVABLE.md](LOVABLE.md)**. O repositório inclui instruções de importação, mapa do banco e `npm run export:lovable` para gerar um ZIP completo a partir do commit salvo, sem dados locais. O importador ainda precisa adaptar e verificar Next/SQLite na plataforma de destino; estes arquivos não mudam automaticamente o vínculo de repositório.
+
+## Pesca
+
+O seletor MINA / PESCA libera o rio ao descobrir a quinta mina. Mineração e pesca produzem em paralelo, com até 20 trabalhadores em cada equipe. A pesca inclui 60 peixes, 18 pescadores, dez varas, tutorial, baús, inventário, mercado, oficina e administração. Cada captura é carregada até o baú da cabana e só entra no inventário depois do depósito. Veja [docs/PESCA.md](docs/PESCA.md) para regras, economia e persistência.
 
 ## Avisos e atualizações
 

@@ -1,7 +1,7 @@
 {
-  "sourceVersion": "0.37.0",
-  "count": 45,
-  "totalBytes": 53614950,
+  "sourceVersion": "0.41.0",
+  "count": 54,
+  "totalBytes": 69257508,
   "assets": [
     {
       "path": "public/art/asset-manifest.json",
@@ -37,6 +37,51 @@
       "path": "public/art/exploration-island.png",
       "bytes": 3634178,
       "sha256": "bc0724d24792aba27ad154bb7f441c29cdf37bcc99df47a65ea49f8281adbce9"
+    },
+    {
+      "path": "public/art/fishing/art-prompts.txt",
+      "bytes": 5455,
+      "sha256": "201d409cf8d84ad494547efa722c0f77131e4a246a41c37bc1a443d98af9dd6a"
+    },
+    {
+      "path": "public/art/fishing/atlas-metadata.json",
+      "bytes": 75258,
+      "sha256": "ca63c37b5eea134f18efe856925be756a09da50d2f16623e504c2ce5da0498c6"
+    },
+    {
+      "path": "public/art/fishing/fish-atlas.png",
+      "bytes": 2439714,
+      "sha256": "1f082c413a51b7b33b31c29eae27e8459ac1e76035443d0cc2441068501284be"
+    },
+    {
+      "path": "public/art/fishing/fishers-atlas.png",
+      "bytes": 2014354,
+      "sha256": "25cba75081476f9b005b1b4ac6ed2c9568fc76230006df12d228b626b85d4d98"
+    },
+    {
+      "path": "public/art/fishing/fishers-work-0.png",
+      "bytes": 2532750,
+      "sha256": "ce2c2a6349bd490e77542f6a3fb7b6b235727834a76b5ff93720ef33ee437d34"
+    },
+    {
+      "path": "public/art/fishing/fishers-work-1.png",
+      "bytes": 2605838,
+      "sha256": "177cc1517f0e7ce0745d75972d794b2f6163edf2baf416d9cb112303fb0c22f0"
+    },
+    {
+      "path": "public/art/fishing/fishers-work-2.png",
+      "bytes": 2601699,
+      "sha256": "73d50d19ffea29f221f4d2873db97f599c60dbcbd2a0159ff6f880d6d08f1232"
+    },
+    {
+      "path": "public/art/fishing/fishing-props-atlas.png",
+      "bytes": 2282149,
+      "sha256": "45fc5ad1a05673b7c864a7f0719383107c085af217c4d759e36e4f9ed8fef4eb"
+    },
+    {
+      "path": "public/art/fishing/rods-atlas.png",
+      "bytes": 1085341,
+      "sha256": "9fe99733ae9ca8d3f90a7230ced8b80700b90924fcb7004e54f9ea0a6eee3f8a"
     },
     {
       "path": "public/art/generation-prompts.txt",

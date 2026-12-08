@@ -98,6 +98,36 @@ test('production auth, persisted economy, admin covers and Vercel-style proxy',a
   const form=new FormData();form.set('cover',new Blob([png],{type:'image/png'}),'cover.png');
   const upload=await fetch(base+'/api/admin/shop-cover',{method:'POST',headers:{Origin:base,Cookie:admin},body:form});const cover=await upload.json();assert.equal(upload.status,200,JSON.stringify(cover));
   const image=await fetch(base+cover.cover,{headers:{Cookie:player}});assert.equal(image.status,200);assert.deepEqual(Buffer.from(await image.arrayBuffer()),png);
+
+  // Fishing uses the same authenticated API, save versions, idempotency and escrow.
+  assert.equal((await call('/api/admin?view=fishing',undefined,player)).status,403);
+  let fishingAdmin=await call('/api/admin?view=fishing',undefined,admin);assert.equal(fishingAdmin.status,200);
+  const fishingConfig={type:'fishingConfig',expectedVersion:fishingAdmin.fishing.settings.version,config:{...fishingAdmin.fishing.settings,depositSeconds:2.5},key:randomUUID(),reason:'Validar configuração da pesca'};
+  assert.equal((await call('/api/admin',fishingConfig,player)).status,403);
+  const savedFishing=await call('/api/admin',fishingConfig,admin);assert.equal(savedFishing.status,200,JSON.stringify(savedFishing));assert.equal(savedFishing.fishing.settings.version,1);
+  assert.equal((await call('/api/admin',fishingConfig,admin)).replayed,true);
+  async function playerAdjust(target,action){const detail=await call('/api/admin?view=player&id='+target,undefined,admin);return call('/api/admin',{...action,target,expectedVersion:detail.detail.version,reason:'Teste integrado da pesca',key:randomUUID()},admin);}
+  assert.equal((await playerAdjust('test-player',{type:'progression',depth:41,currentDepth:41,slots:2})).status,200);
+  const fishingStarter={type:'fishing.starter',key:randomUUID()},starterResults=await Promise.all([call('/api/game',fishingStarter,player),call('/api/game',fishingStarter,player)]);assert.ok(starterResults.every(x=>x.status===200));
+  const fishingKit=await call('/api/game',undefined,player);assert.equal(fishingKit.state.fishing.chests,1);assert.equal(fishingKit.state.fishing.keys,1);assert.equal(fishingKit.state.fishing.rods.length,1);
+  const fishOpen={type:'fishing.openChest',quantity:1,key:randomUUID()},fishRolls=await Promise.all([call('/api/game',fishOpen,player),call('/api/game',fishOpen,player)]);assert.ok(fishRolls.every(x=>x.status===200));
+  const fishWon=await call('/api/game',undefined,player);assert.equal(fishWon.state.fishing.fishers.length,1);assert.equal(fishWon.state.fishing.fishers[0].rarity,0);assert.equal(fishWon.state.fishing.chests,0);assert.equal(fishWon.state.fishing.keys,0);
+  const fishEquipped=await call('/api/game',{type:'fishing.assign',slot:0,id:fishWon.state.fishing.fishers[0].id,key:randomUUID()},player);assert.equal(fishEquipped.status,200);assert.equal(fishEquipped.state.fishing.fishers[0].rod.tier,0);
+  assert.equal((await playerAdjust('test-player',{type:'grantFishing',kind:'fish',itemId:'fish-5',quantity:10})).status,200);
+  const grantRod=await playerAdjust('test-player',{type:'grantFishing',kind:'rod',itemId:'rod-2',quantity:2});assert.equal(grantRod.status,200);assert.equal(grantRod.detail.state.fishing.rods.length,2);
+  assert.equal((await playerAdjust('test-player',{type:'grantFishing',kind:'fisher',itemId:8,quantity:1,rarity:3,level:7,passive:2})).status,200);
+  assert.equal((await call('/api/game',{type:'fishing.lock',fishId:'fish-5',locked:true,key:randomUUID()},player)).status,200);
+  assert.equal((await call('/api/game',{type:'list',kind:'fish',itemId:'fish-5',quantity:2,price:7,currency:'gold',key:randomUUID()},player)).status,400);
+  await call('/api/game',{type:'fishing.lock',fishId:'fish-5',locked:false,key:randomUUID()},player);
+  const fishList={type:'list',kind:'fish',itemId:'fish-5',quantity:2,price:7,currency:'gold',key:randomUUID()};assert.equal((await call('/api/game',fishList,player)).status,200);
+  let fishMarket=await call('/api/game?section=market',undefined,admin),fishListing=fishMarket.listings.find(l=>l.kind==='fish'&&l.seller==='test-player');assert.ok(fishListing);
+  const fishBuy={type:'buy',id:fishListing.id,key:randomUUID()},fishBuys=await Promise.all([call('/api/game',fishBuy,admin),call('/api/game',fishBuy,admin)]);assert.ok(fishBuys.every(x=>x.status===200));
+  assert.equal((await call('/api/game',undefined,admin)).state.fishing.fish['fish-5'],2);
+  const fishBalance=await call('/api/game',undefined,player);assert.equal(fishBalance.state.fishing.fish['fish-5'],8);
+  assert.equal((await call('/api/game',{type:'list',kind:'fish',itemId:'fish-5',quantity:2,price:7,currency:'lumita',key:randomUUID()},player)).status,200);
+  const fishLock=await call('/api/game',{type:'fishing.lock',fishId:'fish-5',locked:true,key:randomUUID()},player);assert.equal(fishLock.status,200);assert.equal(fishLock.state.fishing.fish['fish-5'],8);
+  assert.equal((await call('/api/game?section=market',undefined,player)).listings.filter(l=>l.kind==='fish'&&l.seller==='test-player').length,0);
+  const persistedFisherId=fishWon.state.fishing.fishers[0].id;
   // Restart the actual process against the same SQLite file.
   backend.kill('SIGTERM');await new Promise(r=>backend.once('exit',r));
   const proxyPort=await freePort(),frontend=`http://127.0.0.1:${proxyPort}`,secret='isolated-test-proxy-secret-32-characters';
@@ -105,7 +135,7 @@ test('production auth, persisted economy, admin covers and Vercel-style proxy',a
   await boot({...env,PORT:String(proxyPort),APP_ORIGIN:frontend,BACKEND_URL:base,BACKEND_PROXY_SECRET:secret});
   assert.equal((await call('/api/game',undefined,player)).status,403);
   const proxyCookie=await login('player@example.test',frontend),persisted=await call('/api/game',undefined,proxyCookie,frontend,frontend);
-  assert.equal(persisted.status,200);assert.equal(persisted.state.lumita,after.state.lumita);
+  assert.equal(persisted.status,200);assert.equal(persisted.state.lumita,after.state.lumita);assert.equal(persisted.state.fishing.fishers[0].id,persistedFisherId);assert.equal(persisted.state.fishing.settings.depositSeconds,2.5);assert.equal(persisted.state.fishing.fish['fish-5'],8);
   const persistedNotices=await call('/api/announcements',undefined,proxyCookie,frontend,frontend);assert.equal(persistedNotices.status,200);assert.equal(persistedNotices.items.length,1);assert.equal(persistedNotices.items[0].id,noticeId);assert.equal(persistedNotices.items[0].version,2);assert.ok(persistedNotices.items[0].readAt);
   assert.equal((await call('/api/game',{type:'deposit',amount:1000,key:randomUUID()},proxyCookie,frontend,frontend)).status,200);
   const shop=await call('/api/game?section=shop',undefined,proxyCookie,frontend,frontend),offer=shop.offers.find(o=>o.id==='official-unique-chest');

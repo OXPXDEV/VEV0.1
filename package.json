@@ -1,6 +1,6 @@
 {
   "name": "veio-eterno",
-  "version": "0.40.0",
+  "version": "0.41.0",
   "private": true,
   "engines": {
     "node": ">=24.0.0 <25"
@@ -14,7 +14,7 @@
     "build": "next build --webpack",
     "start": "node --env-file-if-exists=.env scripts/start.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/battle-pass.test.mjs tests/chest-inventory.test.mjs tests/shop.test.mjs tests/unique-chest.test.mjs tests/chest-families.test.mjs tests/admin.test.mjs tests/engine.test.mjs tests/mine-scene.test.mjs tests/miner-animation.test.mjs tests/chests.test.mjs tests/requested-fixes.test.mjs tests/tools.test.mjs tests/inventory.test.mjs tests/market.test.mjs tests/progression.test.mjs tests/miner-activity.test.mjs tests/forge-discovery.test.mjs tests/composition-counts.test.mjs tests/ore-sales.test.mjs tests/relics.test.mjs tests/mine-depths.test.mjs tests/resource-progression.test.mjs tests/boosts.test.mjs tests/chest-batch.test.mjs tests/mine-expansion.test.mjs tests/atlas-regions.test.mjs tests/admin-reason.test.mjs tests/pass-missions.test.mjs tests/production.test.mjs tests/i18n.test.mjs tests/onboarding.test.mjs tests/announcements.test.mjs tests/announcements-storage.test.mjs",
+    "test": "node --test tests/battle-pass.test.mjs tests/chest-inventory.test.mjs tests/shop.test.mjs tests/unique-chest.test.mjs tests/chest-families.test.mjs tests/admin.test.mjs tests/engine.test.mjs tests/mine-scene.test.mjs tests/miner-animation.test.mjs tests/chests.test.mjs tests/requested-fixes.test.mjs tests/tools.test.mjs tests/inventory.test.mjs tests/market.test.mjs tests/progression.test.mjs tests/miner-activity.test.mjs tests/forge-discovery.test.mjs tests/composition-counts.test.mjs tests/ore-sales.test.mjs tests/relics.test.mjs tests/mine-depths.test.mjs tests/resource-progression.test.mjs tests/boosts.test.mjs tests/chest-batch.test.mjs tests/mine-expansion.test.mjs tests/atlas-regions.test.mjs tests/admin-reason.test.mjs tests/pass-missions.test.mjs tests/production.test.mjs tests/i18n.test.mjs tests/onboarding.test.mjs tests/announcements.test.mjs tests/announcements-storage.test.mjs tests/fishing.test.mjs",
     "test:api": "node --test tests/production.api.integration.mjs",
     "test:balance": "node tools/validate-balance.mjs 500",
     "db:migrate": "node --env-file-if-exists=.env scripts/migrate.mjs",

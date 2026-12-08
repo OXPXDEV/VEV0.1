@@ -16,7 +16,11 @@
     "migrationRequired": true,
     "includesPlayerRecords": false,
     "publishAfterOwnerConfirmationOnly": true,
-    "instructions": ["LOVABLE.md", "lovable/IMPORT_PROMPT.md", "lovable/DATABASE.md"]
+    "instructions": [
+      "LOVABLE.md",
+      "lovable/IMPORT_PROMPT.md",
+      "lovable/DATABASE.md"
+    ]
   },
   "entrypoints": {
     "game": "app/components/Game.tsx",
@@ -28,7 +32,9 @@
     "schema": "db/schema.ts",
     "styles": "app/globals.css",
     "assets": "ASSET_MANIFEST.json",
-    "environmentTemplate": ".env.example"
+    "environmentTemplate": ".env.example",
+    "fishingRules": "lib/game/fishing.mjs",
+    "fishingUI": "app/components/Fishing.tsx"
   },
   "assetDirectory": "public",
   "migrations": [
@@ -41,19 +47,55 @@
     "drizzle/0006_announcements.sql"
   ],
   "requiredFiles": [
-    "package.json", "package-lock.json", "next.config.ts", "tsconfig.json", "proxy.ts",
-    "app/page.tsx", "app/layout.tsx", "app/admin/page.tsx", "app/login/page.tsx",
-    "app/api/game/route.ts", "app/api/admin/route.ts", "app/api/announcements/route.ts",
-    "app/api/admin/shop-cover/route.ts", "app/api/shop-covers/[id]/route.ts",
-    "app/api/payments/route.ts", "app/api/health/route.ts",
-    "app/auth/login/route.ts", "app/auth/callback/route.ts", "app/auth/logout/route.ts",
-    "lib/production/auth.ts", "lib/production/sqlite.mjs", "lib/production/storage.ts",
-    "lib/game/admin-server.ts", "lib/game/market.mjs", "lib/game/shop-server.ts",
-    "lib/game/pass-server.ts", "lib/game/onboarding.mjs", "lib/game/announcements.mjs",
-    "lib/i18n/react.tsx", "lib/game/miner-art.mjs", "lib/game/mine-scene.mjs",
-    "LOVABLE.md", "lovable/IMPORT_PROMPT.md", "lovable/DATABASE.md", "lovable/import-guide.json"
+    "package.json",
+    "package-lock.json",
+    "next.config.ts",
+    "tsconfig.json",
+    "proxy.ts",
+    "app/page.tsx",
+    "app/layout.tsx",
+    "app/admin/page.tsx",
+    "app/login/page.tsx",
+    "app/api/game/route.ts",
+    "app/api/admin/route.ts",
+    "app/api/announcements/route.ts",
+    "app/api/admin/shop-cover/route.ts",
+    "app/api/shop-covers/[id]/route.ts",
+    "app/api/payments/route.ts",
+    "app/api/health/route.ts",
+    "app/auth/login/route.ts",
+    "app/auth/callback/route.ts",
+    "app/auth/logout/route.ts",
+    "lib/production/auth.ts",
+    "lib/production/sqlite.mjs",
+    "lib/production/storage.ts",
+    "lib/game/admin-server.ts",
+    "lib/game/market.mjs",
+    "lib/game/shop-server.ts",
+    "lib/game/pass-server.ts",
+    "lib/game/onboarding.mjs",
+    "lib/game/announcements.mjs",
+    "lib/i18n/react.tsx",
+    "lib/game/miner-art.mjs",
+    "lib/game/mine-scene.mjs",
+    "LOVABLE.md",
+    "lovable/IMPORT_PROMPT.md",
+    "lovable/DATABASE.md",
+    "lovable/import-guide.json",
+    "lib/game/fishing-catalog.mjs",
+    "lib/game/fishing-server.ts",
+    "lib/game/fishing-map.mjs",
+    "app/components/FishingCanvas.tsx",
+    "docs/PESCA.md"
   ],
-  "validationScripts": ["test:lovable", "test:sync", "test", "typecheck", "build", "test:api"],
+  "validationScripts": [
+    "test:lovable",
+    "test:sync",
+    "test",
+    "typecheck",
+    "build",
+    "test:api"
+  ],
   "officialDocumentation": [
     "https://docs.lovable.dev/features/projects/import-project",
     "https://docs.lovable.dev/integrations/github",

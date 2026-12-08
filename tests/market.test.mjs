@@ -4,7 +4,7 @@ import {createState,applyAction,ownedTools} from '../lib/game/engine.mjs';
 import {MARKET_CATEGORIES,MARKET_CURRENCIES,reserveMarketTools,receiveMarketTools,toolStock} from '../lib/game/market.mjs';
 const fixture=()=>{const s=createState('market-tools','Market',1);s.gold=1000;s.ores[1]=100;s.minedOres[1]=true;applyAction(s,{type:'craft',tier:0,quantity:3},2);return s;};
 test('market categories cover every inventory type and both currencies',()=>{
- assert.deepEqual(MARKET_CATEGORIES.map(c=>c.id),['ore','miner','tool','crystal','essence','chest','chestKey']);assert.deepEqual(MARKET_CURRENCIES.map(c=>c.id),['gold','lumita']);
+ assert.deepEqual(MARKET_CATEGORIES.map(c=>c.id),['fish','fisher','rod','fishingMaterial','fishingChest','ore','miner','tool','crystal','essence','chest','chestKey']);assert.deepEqual(MARKET_CURRENCIES.map(c=>c.id),['gold','lumita']);
 });
 test('tool lots reserve only free items and cancellation restores their exact identities',()=>{
  const s=fixture(),before=ownedTools(s).map(t=>t.id).sort();assert.deepEqual(toolStock(s).map(({tier,quantity})=>({tier,quantity})),[{tier:0,quantity:3}]);

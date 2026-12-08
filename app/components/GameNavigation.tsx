@@ -6,10 +6,12 @@ import {Sprite,OreIcon} from './MinerSprites';
 import ChestArt from './ChestArt';
 import {PickaxeIcon} from './ToolItem';
 import RelicArt from './RelicArt';
+import FishingArt from './FishingArt';
 
 export const GAME_NAV=[['mine','Sua mina'],['mines','Exploração'],['team','Equipe'],['catalog','Mineradores'],['chests','Baús'],['pass','Passe'],['forge','Forja'],['enchant','Encantamento'],['inventory','Inventário'],['shop','Loja oficial'],['market','Mercado'],['wallet','Carteira']] as const;
 const accents:Record<string,string>={pass:'#ebcd7f',mine:'#e6ba6e',mines:'#92bfa3',team:'#dbac76',catalog:'#b7a4db',chests:'#e6ba6e',forge:'#ee9d69',enchant:'#b7a4db',inventory:'#b4bb87',shop:'#e6ba6e',market:'#92bfa3',wallet:'#b7a4db'};
 function NavigationArt({id,animated}:{id:string;animated:boolean}){useLanguage();
+ if(id.startsWith('fishing'))return <FishingArt kind={id==='fishingForge'?'rod':id==='fishingChests'?'fishingChest':id==='fishingTeam'||id==='fishingCatalog'?'fisher':'fish'} id={id==='fishingForge'?'rod-4':id==='fishingChests'?'chest':id==='fishingTeam'||id==='fishingCatalog'?4:'fish-26'} size={43}/>;
  switch(id){
   case 'mine':return <><OreIcon ore={2} size={37}/><span className="nav-art-pick"><PickaxeIcon tier={3} size={40}/></span></>;
   case 'pass':return <svg className="nav-painted-icon" viewBox="0 0 64 52" fill="none"><path d="M9 10h46v9q-9 7 0 13v10H9V32q9-6 0-13z" fill="#ad8b43" stroke="#f2d48d" strokeWidth="2"/><path d="M22 13v26m20-26v26" stroke="#f7df9b" strokeWidth="2" strokeDasharray="3 3"/><path d="m32 17 4 7 7 1-5 6 1 8-7-4-7 4 1-8-5-6 7-1z" fill="#f4d58d" stroke="#5c4b2f" strokeWidth="2"/></svg>;
@@ -25,13 +27,13 @@ function NavigationArt({id,animated}:{id:string;animated:boolean}){useLanguage()
   default:return <><Coins className="nav-wallet-coins" size={39} fill="#aa7c35" stroke="#f4d48b"/><Gem className="nav-wallet-gem" size={29} fill="#8a73b5" stroke="#dfd2ff"/></>;
  }
 }
-export default function GameNavigation({tab,onNavigate,teamCount,minerCount,chestCount,reducedEffects=false}:{reducedEffects?:boolean;tab:string;onNavigate:(id:string)=>void;teamCount:number;minerCount:number;chestCount:number}){useLanguage();
+export default function GameNavigation({tab,onNavigate,teamCount,minerCount,chestCount,reducedEffects=false,profession='mine'}:{profession?:string;reducedEffects?:boolean;tab:string;onNavigate:(id:string)=>void;teamCount:number;minerCount:number;chestCount:number}){useLanguage();
  const [interacting,setInteracting]=useState<string|null>(null),[systemReduced,setSystemReduced]=useState(false);
  const navigation=useRef<HTMLElement>(null),reduceMotion=reducedEffects||systemReduced;
  useEffect(()=>{const media=window.matchMedia('(prefers-reduced-motion: reduce)'),update=()=>setSystemReduced(media.matches);update();media.addEventListener('change',update);return()=>media.removeEventListener('change',update);},[]);
  useEffect(()=>{const menu=navigation.current,selected=menu?.querySelector<HTMLElement>('[aria-current="page"]');if(!menu||!selected)return;const item=selected.getBoundingClientRect(),bounds=menu.getBoundingClientRect();if(item.left<bounds.left+6||item.right>bounds.right-6)menu.scrollTo({left:menu.scrollLeft+item.left-bounds.left-(menu.clientWidth-item.width)/2,behavior:'instant'});},[tab]);
- return <div className="expedition-nav-frame" data-reduced={reduceMotion}><nav ref={navigation} className="expedition-nav" aria-label={i18nText("Navegação da expedição")}><div className="expedition-nav-track">{i18nText(GAME_NAV.map(([id,label])=>{
-  const count=id==='team'?teamCount:id==='catalog'?minerCount:id==='chests'?chestCount:null;
-  return <button key={id} className={`expedition-tab ${tab===id?'active':''}`} style={{'--nav-accent':accents[id]} as React.CSSProperties} aria-label={i18nText(label)} aria-current={tab===id?'page':undefined} title={i18nText(`${label}${count!==null?` · ${count}`:''}`)} onClick={()=>onNavigate(id)} onMouseEnter={()=>setInteracting(id)} onMouseLeave={()=>setInteracting(null)} onFocus={()=>setInteracting(id)} onBlur={()=>setInteracting(null)}><span className={`expedition-tab-art art-${id}`} aria-hidden="true"><NavigationArt id={id} animated={!reduceMotion&&interacting===id}/></span><span className="expedition-tab-label">{i18nText(label)}</span>{i18nText(count!==null&&<span className="expedition-tab-count" aria-hidden="true">{i18nText(count)}</span>)}<span className="expedition-tab-gem" aria-hidden="true"/></button>;
+ return <div className="expedition-nav-frame" data-reduced={reduceMotion}><nav ref={navigation} className="expedition-nav" aria-label={i18nText("Navegação da expedição")}><div className="expedition-nav-track">{i18nText((profession==='fishing'?[['mine','Rio'],['fishingTeam','Equipe'],['fishingCatalog','Pescadores'],['fishingCollection','Peixes'],['fishingChests','Baús'],['fishingForge','Varas'],['inventory','Inventário'],['shop','Loja oficial'],['market','Mercado'],['pass','Passe'],['wallet','Carteira']]:GAME_NAV).map(([id,label])=>{
+  const count=['team','fishingTeam'].includes(id)?teamCount:['catalog','fishingCatalog'].includes(id)?minerCount:['chests','fishingChests'].includes(id)?chestCount:null;
+  return <button key={id} className={`expedition-tab ${tab===id?'active':''}`} style={{'--nav-accent':accents[id]||'#7dc9c4'} as React.CSSProperties} aria-label={i18nText(label)} aria-current={tab===id?'page':undefined} title={i18nText(`${label}${count!==null?` · ${count}`:''}`)} onClick={()=>onNavigate(id)} onMouseEnter={()=>setInteracting(id)} onMouseLeave={()=>setInteracting(null)} onFocus={()=>setInteracting(id)} onBlur={()=>setInteracting(null)}><span className={`expedition-tab-art art-${id}`} aria-hidden="true"><NavigationArt id={profession==='fishing'&&id==='mine'?'fishingRiver':id} animated={!reduceMotion&&interacting===id}/></span><span className="expedition-tab-label">{i18nText(label)}</span>{i18nText(count!==null&&<span className="expedition-tab-count" aria-hidden="true">{i18nText(count)}</span>)}<span className="expedition-tab-gem" aria-hidden="true"/></button>;
  }))}</div></nav><span className="expedition-nav-hint">{i18nText("Deslize para explorar o menu")}</span></div>;
 }

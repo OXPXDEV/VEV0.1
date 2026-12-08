@@ -1,0 +1,88 @@
+VEIO ETERNO — FISHING ART
+Generated with the built-in image_gen tool. Production-bound transparent PNG assets.
+No API/CLI fallback, custom image editing, or existing game art replacement was used.
+
+SHARED ART DIRECTION
+Detailed polished 16-bit fantasy inventory pixel art matching Veio Eterno's chibi miners
+and ornate gemstone equipment: deliberate visible pixel clusters, thin dark outlines,
+rich teal/navy/brown fishing clothing, warm metal highlights. Complete silhouettes,
+no text, no watermarks, no cell borders. Genuine PNG alpha transparency.
+
+fish-atlas.png
+Generate one exact10-column by6-row regular atlas,60 distinct right-facing fish.
+Each complete fish is centered in its own cell with transparent spacing. Ordered
+left-to-right, top-to-bottom:
+row1 lambari, piaba, guaru/cara shapes, cascudinho, sardinha/tetra, freshwater goby,
+minnow and small perch silhouettes; small natural river fish.
+row2 tilapia, traira, piau, saguiru, tuvira, tamboata, mandinho, jundia, curimbata, pacu.
+row3 dourado, pintado, surubim, jau, pirarucu, tambaqui, piraputanga, matrinxa,
+aruana and freshwater stingray.
+row4 jade carp, violet eel, ruby piranha, turquoise catfish, blue goldenfish,
+pearl sturgeon, emerald bass, redfin koi, silver armored fish, amber carp.
+row5 lunar salmon, crystal tetra, prism catfish, mist fish, star surubim, aurora koi,
+obsidian piranha, storm eel, sapphire ray, golden guardian carp.
+row6 sun pirarucu, celestial koi, spring guardian, river colossus fish, water dragonfish,
+pearl heart fish, spirit fish, ancient river leviathan, radiant crown fish,
+midnight luminescent fish.
+Actual output1619x971. Consume as10x6 cells using the measured geometry in atlas-metadata.json.
+
+fishers-atlas.png
+Generate an exact6-column by3-row portrait atlas,18 full-body fishermen facing right.
+Use chibi fantasy proportions, brimmed fishing hats/hoods, boots, satchels and short
+wooden fishing rods held close, no pickaxes. Complete feet and rods inside each cell.
+Row1: brown-haired human man, red-haired human woman, red-bearded dwarf,
+white-bearded dwarf, green-haired elf, silver-haired elf.
+Row2: bright green goblin with straw hat, moss-green goblin with teal hood,
+olive orc with tusks, blue-green orc in navy, friendly stone golem, cute skeleton.
+Row3: blue slime, green slime, violet alien, blue alien with orange fins,
+anthropomorphic orange fox, brown bear.
+Actual output1774x887. Consume as6x3 cells using measured geometry.
+
+rods-atlas.png
+Generate an exact5-column by2-row item atlas,10 complete fishing rods angled
+bottom-left handle to upper-right tip. Compact line and float stay inside each cell.
+Row1: bamboo/linen, willow/copper, reinforced reed/bronze, braided green fiber/iron,
+silver-scale rod with silver reel.
+Row2: river pearl, flowing current/deep teal/gold, nacre/iridescent lavender,
+aurora/turquoise/violet, river spirit/sapphire/gold/water crystal.
+Actual output1774x887. Consume as5x2 rectangular cells using measured geometry.
+
+fishers-work-0.png, fishers-work-1.png, fishers-work-2.png
+Derived new working animation atlases using fishers-atlas.png as identity/style
+reference. Each sheet exactly1024x1536,4 columns by6 rows,256px square cells.
+One fisher per row, in the same global portrait order:
+sheet0 appearances0-5 humans/dwarves/elves;
+sheet1 appearances6-11 goblins/orcs/monsters;
+sheet2 appearances12-17 slimes/aliens/animals.
+Four key poses left-to-right:
+0 idle/walk with short rod lowered;
+1 cast with rod raised;
+2 wait with rod diagonally toward water and float inside frame;
+3 walk back carrying one visible fish, rod slung/lowered behind.
+Request same body scale, body center and foot baseline across each row, complete
+rod/fish/hats/feet inside the frame, facing right, no scenery, no ground, no shadow.
+The first output of sheet1 contained a faint pale background; an imagegen edit removed
+that background while preserving24 sprites and their exact grid. The unused draft
+was kept outside public under ignored runtime state. Final sheet1 has transparent
+corner/gap alpha0, as do the other work sheets.
+
+RENDERING NOTES
+atlas-metadata.json records actual dimensions, cell rectangles, thresholded visible
+bounds and work-frame foot anchors. Preserve a constant scale per identity across its
+four work poses; position using each frame's foot anchor to avoid the miner-style
+forward/backward jumps. Runtime mirroring can face the opposite river bank.
+All160 item/portrait/pose cells were checked and contain nonempty visible pixels.
+Some invisible pixels retain RGB backdrop colors at alpha0; render PNG alpha normally.
+Do not assume displayed image previews' backdrop RGB is opaque.
+
+fishing-props-atlas.png
+Generate one transparent3-column by2-row regular prop atlas in the same polished
+16-bit pixel fantasy style, consistent isometric3/4 camera, complete isolated
+silhouettes with transparent spacing, no labels/grid/scenery/ground plane.
+Order0 wooden fishing cabin with brown shingle roof, teal trim, south/front door,
+small fish sign without words;1 closed wood fishing chest with gold bands and blue
+fish clasp;2 complete blue-gold fish-headed key;3 complete drooping willow tree;
+4 compact riverbank shrub with grass and three grey stones;5 the same chest open
+with turquoise lining and restrained inner shine. Keep every prop entirely inside
+its own cell. Background alpha must be genuinely transparent.
+Actual dimensions1536x1024; grid3x2, cell geometry/bounds/anchors in metadata.

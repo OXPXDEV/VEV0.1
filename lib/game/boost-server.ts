@@ -2,12 +2,15 @@ import {database} from './server';
 import {settle,migrateState} from './engine.mjs';
 import {validateBoost,grantBoost,ensureBoosts} from './boosts.mjs';
 import {isAdminUser} from './admin-access';
+import {settleFishing} from './fishing.mjs';
+import {fishingSettings} from './fishing-server';
 
 export async function settlePlayer(state:any,now=Date.now()){
  ensureBoosts(state);
  const rows=await database().prepare('SELECT data FROM server_boosts WHERE ends>? AND starts<=? ORDER BY starts').bind(state.lastAt,now).all<any>();
  state.serverBoosts=rows.results.map(r=>JSON.parse(r.data));
- const summary=settle(state,now);
+ const summary:any=settle(state,now);
+ summary.fishing=settleFishing(state,now,await fishingSettings());
  // Keep active events for display; future settlements reload the authoritative history.
  state.serverBoosts=state.serverBoosts.filter((b:any)=>b.end>now);
  state.activeBoosts=state.activeBoosts.filter((b:any)=>b.end>now);
