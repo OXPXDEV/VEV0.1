@@ -34,7 +34,9 @@
     "assets": "ASSET_MANIFEST.json",
     "environmentTemplate": ".env.example",
     "fishingRules": "lib/game/fishing.mjs",
-    "fishingUI": "app/components/Fishing.tsx"
+    "fishingUI": "app/components/Fishing.tsx",
+    "forestRules": "lib/game/forest.mjs",
+    "forestUI": "app/components/Forest.tsx"
   },
   "assetDirectory": "public",
   "migrations": [
@@ -86,7 +88,19 @@
     "lib/game/fishing-server.ts",
     "lib/game/fishing-map.mjs",
     "app/components/FishingCanvas.tsx",
-    "docs/PESCA.md"
+    "docs/PESCA.md",
+    "lib/game/forest-catalog.mjs",
+    "lib/game/forest-server.ts",
+    "lib/game/forest-map.mjs",
+    "lib/game/forest-balance.mjs",
+    "lib/game/forest-art.mjs",
+    "lib/i18n/forest.mjs",
+    "app/components/ForestCanvas.tsx",
+    "app/components/ForestArt.tsx",
+    "app/components/ForestAdmin.tsx",
+    "app/styles/forest.css",
+    "docs/FLORESTA.md",
+    "public/forest-balance-report.json"
   ],
   "validationScripts": [
     "test:lovable",
@@ -94,7 +108,8 @@
     "test",
     "typecheck",
     "build",
-    "test:api"
+    "test:api",
+    "test:forest-balance"
   ],
   "officialDocumentation": [
     "https://docs.lovable.dev/features/projects/import-project",

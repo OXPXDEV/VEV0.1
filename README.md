@@ -1,10 +1,14 @@
-# Veio Eterno — distribuição independente 0.41.0
+# Veio Eterno — distribuição independente 0.42.0
 
 Código completo do jogo para executar fora do ChatGPT Sites. Inclui frontend, backend, sprites, mapas, regras, inventário, mercados, administração, loja, baús, passe, missões e migrations. Não contém credenciais, dados dos jogadores nem publicação automática.
 
 O fluxo de atualização pelo GitHub Desktop e pelo comando `npm run sync:github` está em `docs/GITHUB_LOVABLE.md`. Envios de código e publicação são etapas separadas: o site só deve ser publicado após confirmação do proprietário. O vínculo do Lovable ainda precisa ser conferido no serviço.
 
 Para levar o jogo ao Lovable, leia **[LOVABLE.md](LOVABLE.md)**. O repositório inclui instruções de importação, mapa do banco e `npm run export:lovable` para gerar um ZIP completo a partir do commit salvo, sem dados locais. O importador ainda precisa adaptar e verificar Next/SQLite na plataforma de destino; estes arquivos não mudam automaticamente o vínculo de repositório.
+
+## Floresta
+
+O seletor MINA / PESCA / FLORESTA inclui 100 florestas com dez níveis e seis espécies exclusivas por floresta (600 árvores/madeiras), 18 aparências de lenhadores e 25 machados. As três profissões produzem simultaneamente. Até 20 lenhadores cortam árvores individuais, aguardam o crescimento e transportam um feixe por viagem. Recursos só são creditados no depósito da cabana. Há tutorial, exploração, oficina, inventário, mercado e administração nos três idiomas. Veja [docs/FLORESTA.md](docs/FLORESTA.md) para economia, persistência e validação.
 
 ## Pesca
 

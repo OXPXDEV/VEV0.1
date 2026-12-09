@@ -1,7 +1,7 @@
 {
-  "sourceVersion": "0.41.0",
-  "count": 54,
-  "totalBytes": 69257508,
+  "sourceVersion": "0.42.0",
+  "count": 75,
+  "totalBytes": 117436862,
   "assets": [
     {
       "path": "public/art/asset-manifest.json",
@@ -25,8 +25,8 @@
     },
     {
       "path": "public/art/exclusive-pickaxes-prompts.txt",
-      "bytes": 5342,
-      "sha256": "cead9f702078467e813e4958ab6dc0306e5ea4f51beb469ca528a9978656c1c4"
+      "bytes": 5340,
+      "sha256": "f738579c934da28e39eb81be6434727ab9cc8a0439e920689b7bcd0b946dd422"
     },
     {
       "path": "public/art/exploration-island-prompt.txt",
@@ -84,6 +84,106 @@
       "sha256": "9fe99733ae9ca8d3f90a7230ced8b80700b90924fcb7004e54f9ea0a6eee3f8a"
     },
     {
+      "path": "public/art/forest/axe-atlas.png",
+      "bytes": 924212,
+      "sha256": "c88788f551c0dd1ff78017ff210a8765455aa1e28ce4b37daa11fe0910cf57c8"
+    },
+    {
+      "path": "public/art/forest/forest-props-atlas.png",
+      "bytes": 2225511,
+      "sha256": "5b31f6a4f99a75452334f4557997184fdae63bc00130b484df3e7138e2d1361f"
+    },
+    {
+      "path": "public/art/forest/lumberjacks-work-0.png",
+      "bytes": 2609643,
+      "sha256": "090c66abfbab9de6a89512b2dfcd966afbb6408f8853a1d8ce0883474b277d2c"
+    },
+    {
+      "path": "public/art/forest/lumberjacks-work-1.png",
+      "bytes": 2661451,
+      "sha256": "241a49f5c4b1ad52b47322aaed0150632d2162be0d94598cdf99e854d150a091"
+    },
+    {
+      "path": "public/art/forest/lumberjacks-work-2.png",
+      "bytes": 2556926,
+      "sha256": "0d22c0ce44507f77d188ab39d06e0a3576969bf42c99a22d6862ea63626ba884"
+    },
+    {
+      "path": "public/art/forest/tree-art-metadata.json",
+      "bytes": 314351,
+      "sha256": "99f3b9d0d5ed8d34b5dee7395cbfe4fc2d119514f2d5667fc283664b6c51101e"
+    },
+    {
+      "path": "public/art/forest/tree-art-prompts.txt",
+      "bytes": 15443,
+      "sha256": "4792912956c02da32e056cb589a55c662119a548da17939ae77c81331996c02e"
+    },
+    {
+      "path": "public/art/forest/tree-biome-0.png",
+      "bytes": 3563360,
+      "sha256": "fd6724a1f60d61c7aa7364d69ec4f64f7193e2fcf0a88aa79cc3b3f684597f24"
+    },
+    {
+      "path": "public/art/forest/tree-biome-1.png",
+      "bytes": 3037888,
+      "sha256": "c8974ea6df0ba5cf18d76f47019fda7509b844ea041cc43d1f5aca82b4673711"
+    },
+    {
+      "path": "public/art/forest/tree-biome-2.png",
+      "bytes": 3507832,
+      "sha256": "1c870df9a8c6fad7b8c1486dcb092ccd77207e4c2b560442bdca6228dca499a0"
+    },
+    {
+      "path": "public/art/forest/tree-biome-3.png",
+      "bytes": 3443102,
+      "sha256": "a5153b426588f9e2c3212e259d105ffc28cdcc530df0e3de1667abce31040f97"
+    },
+    {
+      "path": "public/art/forest/tree-biome-4.png",
+      "bytes": 3278755,
+      "sha256": "ba308df19484e262d3219f2b5df5139d4d65a1fa849c69db7d42c6308c9d4136"
+    },
+    {
+      "path": "public/art/forest/tree-biome-5.png",
+      "bytes": 3305044,
+      "sha256": "dd30f00e43a4042f3c9008b117d3038d8a15542a36d482b7fdc2f82328469564"
+    },
+    {
+      "path": "public/art/forest/tree-biome-6.png",
+      "bytes": 3042664,
+      "sha256": "8cf8126d020027d64f83e012a94a77e45422d72e1450484f87734f70f875ee46"
+    },
+    {
+      "path": "public/art/forest/tree-biome-7.png",
+      "bytes": 3463660,
+      "sha256": "e0b9f66de719b688fc9daa38ae81b66e2888c2ee420219448a06bc350d8c641d"
+    },
+    {
+      "path": "public/art/forest/tree-biome-8.png",
+      "bytes": 3117406,
+      "sha256": "cddfae8e4032af7ada766ebe6a8dd45ec3438f2a72e94df39e5bf67ce723e22b"
+    },
+    {
+      "path": "public/art/forest/tree-biome-9.png",
+      "bytes": 3690225,
+      "sha256": "68f09759ef0119513c001488a0779cb8d3aed15f504f65a81106dfd16eae8c4a"
+    },
+    {
+      "path": "public/art/forest/wood-atlas.png",
+      "bytes": 3263420,
+      "sha256": "dc6e967fd3395d96c8c1a2e276bb0af8721d489067d3719865df8770ed5905ad"
+    },
+    {
+      "path": "public/art/forest/worker-art-metadata.json",
+      "bytes": 67646,
+      "sha256": "f71bba9a016adf661ca8355b73c076d2efec5a0241eff555815ff1f721dcf0b0"
+    },
+    {
+      "path": "public/art/forest/worker-art-prompts.txt",
+      "bytes": 7793,
+      "sha256": "46fb4192e008083ab24daebbe47f46ffb649402463d1ae1d7a850f90da492dd7"
+    },
+    {
       "path": "public/art/generation-prompts.txt",
       "bytes": 4551,
       "sha256": "18858323ff7170976a7db8f8cd29e14a4e6d9270e9871fb5cfea1edb7056125a"
@@ -105,8 +205,8 @@
     },
     {
       "path": "public/art/miner-chest-prompts.txt",
-      "bytes": 4428,
-      "sha256": "6f4bea4eca8dc015fd732f6e6eb42aab01c1e43c774aee0fafad40a14d4b9607"
+      "bytes": 4426,
+      "sha256": "d8efdb9bcf9f48c85164f529da0a33c1b693093f2f8b54ef1c08e4cabef51b6b"
     },
     {
       "path": "public/art/miners-aliens-atlas.png",
@@ -220,8 +320,8 @@
     },
     {
       "path": "public/art/mining-loot-variants-prompts.txt",
-      "bytes": 4596,
-      "sha256": "0a9d5a34bc2b1c6f43b4ddde239257fad86d36c95791fe7df01e5514e9626acd"
+      "bytes": 4594,
+      "sha256": "b3e91149703eb7c137c3eec4aef4a5c19c238a178874c9574431f5983f06212a"
     },
     {
       "path": "public/art/mining-loot-variants.png",
@@ -250,8 +350,8 @@
     },
     {
       "path": "public/art/unique-chest-prompts.txt",
-      "bytes": 3778,
-      "sha256": "c0ae5cc622135a0195ccb78ef47921884dc6b21bcb497be47d72e4a5d0edece2"
+      "bytes": 3776,
+      "sha256": "3d79ebe1aade34b15870ba9f6cf0023c3e076536380986cee5932b2a62fb5442"
     },
     {
       "path": "public/balance-blocks.csv",
@@ -270,8 +370,13 @@
     },
     {
       "path": "public/favicon.svg",
-      "bytes": 307,
-      "sha256": "34621d43b923efba6f8e12b8f28d525cccf57557b38f73e9997e70f984fb6000"
+      "bytes": 306,
+      "sha256": "670d04857e2c13d9230d0bcadd233b387ad4c46710d291495ad268374fd01441"
+    },
+    {
+      "path": "public/forest-balance-report.json",
+      "bytes": 83031,
+      "sha256": "5d750d548a106cf95d33d56e9f65f6677ed94e3e80e9871901dbf06bb761e01e"
     }
   ]
 }

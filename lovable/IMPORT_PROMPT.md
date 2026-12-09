@@ -8,6 +8,6 @@ Implemente de fato as APIs, o banco, a autenticação e os controles de concorr�
 
 As migrations originais são SQLite e não devem ser executadas diretamente como PostgreSQL. Siga o mapa de adaptação do banco e preserve IDs de itens, unidades monetárias inteiras, timestamps e versões. Este ZIP não contém registros de jogadores nem senhas; crie uma base vazia para a prévia. Não altere serviços ou dados existentes.
 
-Após implementar, compile e exercite o tutorial de conta nova, mineração, inventário, forja, equipe, loja, mercado, baús, passe, idiomas, anúncios e administração. Registre os fluxos verificados e as pendências de chaves, serviços ou migração. Peça segredos somente no formulário apropriado da plataforma.
+Após implementar, compile e exercite o tutorial de conta nova, mineração, pesca, floresta (corte → transporte → depósito obrigatório), inventário, forja, equipe, loja, mercado, baús, passe, idiomas, anúncios e administração. Registre os fluxos verificados e as pendências de chaves, serviços ou migração. Peça segredos somente no formulário apropriado da plataforma.
 
 Mantenha pagamentos reais desativados. Prepare a prévia e apresente o resultado ao proprietário, sem publicar publicamente ou aplicar alterações a um backend em uso sem a confirmação dele.

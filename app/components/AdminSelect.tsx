@@ -7,6 +7,8 @@ import {SHOP_ITEMS,SHOP_CATEGORIES} from '../../lib/game/shop.mjs';
 import {RESOURCES,TOOLS,RARITIES,PASSIVES,fmt} from '../../lib/game/catalog.mjs';
 import {CRYSTALS,ESSENCES,UNIQUE_PICKAXES,essenceDescription,toolDefinition,traitDescription} from '../../lib/game/relics.mjs';
 import {EXCLUSIVE_MINERS,EXCLUSIVE_PICKAXES} from '../../lib/game/exclusives.mjs';
+import {FOREST_PASSIVES} from '../../lib/game/forest-catalog.mjs';
+import {FISHER_PASSIVES} from '../../lib/game/fishing-catalog.mjs';
 import {boostType} from '../../lib/game/boosts.mjs';
 import {chestFamily} from '../../lib/game/chests.mjs';
 import ShopItemArt from './ShopItemArt';
@@ -52,6 +54,7 @@ function describe(row:ReturnType<typeof optionNodes>[number],source:string,conte
  }
  if(source==='catalog'&&row.value==='lumita'||source==='currency'){const lumita=row.value==='lumita';return {...option,group:'Moedas',icon:lumita?Gem:Coins,color:lumita?'#c2a4ea':'#e5c47d',description:lumita?'Moeda Lumita do mundo de teste. Usada em compras e recompensas configuradas para Lumita.':'Ouro do jogo. Usado na Forja, contratação, espaços de equipe e compras configuradas para Ouro.'};}
  if(source==='rarity'){const r=RARITIES[Number(row.value)];return {...option,group:'Raridades',color:r.color,icon:Star,description:`${r.name}: multiplicador de poder de mineração ×${r.power}. A aparência e a passiva são configuradas separadamente.`};}
+ if(source==='passive'&&(context==='lumberjack'||context==='fisher')){const p=(context==='lumberjack'?FOREST_PASSIVES:FISHER_PASSIVES)[Number(row.value)];return {...option,group:'Passivas',icon:p?Sparkles:Shuffle,color:'#dfc58c',description:p?p.name+' · +'+Math.round(p.bonus*100)+'%':'Passiva aleatória.'};}
  if(source==='passive'){const p=PASSIVES[Number(row.value)];return {...option,group:'Passivas',icon:p?Sparkles:Shuffle,color:'#dfc58c',description:p?p.description:'Sorteia uma das seis passivas padrão ao entregar o minerador. Cada passiva tem a mesma chance.'};}
  if(source==='slots')return {...option,group:'Encantamento',icon:row.value==='0'?Shuffle:Sparkles,color:'#b79bea',description:row.value==='0'?'Sorteia de 1 a 3 espaços de encantamento para cada picareta entregue.':`A picareta receberá ${row.value} espaço(s) para essências de encantamento.`};
  if(source==='category')return {...option,group:'Categorias',icon:categoryIcons[row.value]||Package,description:row.value==='all'?'Mostra os itens de todas as categorias.':`Mostra e permite selecionar ${row.name.toLowerCase()} no catálogo.`};

@@ -16,12 +16,13 @@ import RelicArt from './RelicArt';
 import ChestArt from './ChestArt';
 import ShopManager from './ShopManager';
 import FishingAdmin from './FishingAdmin';
+import ForestAdmin from './ForestAdmin';
 import BoostManager from './BoostManager';
 import AnnouncementManager from './AnnouncementManager';
 import PassManager from './PassManager';
 import {EXCLUSIVE_PICKAXES} from '../../lib/game/exclusives.mjs';
 
-const sections=[['overview','Visão geral',LayoutDashboard],['fishing','Pesca',Pickaxe],['players','Jogadores',Users],['catalog','Catálogo',Package],['shop','Loja oficial',Store],['pass','Passe de batalha',Gift],['boosts','CRIAR BÔNUS',Gift],['announcements','Anúncios',Bell],['market','Mercado',ShoppingBag],['audit','Histórico',History]] as const;
+const sections=[['overview','Visão geral',LayoutDashboard],['fishing','Pesca',Pickaxe],['forest','Floresta',Package],['players','Jogadores',Users],['catalog','Catálogo',Package],['shop','Loja oficial',Store],['pass','Passe de batalha',Gift],['boosts','CRIAR BÔNUS',Gift],['announcements','Anúncios',Bell],['market','Mercado',ShoppingBag],['audit','Histórico',History]] as const;
 const kinds:Record<string,string>={ore:'Minérios',miner:'Mineradores',tool:'Picaretas',unique:'Picaretas únicas',crystal:'Cristais',essence:'Essências',chest:'Baús',chestKey:'Chaves'};
 const actionNames:Record<string,string>={profile:'Perfil e saldos',progression:'Progressão e espaços',stock:'Estoque',grantMiner:'Minerador entregue',editMiner:'Minerador editado',removeMiner:'Minerador removido',grantTool:'Picareta entregue',editTool:'Picareta editada',removeTool:'Picareta removida',team:'Equipe atualizada',suspend:'Situação da conta',reset:'Expedição reiniciada',cancelListing:'Anúncio retirado',restore:'Ajuste desfeito'};
 const date=(n:number)=>new Date(n).toLocaleString(getLocale());
@@ -63,6 +64,7 @@ export default function AdminPanel({actor}:{actor:string}){const language=useLan
   <main className="admin-main"><header className="admin-header"><div><div className="eyebrow">{i18nText("CENTRAL DE CONTROLE · TESTE")}</div><h1>{i18nText(sections.find(x=>x[0]===section)?.[1])}</h1><p>{i18nText("Gerencie jogadores, a coleção e a economia da expedição.")}</p></div><button className="button secondary" onClick={()=>setRefresh(n=>n+1)} disabled={busy||loading}><RefreshCw size={16} className={loading?'spin':''}/>{i18nText("Atualizar dados")}</button><LanguageSwitcher/></header>
    <div className="admin-reason"><ShieldCheck size={20}/><Field label={i18nText("Motivo do próximo ajuste")}><input value={reason} maxLength={300} placeholder={i18nText("Ex.: corrigir recompensa ausente no teste")} onChange={e=>setReason(e.target.value)}/></Field><span>{i18nText("Criações têm registro automático · ajustes exigem motivo")}</span></div>
    {i18nText(error&&<div className="admin-message error" role="alert"><span>{i18nText(error)}</span><button aria-label={i18nText("Fechar erro")} onClick={()=>setError('')}><X size={18}/></button></div>)}{i18nText(notice&&<div className="admin-message success" role="status"><Check size={17}/><span>{i18nText(notice)}</span><button aria-label={i18nText("Fechar aviso")} onClick={()=>setNotice('')}><X size={18}/></button></div>)}
+   {section==='forest'&&<ForestAdmin data={data.forest} reason={reason} onData={forest=>setData({forest})}/>}
    {section==='fishing'&&<FishingAdmin data={data.fishing} reason={reason} onData={fishing=>setData({fishing})}/>}
    {section==='announcements'&&<AnnouncementManager data={data.announcements} reason={reason} onData={announcements=>setData({announcements})}/>}
    {i18nText(section==='boosts'&&<BoostManager data={data.boosts} reason={reason} onData={boosts=>setData({boosts})}/>)}

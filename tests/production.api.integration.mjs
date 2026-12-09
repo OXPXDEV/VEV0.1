@@ -128,6 +128,33 @@ test('production auth, persisted economy, admin covers and Vercel-style proxy',a
   const fishLock=await call('/api/game',{type:'fishing.lock',fishId:'fish-5',locked:true,key:randomUUID()},player);assert.equal(fishLock.status,200);assert.equal(fishLock.state.fishing.fish['fish-5'],8);
   assert.equal((await call('/api/game?section=market',undefined,player)).listings.filter(l=>l.kind==='fish'&&l.seller==='test-player').length,0);
   const persistedFisherId=fishWon.state.fishing.fishers[0].id;
+  // Forest transactions share authenticated persistence and exact escrow delivery.
+  assert.equal((await call('/api/admin?view=forest',undefined,player)).status,403);
+  const forestAdmin=await call('/api/admin?view=forest',undefined,admin);assert.equal(forestAdmin.status,200);
+  const forestConfig={type:'forestConfig',expectedVersion:forestAdmin.forest.settings.version,config:{...forestAdmin.forest.settings,depositSeconds:2.5},reason:'Validar floresta',key:randomUUID()};
+  const configuredForest=await call('/api/admin',forestConfig,admin);assert.equal(configuredForest.status,200,JSON.stringify(configuredForest));assert.equal((await call('/api/admin',forestConfig,admin)).replayed,true);
+  const forestStarter={type:'forest.starter',key:randomUUID()},forestKits=await Promise.all([call('/api/game',forestStarter,player),call('/api/game',forestStarter,player)]);assert.ok(forestKits.every(x=>x.status===200));
+  const forestKit=await call('/api/game',undefined,player);assert.equal(forestKit.state.forest.chests,1);assert.equal(forestKit.state.forest.keys,1);assert.equal(forestKit.state.forest.axes.length,1);assert.equal(forestKit.state.forest.maps[1].nodes.length,96);
+  const forestOpen={type:'forest.openChest',quantity:1,key:randomUUID()},forestRolls=await Promise.all([call('/api/game',forestOpen,player),call('/api/game',forestOpen,player)]);assert.ok(forestRolls.every(x=>x.status===200));
+  const forestWon=await call('/api/game',undefined,player);assert.equal(forestWon.state.forest.workers.length,1);assert.equal(forestWon.state.forest.workers[0].rarity,0);assert.equal(forestWon.state.forest.chests,0);assert.equal(forestWon.state.forest.keys,0);
+  const forestEquipped=await call('/api/game',{type:'forest.assign',slot:0,id:forestWon.state.forest.workers[0].id,key:randomUUID()},player);assert.equal(forestEquipped.status,200);assert.equal(forestEquipped.state.forest.workers[0].axe.tier,0);
+  assert.equal((await call('/api/game',{type:'forest.unlock',depth:1,configVersion:1,key:randomUUID()},player)).status,400);
+  assert.equal((await call('/api/game',{type:'forest.visit',forest:100,level:1,key:randomUUID()},player)).status,400);
+  assert.equal((await playerAdjust('test-player',{type:'grantForest',kind:'wood',itemId:'wood-595',quantity:40})).status,200);
+  assert.equal((await playerAdjust('test-player',{type:'grantForest',kind:'lumberjack',itemId:8,quantity:1,rarity:3,level:7,passive:2})).status,200);
+  assert.equal((await playerAdjust('test-player',{type:'grantForest',kind:'axe',itemId:'axe-2',quantity:2})).status,200);
+  await call('/api/game',{type:'forest.lock',woodId:'wood-595',locked:true,key:randomUUID()},player);
+  assert.equal((await call('/api/game',{type:'list',kind:'wood',itemId:'wood-595',quantity:2,price:7,currency:'gold',key:randomUUID()},player)).status,400);
+  await call('/api/game',{type:'forest.lock',woodId:'wood-595',locked:false,key:randomUUID()},player);
+  assert.equal((await call('/api/game',{type:'list',kind:'wood',itemId:'wood-595',quantity:2,price:7,currency:'gold',key:randomUUID()},player)).status,200);
+  const forestMarket=await call('/api/game?section=market',undefined,admin),woodListing=forestMarket.listings.find(l=>l.kind==='wood'&&l.seller==='test-player');assert.ok(woodListing);
+  const forestBuy={type:'buy',id:woodListing.id,key:randomUUID()},forestBuys=await Promise.all([call('/api/game',forestBuy,admin),call('/api/game',forestBuy,admin)]);assert.ok(forestBuys.every(x=>x.status===200));
+  assert.equal((await call('/api/game',undefined,admin)).state.forest.wood['wood-595'],2);
+  assert.equal((await call('/api/game',{type:'list',kind:'wood',itemId:'wood-595',quantity:2,price:7,currency:'lumita',key:randomUUID()},player)).status,200);
+  const woodLock=await call('/api/game',{type:'forest.lock',woodId:'wood-595',locked:true,key:randomUUID()},player);assert.equal(woodLock.status,200);assert.equal(woodLock.state.forest.wood['wood-595'],38);
+  assert.equal((await call('/api/game?section=market',undefined,player)).listings.filter(l=>l.kind==='wood'&&l.seller==='test-player').length,0);
+  const persistedLumberjackId=forestWon.state.forest.workers[0].id;
+
   // Restart the actual process against the same SQLite file.
   backend.kill('SIGTERM');await new Promise(r=>backend.once('exit',r));
   const proxyPort=await freePort(),frontend=`http://127.0.0.1:${proxyPort}`,secret='isolated-test-proxy-secret-32-characters';
@@ -135,7 +162,7 @@ test('production auth, persisted economy, admin covers and Vercel-style proxy',a
   await boot({...env,PORT:String(proxyPort),APP_ORIGIN:frontend,BACKEND_URL:base,BACKEND_PROXY_SECRET:secret});
   assert.equal((await call('/api/game',undefined,player)).status,403);
   const proxyCookie=await login('player@example.test',frontend),persisted=await call('/api/game',undefined,proxyCookie,frontend,frontend);
-  assert.equal(persisted.status,200);assert.equal(persisted.state.lumita,after.state.lumita);assert.equal(persisted.state.fishing.fishers[0].id,persistedFisherId);assert.equal(persisted.state.fishing.settings.depositSeconds,2.5);assert.equal(persisted.state.fishing.fish['fish-5'],8);
+  assert.equal(persisted.status,200);assert.equal(persisted.state.lumita,after.state.lumita);assert.equal(persisted.state.fishing.fishers[0].id,persistedFisherId);assert.equal(persisted.state.fishing.settings.depositSeconds,2.5);assert.equal(persisted.state.fishing.fish['fish-5'],8);assert.equal(persisted.state.forest.workers[0].id,persistedLumberjackId);assert.equal(persisted.state.forest.settings.depositSeconds,2.5);assert.equal(persisted.state.forest.wood['wood-595'],38);
   const persistedNotices=await call('/api/announcements',undefined,proxyCookie,frontend,frontend);assert.equal(persistedNotices.status,200);assert.equal(persistedNotices.items.length,1);assert.equal(persistedNotices.items[0].id,noticeId);assert.equal(persistedNotices.items[0].version,2);assert.ok(persistedNotices.items[0].readAt);
   assert.equal((await call('/api/game',{type:'deposit',amount:1000,key:randomUUID()},proxyCookie,frontend,frontend)).status,200);
   const shop=await call('/api/game?section=shop',undefined,proxyCookie,frontend,frontend),offer=shop.offers.find(o=>o.id==='official-unique-chest');

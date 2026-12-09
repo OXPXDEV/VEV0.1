@@ -21,6 +21,7 @@ O projeto Vaio Project Hub observado em 03/12/2026 está ligado a `OXPXDEV/vaio-
 | Estilo e sprites existentes | `app/globals.css`, `app/styles/`, `public/`, `ASSET_MANIFEST.json` |
 | Catálogo e cálculo da mineração | `lib/game/catalog.mjs`, `lib/game/engine.mjs`, `lib/game/balance.mjs` |
 | Progressão, composição e expansão das minas | `lib/game/mine-levels.mjs`, `lib/game/mine-composition.mjs`, `lib/game/resource-progression.mjs`, `lib/game/mine-expansion.mjs` |
+| Florestas, lenhadores, árvores e machados | `lib/game/forest.mjs`, `lib/game/forest-catalog.mjs`, `lib/game/forest-map.mjs`, `lib/game/forest-balance.mjs`, `app/components/Forest.tsx`, `app/components/ForestCanvas.tsx`, `docs/FLORESTA.md` |
 | Persistência e operações econômicas | `lib/game/server.ts`, `lib/game/market.mjs`, `lib/game/shop-server.ts`, `lib/game/pass-server.ts` |
 | Identidade, permissões e acesso admin | `lib/production/auth.ts`, `app/chatgpt-auth.ts`, `lib/game/admin-access.ts`, `lib/game/admin-server.ts` |
 | Idiomas e tutorial | `lib/i18n/`, `lib/game/onboarding.mjs`, `app/components/` |

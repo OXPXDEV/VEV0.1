@@ -11,6 +11,9 @@ import {applyAdminChange} from './admin-actions.mjs';
 import {migrateState,GAME_VERSION} from './engine.mjs';
 import {receiveMarketTools} from './market.mjs';
 import {receiveMarketChest} from './chests.mjs';
+import {FOREST_KINDS} from './forest-catalog.mjs';
+import {receiveForestItem} from './forest.mjs';
+import {forestAdminData,saveForestSettings} from './forest-server';
 import {FISHING_KINDS} from './fishing-catalog.mjs';
 import {receiveFishingItem} from './fishing.mjs';
 import {fishingAdminData,saveFishingSettings} from './fishing-server';
@@ -37,6 +40,7 @@ export async function adminDetail(actor:string,id:string){
 }
 export async function adminRead(actor:string,url:URL){
  await authorize(actor);const db=database(),view=url.searchParams.get('view')||'overview',query=(url.searchParams.get('q')||'').slice(0,100),offset=Math.max(0,Math.min(100000,Math.floor(Number(url.searchParams.get('offset'))||0)));
+ if(view==='forest')return {forest:await forestAdminData()};
  if(view==='fishing')return {fishing:await fishingAdminData()};
  if(view==='announcements')return {announcements:await adminAnnouncementData(db)};
  if(view==='boosts')return {boosts:await adminBoostData(actor)};
@@ -64,6 +68,7 @@ export async function adminRead(actor:string,url:URL){
  ]);return {stats:{...stats,offers:offers?.n||0},audit:recent.results,gameVersion:GAME_VERSION};
 }
 function returnEscrow(s:any,l:any){const item=JSON.parse(l.item);
+ if(FOREST_KINDS.includes(l.kind)){receiveForestItem(s,l.kind,item,l.quantity);return;}
  if(FISHING_KINDS.includes(l.kind)){receiveFishingItem(s,l.kind,item,l.quantity);return;}
  if(l.kind==='ore')s.ores[item.ore]=(s.ores[item.ore]||0)+l.quantity;
  else if(l.kind==='tool')receiveMarketTools(s,item,l.quantity);
@@ -76,6 +81,7 @@ export async function adminWrite(actor:string,a:any){
  await authorize(actor);if(typeof a.key!=='string'||!/^[a-zA-Z0-9-]{8,80}$/.test(a.key))reject('Identificador de operação inválido.');
  a={...a,reason:adminReason(a)};
  if(a.type==='announcementSave')return {announcements:await saveAnnouncement(database(),actor,a)};
+ if(a.type==='forestConfig')return saveForestSettings(actor,a);
  if(a.type==='fishingConfig')return saveFishingSettings(actor,a);
  if(a.type==='mineExpansionConfig')return saveExpansionSettings(actor,a);
  if(['boostCreate','boostGrant','boostServer'].includes(a.type))return adminBoostWrite(actor,a);
@@ -93,7 +99,7 @@ export async function adminWrite(actor:string,a:any){
   const audit=await db.prepare('SELECT * FROM admin_audit WHERE id=? AND target=?').bind(a.auditId,row.id).first<any>();
   if(!audit||audit.action==='restore'||audit.target_version!==row.version)reject('Só é possível desfazer um ajuste antes de qualquer nova alteração ou sincronização do jogador.',409);
   changes=JSON.parse(audit.listing_changes).map((c:any)=>({id:c.id,before:c.after,after:c.before}));
-  s=JSON.parse(audit.before_state);migrateState(s);s.lastAt=now;s.onlineUntil=0;if(s.fishing)s.fishing.lastAt=now;
+  s=JSON.parse(audit.before_state);migrateState(s);s.lastAt=now;s.onlineUntil=0;if(s.fishing)s.fishing.lastAt=now;if(s.forest)s.forest.lastAt=now;
  }else{
   if(a.type==='reset'){
    const offers=await db.prepare("SELECT id FROM listings WHERE seller=? AND realm='test' AND status='active'").bind(row.id).all();changes=offers.results.map((l:any)=>({id:l.id,before:'active',after:'cancelled'}));

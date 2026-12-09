@@ -9,6 +9,8 @@ import {reserveMarketTools,receiveMarketTools} from './market.mjs';
 import {oreLocked} from './ore-sales.mjs';
 import {CRYSTALS,ESSENCES} from './relics.mjs';
 import {chestItem,reserveMarketChest,receiveMarketChest} from './chests.mjs';
+import {FOREST_KINDS} from './forest-catalog.mjs';
+import {ensureForest,reserveForestItem,receiveForestItem} from './forest.mjs';
 import {FISHING_KINDS} from './fishing-catalog.mjs';
 import {ensureFishing,reserveFishingItem,receiveFishingItem} from './fishing.mjs';
 
@@ -40,7 +42,7 @@ export async function synchronize(id:string,name:string,close=false){
 }
 export async function action(id:string,name:string,a:any){
  const db=database();if(typeof a.key!=='string'||!/^[a-zA-Z0-9-]{8,80}$/.test(a.key))fail('Identificador de operação inválido.');
- const op=`${id}:${a.key}`,now=Date.now(),chestSeed=a.type==='openChest'||a.type==='fishing.openChest'?uid():undefined;
+ const op=`${id}:${a.key}`,now=Date.now(),chestSeed=a.type==='openChest'||a.type==='fishing.openChest'||a.type==='forest.openChest'?uid():undefined;
  const passConfig=await getPassConfig();
  const uniqueConfig=a.type==='openChest'&&a.family==='unique'?await getUniqueSettings():undefined;
  for(let attempt=0;attempt<5;attempt++){
@@ -48,7 +50,7 @@ export async function action(id:string,name:string,a:any){
   if(uniqueConfig&&a.rewardVersion!==uniqueConfig.version)fail('O conteúdo do Baú Único mudou. Atualize as recompensas antes de abrir.');
   const row=await loadPlayer(id,name),s=JSON.parse(row.state);if(s.adminSuspended)fail('Esta expedição está suspensa pela administração.');setPassSeason(s,passConfig);const summary=await settlePlayer(s,now);migrateState(s);s.onlineUntil=now+ONLINE_LEASE;
   const stmts:D1PreparedStatement[]=[];let note='Alteração na expedição',currency='gold',amount=0;
-  const ownGuard=()=>uniqueConfig?guard(db,op,"SELECT (SELECT version FROM players WHERE id=?)=? AND (SELECT version FROM shop_settings WHERE id='unique-chest')=?",[id,row.version,uniqueConfig.version]):guard(db,op,'SELECT version=? FROM players WHERE id=?',[row.version,id]);
+  const ownGuard=()=>String(a.type).startsWith('forest.')?guard(db,op,"SELECT (SELECT version FROM players WHERE id=?)=? AND COALESCE((SELECT version FROM shop_settings WHERE id='forest'),0)=?",[id,row.version,s.forest.settings.version]):uniqueConfig?guard(db,op,"SELECT (SELECT version FROM players WHERE id=?)=? AND (SELECT version FROM shop_settings WHERE id='unique-chest')=?",[id,row.version,uniqueConfig.version]):guard(db,op,'SELECT version=? FROM players WHERE id=?',[row.version,id]);
   if(a.type==='list'){
    if(!['gold','lumita'].includes(a.currency)||!Number.isSafeInteger(a.price)||a.price<1||a.price>1e12)fail('Preço inválido.');
    if((await db.prepare("SELECT count(*) n FROM listings WHERE seller=? AND status='active'").bind(id).first<{n:number}>())!.n>=50)fail('Limite de cinquenta anúncios ativos.');
@@ -60,6 +62,8 @@ export async function action(id:string,name:string,a:any){
     releaseTool(s,m);m.listed=true;item=structuredClone(m);
    }else if(a.kind==='tool'){
     qty=Number(a.quantity);item=reserveMarketTools(s,Number(a.tier),qty,a.toolId);
+   }else if(FOREST_KINDS.includes(a.kind)){
+    qty=a.quantity;item=reserveForestItem(s,a.kind,a.itemId||a.id,qty);
    }else if(FISHING_KINDS.includes(a.kind)){
     qty=a.quantity;item=reserveFishingItem(s,a.kind,a.itemId||a.id,qty);
    }else if(chestItem(a.kind)){
@@ -76,6 +80,7 @@ export async function action(id:string,name:string,a:any){
    if(a.type==='cancel'){
     if(l.seller!==id)fail('Você não pode retirar este anúncio.');
     if(l.kind==='ore')s.ores[item.ore]=(s.ores[item.ore]||0)+l.quantity;
+    else if(FOREST_KINDS.includes(l.kind))receiveForestItem(s,l.kind,item,l.quantity);
     else if(FISHING_KINDS.includes(l.kind))receiveFishingItem(s,l.kind,item,l.quantity);
     else if(l.kind==='tool')receiveMarketTools(s,item,l.quantity);
     else if(chestItem(l.kind))receiveMarketChest(s,l.kind,item,l.quantity);
@@ -87,6 +92,7 @@ export async function action(id:string,name:string,a:any){
     if(l.kind==='miner'&&s.tutorial&&s.tutorial.step!=='done'&&!s.tutorial.minerId)fail('Abra primeiro o baú gratuito do tutorial.');if(l.seller===id)fail('Você não pode comprar seu próprio anúncio.');if(s[l.currency]<l.price)fail('Saldo insuficiente.');
     const seller=await loadPlayer(l.seller,l.seller_name),ss=JSON.parse(seller.state);await settlePlayer(ss,now);migrateState(ss);s[l.currency]-=l.price;const fee=Math.ceil(l.price*.05);ss[l.currency]+=l.price-fee;
     if(l.kind==='ore')s.ores[item.ore]=(s.ores[item.ore]||0)+l.quantity;
+    else if(FOREST_KINDS.includes(l.kind)){receiveForestItem(s,l.kind,item,l.quantity);if(l.kind==='lumberjack'){const sf=ensureForest(ss);sf.workers=sf.workers.filter((m:any)=>m.id!==item.worker.id);}}
     else if(FISHING_KINDS.includes(l.kind)){
      receiveFishingItem(s,l.kind,item,l.quantity);
      if(l.kind==='fisher'){const sf=ensureFishing(ss);sf.fishers=sf.fishers.filter((m:any)=>m.id!==item.fisher.id);}
@@ -99,6 +105,10 @@ export async function action(id:string,name:string,a:any){
     stmts.push(guard(db,op,"SELECT (SELECT version FROM players WHERE id=?)=? AND (SELECT version FROM players WHERE id=?)=? AND (SELECT status FROM listings WHERE id=?)='active'",[id,row.version,l.seller,seller.version,l.id]),writeState(db,id,s,row.version),writeState(db,l.seller,ss,seller.version),db.prepare("UPDATE listings SET status='sold' WHERE id=?").bind(l.id),ledger(db,`${op}:seller`,l.seller,'sale',l.currency,l.price-fee,`Venda concluída; taxa ${fee}`,now));
     note='Compra no mercado';currency=l.currency;amount=-l.price;
    }
+  }else if(a.type==='forest.lock'){
+   applyAction(s,a,now);
+   if(a.locked){const offers=(await db.prepare("SELECT id,item,quantity FROM listings WHERE seller=? AND realm='test' AND kind='wood' AND status='active'").bind(id).all()).results as any[];for(const offer of offers.filter(l=>JSON.parse(l.item).id===a.woodId)){receiveForestItem(s,'wood',JSON.parse(offer.item),offer.quantity);stmts.push(db.prepare("UPDATE listings SET status='cancelled' WHERE id=? AND status='active'").bind(offer.id));}}
+   stmts.unshift(ownGuard());stmts.push(writeState(db,id,s,row.version));note='Proteção das madeiras atualizada';
   }else if(a.type==='fishing.lock'){
    applyAction(s,a,now);
    if(a.locked){const offers=(await db.prepare("SELECT id,item,quantity FROM listings WHERE seller=? AND realm='test' AND kind='fish' AND status='active'").bind(id).all()).results as any[];for(const offer of offers.filter(l=>JSON.parse(l.item).id===a.fishId)){receiveFishingItem(s,'fish',JSON.parse(offer.item),offer.quantity);stmts.push(db.prepare("UPDATE listings SET status='cancelled' WHERE id=? AND status='active'").bind(offer.id));}}
@@ -121,7 +131,7 @@ export async function action(id:string,name:string,a:any){
    if(a.type==='deposit'){if(s.demoDepositUsed+value>50000)fail('Este depósito ultrapassa o limite da simulação.');s.demoDepositUsed+=value;s.lumita+=value;}else s.lumita-=value;
    currency='lumita';amount=a.type==='deposit'?value:-value;note=a.type==='deposit'?'Depósito fictício confirmado':'Saque fictício concluído';
    stmts.push(ownGuard(),writeState(db,id,s,row.version),db.prepare('INSERT INTO payments(id,player,realm,kind,amount,status,created) VALUES(?,?,?,?,?,?,?)').bind(op,id,'test',a.type,value,'simulated',now));
-  }else{currency=['buySlot','fishing.buySlot'].includes(a.type)&&a.currency==='lumita'?'lumita':'gold';const before=s[currency];applyAction(s,a,now,{chestSeed,uniqueSettings:uniqueConfig});amount=s[currency]-before;stmts.push(ownGuard(),writeState(db,id,s,row.version));note=({openChest:'Baú aberto · recompensa recebida',acknowledgeChest:'Prêmio do baú revelado',buySlot:'Espaço de equipe comprado',assign:'Carta equipada na equipe',unlockDepth:'Profundidade liberada por materiais',craft:'Picareta fabricada',craftUnique:'Picareta única forjada',enchant:'Tentativa de encantamento',hire:'Contrato assinado',sellOre:'Venda à loja',sellAllOres:'Venda de todos os materiais destravados',retire:'Minerador dispensado',daily:'Suprimentos diários'} as any)[a.type]||'Expedição atualizada';}
+  }else{currency=['buySlot','fishing.buySlot','forest.buySlot'].includes(a.type)&&a.currency==='lumita'?'lumita':'gold';const before=s[currency];applyAction(s,a,now,{chestSeed,uniqueSettings:uniqueConfig});amount=s[currency]-before;stmts.push(ownGuard(),writeState(db,id,s,row.version));note=({openChest:'Baú aberto · recompensa recebida',acknowledgeChest:'Prêmio do baú revelado',buySlot:'Espaço de equipe comprado',assign:'Carta equipada na equipe',unlockDepth:'Profundidade liberada por materiais',craft:'Picareta fabricada',craftUnique:'Picareta única forjada',enchant:'Tentativa de encantamento',hire:'Contrato assinado',sellOre:'Venda à loja',sellAllOres:'Venda de todos os materiais destravados',retire:'Minerador dispensado',daily:'Suprimentos diários'} as any)[a.type]||'Expedição atualizada';}
   stmts.push(ledger(db,op,id,a.type,currency,amount,note,now));
   try{await db.batch(stmts);return{state:s,summary,candidates:candidates(s,now),now,gameVersion:GAME_VERSION};}catch(error){if(attempt===4)throw new Error('A operação encontrou uma alteração simultânea. Atualize e tente novamente.');}
  }
