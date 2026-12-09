@@ -31,7 +31,9 @@
 
 /* The item grid and the selected item scroll independently on desktop. */
 .game-window--inventory{height:min(100%,var(--game-window-height))}
-.game-window--inventory .game-window-scroll{display:flex;flex-direction:column;overflow:hidden;padding:16px}
+.game-window--inventory .game-window-scroll{overflow-y:auto;padding:16px}
+/* The mining bag owns two scrollable panes; expedition inventories use the window scroll. */
+.game-window--inventory .game-window-scroll:has(>:where(.bag-layout)){display:flex;flex-direction:column;overflow:hidden}
 .game-window--inventory .bag-layout{flex:1;min-height:0;min-width:0;grid-template-columns:minmax(0,1fr) 320px;grid-template-rows:minmax(0,1fr);align-items:stretch;gap:14px}
 .game-window--inventory .bag-layout:has(>.bag-reward-notice){grid-template-rows:auto minmax(0,1fr)}
 .game-window--inventory .bag-reward-notice{padding:10px 13px;font-size:13px}

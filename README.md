@@ -1,4 +1,4 @@
-# Veio Eterno — distribuição independente 0.42.0
+# Veio Eterno — distribuição independente 0.42.1
 
 Código completo do jogo para executar fora do ChatGPT Sites. Inclui frontend, backend, sprites, mapas, regras, inventário, mercados, administração, loja, baús, passe, missões e migrations. Não contém credenciais, dados dos jogadores nem publicação automática.
 
